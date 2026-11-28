@@ -1,6 +1,6 @@
 # Job Hunter · 28 Nov 2026
 
-**75** open roles fit · **0** new today · 6,818 postings read from 50 employer boards
+**74** open roles fit · **0** new today · 6,815 postings read from 50 employer boards
 
 | Fit | Role | Company | Location | Posted |
 |:-:|---|---|---|---|
@@ -32,7 +32,7 @@
 | 71 | [Product Development Consultant](https://www.teamworkonline.com/hockey-jobs/new-york-islanders/new-york-islanders/product-development-consultant-2197401) | New York Islanders | Elmont, NY, Remote | 2026-10-29 |
 | 71 | [Financial Analyst](https://sterlingmets.wd5.myworkdayjobs.com/en-US/Mets/job/Citi-Field--Queens-New-York/Financial-Analyst_R1545) | New York Mets | NY Flushing - Citi Field (35) | 2026-11-24 |
 | 68 | [Individual Coach Analyst](https://www.teamworkonline.com/soccer-jobs/nwslsoccer/Bay-FC-Jobs/individual-coach-analyst-2199895) | Bay FC | San Francisco, CA | 2026-11-16 |
-| 68 | [CAA ICON Sports Data Analytics Intern – Summer 2027 (Denver, CO)](https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391) | CAA | Denver, CO | 2026-11-06 |
+| 68 | [CAA ICON Sports Data Analytics Intern – Summer 2027 (Denver, CO)](https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391) | CAA | Denver, CO | 2026-11-05 |
 | 68 | [CAA ICON Sports Data Analytics Intern – Summer 2027 (Denver, CO)](https://caa.wd1.myworkdayjobs.com/en-US/Careers/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391) | CAA Sports | Denver, CO | 2026-11-05 |
 | 68 | [Analyst, Baseball Operations](https://www.teamworkonline.com/multiple-properties/ilitch-sports/detroit-tigers/analyst-baseball-operations-2200425) | Detroit Tigers | Detroit, MI | 2026-11-20 |
 | 68 | [Analyst](https://www.teamworkonline.com/basketball-jobs/houston-rockets-jobs/houston-rockets/analyst-2199538) | Houston Rockets | Houston, TX | 2026-11-13 |
