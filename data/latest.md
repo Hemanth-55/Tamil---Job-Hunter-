@@ -1,6 +1,6 @@
-# Job Hunter · 28 Nov 2026
+# Job Hunter · 29 Nov 2026
 
-**74** open roles fit · **0** new today · 6,815 postings read from 50 employer boards
+**72** open roles fit · **0** new today · 6,841 postings read from 50 employer boards
 
 | Fit | Role | Company | Location | Posted |
 |:-:|---|---|---|---|
@@ -9,7 +9,7 @@
 | 85 | [Product Data Analyst](https://jobs.ashbyhq.com/novig/d10f128c-c0c9-4597-9cd2-a3386e8d2a99) | Novig | New York | 2026-10-15 |
 | 82 | [Buying & Merchandising AI Analyst](https://boards.greenhouse.io/aloyoga/jobs/6241245004?gh_jid=6241245004) | Alo | Beverly Hills, California, United States | 2026-11-20 |
 | 79 | [Game Operations - Trading Analyst](http://prizepicks.com/position?gh_jid=7981471003) | PrizePicks | Atlanta, GA preferred, Remote | 2026-10-29 |
-| 78 | [CAA ICON Strategic Advisory Intern – Summer 2027 (Denver, CO)](https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Strategic-Advisory-Intern---Summer-2027--Denver--CO-_JR9390-1) | CAA | Denver, CO | 2026-10-29 |
+| 78 | [CAA ICON Strategic Advisory Intern – Summer 2027 (Denver, CO)](https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Strategic-Advisory-Intern---Summer-2027--Denver--CO-_JR9390-1) | CAA | Denver, CO | 2026-10-30 |
 | 78 | [Business Strategy Analyst](https://www.teamworkonline.com/baseball-jobs/colorado-rockies/colorado-rockies-jobs/business-strategy-analyst-2200106) | Colorado Rockies | Denver, CO | 2026-11-17 |
 | 78 | [Analyst, CRM & Strategy](https://www.teamworkonline.com/soccer-jobs/dc-united/d-c--united/analyst-crm-strategy-2201006) | D.C. United | Washington, DC | 2026-11-24 |
 | 78 | [Summer 2027 MBA Internship - Strategy Intern](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507770009) | Fanatics | Los Angeles, CA, United States | 2026-11-15 |
@@ -24,7 +24,6 @@
 | 73 | [Quant Risk Analyst - Derivatives & Clearing](https://jobs.ashbyhq.com/polymarket/0f752c3b-418d-43e8-91d3-658d08b5b2c6) | Polymarket | New York | 2026-11-02 |
 | 72 | [Analyst, Major League Strategy & Analytics](https://job-boards.greenhouse.io/baltimoreorioles/jobs/6262099004) | Baltimore Orioles | Baltimore, MD | 2026-11-13 |
 | 72 | [Financial Analyst (Las Vegas)](https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/90886) | Caesars Sportsbook | Las Vegas, NV, United States | 2026-10-20 |
-| 72 | [Corporate Partnership Sales & Strategy Intern](https://jobs.dayforcehcm.com/en-US/jonesentities/DALLASCOWBOYSFOOTBALLCLUB/jobs/6096) | Dallas Cowboys | 1 Cowboys Way, Frisco, TX 75034, USA | 2026-11-17 |
 | 72 | [Partnership Strategy Associate](https://www.nba.com/clippers/company/careers/openpositionlaclippers?gh_jid=4728743006) | Los Angeles Clippers | Inglewood, CA | 2026-11-12 |
 | 72 | [Coordinator, Partnership Strategy & Innovation](https://jobs.dayforcehcm.com/en-US/bensonenterprises/SAINTSPELSCAREERS/jobs/2869) | New Orleans Saints/Pelicans | Ochsner Sports Performance Center, 5800 Airline Drive, Metairie, Louisiana, United States of America | 2026-11-13 |
 | 72 | [Analyst, Strategy & Analytics](https://jobs.dayforcehcm.com/en-US/bensonenterprises/SAINTSPELSCAREERS/jobs/2865) | New Orleans Saints/Pelicans | Ochsner Sports Performance Center, 5800 Airline Drive, Metairie, Louisiana, United States of America | 2026-11-06 |
@@ -44,5 +43,6 @@
 | 67 | [2027 Internship, Spring - RBII Team Analysis](https://jobs.smartrecruiters.com/RedBull/744000163139439) | New York Red Bulls | Morristown, NJ, us | 2026-11-23 |
 | 67 | [2027 Internship, Spring - Academy Scout](https://jobs.smartrecruiters.com/RedBull/744000163139079) | New York Red Bulls | Morristown, NJ, us | 2026-11-23 |
 | 67 | [Ticket Operations and Analytics Intern Spring 2027](https://www.teamworkonline.com/hockey-jobs/echl/worcester-railers-hc-/ticket-operations-and-analytics-intern-spring-2027-2198654) | Worcester Railers | Worcester, MA | 2026-11-06 |
+| 66 | [Data Activation & Insights Analyst](https://ambgroup.wd1.myworkdayjobs.com/en-US/AMBSE/job/Mercedes-Benz-Stadium/Data-Activation---Insights-Analyst_R0029454) | Atlanta Falcons / United | Mercedes-Benz Stadium | 2026-11-05 |
 
 <sub>Every link goes to the employer's own job board. Résumés are tailored in a Claude session: say "Tamil, hunt".</sub>
