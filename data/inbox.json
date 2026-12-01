@@ -1,7 +1,27 @@
 {
- "updated": "2026-11-29",
- "count": 72,
+ "updated": "2026-12-01",
+ "count": 67,
  "jobs": [
+  {
+   "id": "ashby:66384960-0795-4311-a805-c5cc17c1280c",
+   "company": "WHOOP",
+   "group": "wearables",
+   "source": "ashby",
+   "title": "Business Analyst II, Commercial Analytics (Wholesale)",
+   "location": "Boston, MA",
+   "url": "https://jobs.ashbyhq.com/whoop/66384960-0795-4311-a805-c5cc17c1280c",
+   "posted": "2026-11-30",
+   "description": "At WHOOP, we're on a mission to unlock and inspire performance for life. WHOOP empowers members to perform at a higher level through a deeper understanding of their bodies and daily lives.\n\nWHOOP is hiring an Analyst II to join the Commercial Analytics team, with a primary focus on supporting our growing omni-channel business. In this role, you will own reporting and analysis that help explain performance across retail partners, products, and markets, partnering directly with commercial stakeholders to identify opportunities for growth and inform decision-making. You will also contribute to cross-functional analyses spanning Wholesale, Digital Commerce, and Marketing, connecting channel-level insights to the broader commercial picture.\n\nThis role is based in the WHOOP office located in Boston, MA. The successful candidate must be prepared to relocate if necessary to work out of the Boston, MA office.\n\n\n\n\nRESPONSIBILITIES:\n\n - Own recurring reporting and analysis of wholesale performance across partners, products, and regions, including the metric definitions that support consistent and trusted decision-making.\n\n - Analyze retailer and partner performance, including sell-through trends, inventory position, pricing, and promotions, proactively surfacing trends, risks, and growth opportunities to commercial stakeholders.\n\n - Develop and maintain the datasets and data models that power wholesale reporting, validating data against source systems and resolving discrepancies to ensure accuracy and reliability.\n\n - Lead analyses end to end, from framing business questions with stakeholders and identifying the right analytical approach to translating findings into clear recommendations.\n\n - Contribute to cross-functional analyses spanning Wholesale, Digital Commerce, and Marketing, bringing the wholesale perspective and connecting channel performance to broader commercial trends.\n\n - Build and improve dashboards and automated reporting that reduce manual analysis, increase visibility into business performance, and enable stakeholders to access recurring insights independently.\n\n\nQUALIFICATIONS:\n\n - Bachelor's degree in Statistics, Economics, Business, Data Science, Mathematics, or a related quantitative field, or equivalent relevant experience.\n\n - 2+ years of experience in business analytics or a similar analytical role; experience with retail, wholesale, e-commerce, consumer products, or related commercial data is a plus.\n\n - Strong SQL skills, including experience working with large transactional datasets and translating business questions into rigorous analyses and actionable insights.\n\n - Experience building and maintaining dashboards and reporting using business intelligence tools such as Sigma or similar platforms.\n\n - Demonstrated ability to distill complex data into clear, actionable insights and communicate findings effectively to both technical and non-technical stakeholders.\n\n - Self-starting and collaborative approach, with the ability to independently drive analytical work in a fast-moving environment.\n\n - High attention to detail and a commitment to producing accurate, reliable, and trusted analysis.\n\n - Strong commitment to embracing and leveraging AI tools in day-to-day tasks, ensuring AI-assisted work aligns with the same high-quality standards as personal contributions.\n   \n   This role is based in the WHOOP office located in Boston, MA. The successful candidate must be prepared to relocate if necessary to work out of the Boston, MA office.\n   \n   \u00a0\n   \n   Interested in the role, but don\u2019t meet every qualification? We encourage you to still apply! At WHOOP, we believe there is much more to a candidate than what is written on paper, and we value character as much as experience. As we continue to build a diverse and inclusive environment, we encourage anyone who is interested in this role to apply.\n   \n   WHOOP is an Equal Opportunity Employer and participates in E-verify  https://www.e-verify.gov/to determine employme",
+   "score": 100,
+   "why": [
+    "advisory/business: business analyst",
+    "entry level",
+    "city: boston, ma",
+    "Northeast",
+    "pay up to $125,000"
+   ],
+   "first_seen": "2026-12-01"
+  },
   {
    "id": "greenhouse:6144732004",
    "company": "Alo",
@@ -38,26 +58,6 @@
     "Northeast"
    ],
    "first_seen": "2026-11-25"
-  },
-  {
-   "id": "sportscareers:ashby-d10f128c-c0c9-4597-9cd2-a3386e8d2a99",
-   "company": "Novig",
-   "group": "Sports Betting & Prediction Markets \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Product Data Analyst",
-   "location": "New York",
-   "url": "https://jobs.ashbyhq.com/novig/d10f128c-c0c9-4597-9cd2-a3386e8d2a99",
-   "posted": "2026-10-15",
-   "description": "PRODUCT DATA ANALYST $130k \u2013 $180k \u2022 meaningful equity ABOUT NOVIG Novig is building America's #1 sports prediction market. Our mission is to financialize and democratize sports trading - taking a closed system run by casinos and turning it into a fair, efficient, two-sided market where the po Full-time Analytics & Data Mid Full-Time Hybrid Analysis & Research analytics Sports Betting & Prediction Markets sports",
-   "score": 85,
-   "why": [
-    "analytics: data analyst",
-    "entry level",
-    "city: new york",
-    "Northeast",
-    "pay up to $180,000"
-   ],
-   "first_seen": "2026-11-27"
   },
   {
    "id": "greenhouse:6241245004",
@@ -104,7 +104,7 @@
    "title": "CAA ICON Strategic Advisory Intern \u2013 Summer 2027 (Denver, CO)",
    "location": "Denver, CO",
    "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Strategic-Advisory-Intern---Summer-2027--Denver--CO-_JR9390-1",
-   "posted": "2026-10-30",
+   "posted": "2026-11-01",
    "description": "",
    "score": 78,
    "why": [
@@ -169,42 +169,6 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "sportscareers:paylocity-4ec3259e-4592733",
-   "company": "Inter Miami CF",
-   "group": "MLS \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Intern, Business Intelligence (Software Development) | Sprint Season",
-   "location": "Miami, FL",
-   "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/4592733",
-   "posted": "2026-10-16",
-   "description": "Software & Product Internship Part-Time On-Site Engineering & Technical MLS sports",
-   "score": 78,
-   "why": [
-    "advisory/business: business intelligence",
-    "internship / fellowship",
-    "city: miami, fl"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "sportscareers:paylocity-4ec3259e-4592771",
-   "company": "Inter Miami CF",
-   "group": "MLS \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Intern, Business Intelligence | Sprint Season",
-   "location": "Miami, FL",
-   "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/4592771",
-   "posted": "2026-10-16",
-   "description": "Analytics & Data Internship Part-Time On-Site Analysis & Research analytics MLS sports",
-   "score": 78,
-   "why": [
-    "advisory/business: business intelligence",
-    "internship / fellowship",
-    "city: miami, fl"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
    "id": "sportscareers:two-2195462",
    "company": "Miami Dolphins",
    "group": "NFL \u00b7 via SportsCareers",
@@ -223,6 +187,24 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "sportscareers:paycor-8a7887aca1f5f45001a22de4721828e9",
+   "company": "Minnesota Twins",
+   "group": "MLB \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Intern, Business Strategy & Analytics",
+   "location": "Minneapolis, MN",
+   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08b729b3e018b72dc67f6007f&id=8a7887aca1f5f45001a22de4721828e9&source=&lang=en",
+   "posted": "2026-11-30",
+   "description": "Analytics & Data Internship Internship On-Site Analysis & Research analytics MLB sports",
+   "score": 78,
+   "why": [
+    "advisory/business: strategy & analytics",
+    "internship / fellowship",
+    "city: minneapolis, mn"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "sportscareers:two-2200828",
    "company": "Phoenix Suns",
    "group": "NBA \u00b7 via SportsCareers",
@@ -239,24 +221,6 @@
     "city: phoenix, az"
    ],
    "first_seen": "2026-11-27"
-  },
-  {
-   "id": "smartrecruiters:744000155831829",
-   "company": "Red Bull (incl. Red Bull New York)",
-   "group": "team",
-   "source": "smartrecruiters",
-   "title": "Financial Analyst",
-   "location": "Santa Monica, CA, us",
-   "url": "https://jobs.smartrecruiters.com/RedBull/744000155831829",
-   "posted": "2026-10-15",
-   "description": "",
-   "score": 78,
-   "why": [
-    "advisory/business: financial analyst",
-    "entry level",
-    "city: santa monica, ca, us"
-   ],
-   "first_seen": "2026-11-25"
   },
   {
    "id": "greenhouse:4471118009",
@@ -455,24 +419,6 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "sportscareers:wd-sterlingmets-R1545",
-   "company": "New York Mets",
-   "group": "MLB \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Financial Analyst",
-   "location": "NY Flushing - Citi Field (35)",
-   "url": "https://sterlingmets.wd5.myworkdayjobs.com/en-US/Mets/job/Citi-Field--Queens-New-York/Financial-Analyst_R1545",
-   "posted": "2026-11-24",
-   "description": "Finance & Accounting Entry Full-Time On-Site Analysis & Research analytics MLB sports",
-   "score": 71,
-   "why": [
-    "advisory/business: financial analyst",
-    "entry level",
-    "Northeast"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
    "id": "sportscareers:two-2199895",
    "company": "Bay FC",
    "group": "NWSL \u00b7 via SportsCareers",
@@ -498,7 +444,7 @@
    "title": "CAA ICON Sports Data Analytics Intern \u2013 Summer 2027 (Denver, CO)",
    "location": "Denver, CO",
    "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391",
-   "posted": "2026-11-05",
+   "posted": "2026-11-06",
    "description": "",
    "score": 68,
    "why": [
@@ -563,24 +509,6 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "sportscareers:two-2199388",
-   "company": "Nashville SC",
-   "group": "MLS \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Video Analysis Intern (Spring 2027)- COLLEGE CREDIT ONLY",
-   "location": "Nashville, TN",
-   "url": "https://www.teamworkonline.com/soccer-jobs/nashville-sc/nashville-sc/video-analysis-intern-spring-2027-college-credit-only-2199388",
-   "posted": "2026-11-12",
-   "description": "Intern Soccer Operations Internship Internship On-Site Scouting & Talent Evaluation MLS sports",
-   "score": 68,
-   "why": [
-    "analytics: video analysis",
-    "internship / fellowship",
-    "city: nashville, tn"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
    "id": "sportscareers:two-2196042",
    "company": "Nashville SC",
    "group": "MLS \u00b7 via SportsCareers",
@@ -615,24 +543,6 @@
     "city: phoenix, az"
    ],
    "first_seen": "2026-11-27"
-  },
-  {
-   "id": "smartrecruiters:744000162604510",
-   "company": "Red Bull (incl. Red Bull New York)",
-   "group": "team",
-   "source": "smartrecruiters",
-   "title": "Analyst, Category Insights",
-   "location": "Santa Monica, CA, us",
-   "url": "https://jobs.smartrecruiters.com/RedBull/744000162604510",
-   "posted": "2026-11-19",
-   "description": "",
-   "score": 68,
-   "why": [
-    "analytics: insights",
-    "entry level",
-    "city: santa monica, ca, us"
-   ],
-   "first_seen": "2026-11-25"
   },
   {
    "id": "sportscareers:two-2199418",
@@ -799,7 +709,7 @@
    "title": "FinOps Analyst",
    "location": "Lincoln, NE, United States; Omaha, NE, United States",
    "url": "https://job-boards.greenhouse.io/hudl/jobs/8189302",
-   "posted": "2026-11-18",
+   "posted": "2026-11-30",
    "description": "At Hudl, we build great teams. We hire the best of the best to ensure you\u2019re working with people you can constantly learn from. You\u2019re trusted to get your work done your way while testing the limits of what\u2019s possible and what\u2019s next. We work hard to provide a culture where everyone feels supported, and our employees feel it\u2014their votes helped us become one of the Top 100 Inspiring Workplaces . We think of ourselves as the team behind the team, supporting the lifelong impact sports can have: the lessons in teamwork and dedication; the influence of inspiring coaches; and the opportunities to reach new heights. That\u2019s why we help teams from all over the world see their game differently. Our products make it easier for coaches and athletes at any level to capture video, analyze data, share highlights and more. Ready to join us? &nbsp; Your Role Cloud and software are among the largest investments we make, and for every dollar there is one that could also be going toward the product itself or the team building it. Our FinOps practice exists to make sure that spend is understood, accountable, and every dollar is working as efficiently as it can. On our team, you'll help own that picture. You'll allocate spend back to the services and teams driving it, forecast where it's headed, and consult teams on best practices to propose changes that maximize efficiency. You'll be a trusted partner to product and leadership on the real cost of what we build and what's on the roadmap, helping put those dollars to better use. We're hiring across experience levels, and your scope will grow with yours: you'll build, maintain, and improve our models and automation, and lead larger initiatives as you gain experience. As a FinOps Analyst, you\u2019ll: Forecast and get ahead of cost. You'll build and maintain the models that track, allocate, and predict where our cloud and software spend is going, monitor AWS and the rest of our stack for anomalies, and action them the moment they surface. When something breaks, you won't just put out the fire, you'll help build the guardrails that keep it from starting again.&nbsp; Turn spend into decisions leadership can act on. You'll maintain and improve the chargeback model that ties every dollar back to the service, squad, or contract that incurred it, and partner with Accounting and FP&amp;A to keep the numbers aligned. When leaders have a question about cost, you're a trusted resource they come to. Automate anything worth doing twice. You'll use Python and SQL to take manual work off the team's plate, and work with GitHub Actions, Lambda, and DBT against our data warehouse. You'll also help manage AWS reservations and Savings Plans, and we'll teach you any tools that are new to you. If a task repeats, it's a candidate for automation, and you're the one who builds it. Find the work, then drive it home. You'll spot cost and efficiency opportunities, shape them into a pitch with support from teammates and stakeholders, and once approved, help carry them across engineering, product, finance, and accounting to completion. You're the connective tissue that keeps it all moving. Location Time spent collaborating with other Hudlies in-office will be a regular part of how you work. We\u2019re currently prioritizing applicants&nbsp; within commuting distance of Lincoln or Omaha, Nebraska. You\u2019ll be expected to work more days in-office than remote, but will have the freedom to coordinate your specific in-office schedule with your team.&nbsp; Must-Haves See the story in the numbers. You bring 2-5+ years of experience across data analysis, budgeting, and forecasting, or adjacent work such as revenue operations or business analytics, and you're just as comfortable digging into a trend as you are building a budget or projecting what comes next (Cloud FinOps context is a plus). Comfortable with automation and scripting. You have 2-5+ years on the books using code to eliminate manual work, with working comfort in SQL. Python is strongly p",
    "score": 65,
    "why": [
@@ -883,7 +793,7 @@
    "company": "FC Cincinnati",
    "group": "MLS \u00b7 via SportsCareers",
    "source": "sportscareers",
-   "title": "Data Analyst Intern",
+   "title": "Data Analyst Intern- Soccer Analytics",
    "location": "Cincinnati, OH",
    "url": "https://job-boards.greenhouse.io/fccincinnati/jobs/8105405003",
    "posted": "2026-10-30",
@@ -1150,7 +1060,7 @@
    "title": "Sustainability Data Analyst",
    "location": "Customer Support Center",
    "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Customer-Support-Center/Sustainability-Data-Analyst_202640425",
-   "posted": "2026-10-30",
+   "posted": "2026-11-01",
    "description": "",
    "score": 56,
    "why": [
@@ -1167,7 +1077,7 @@
    "title": "Analyst \u2013 Floor Planning",
    "location": "Customer Support Center",
    "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Customer-Support-Center/Analyst---Floor-Planning_202640488",
-   "posted": "2026-10-30",
+   "posted": "2026-11-01",
    "description": "",
    "score": 56,
    "why": [
@@ -1175,6 +1085,23 @@
     "entry level"
    ],
    "first_seen": "2026-11-25"
+  },
+  {
+   "id": "workday:nike/job/Beaverton-Oregon/Global-Process-Delivery-Analyst-II_R-98133-1",
+   "company": "Nike",
+   "group": "brand",
+   "source": "workday",
+   "title": "Global Process Delivery Analyst II",
+   "location": "Beaverton, Oregon",
+   "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Global-Process-Delivery-Analyst-II_R-98133-1",
+   "posted": "2026-12-01",
+   "description": "",
+   "score": 56,
+   "why": [
+    "analytics: analyst",
+    "entry level"
+   ],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "greenhouse:8227548",
@@ -1231,24 +1158,6 @@
     "asks for heavy experience"
    ],
    "first_seen": "2026-11-25"
-  },
-  {
-   "id": "sportscareers:sr-RedBull-744000163139699",
-   "company": "New York Red Bulls",
-   "group": "MLS \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "2027 Internship, Spring - Data Science",
-   "location": "Morristown, NJ, us",
-   "url": "https://jobs.smartrecruiters.com/RedBull/744000163139699",
-   "posted": "2026-11-23",
-   "description": "Intern Soccer Operations Internship Internship On-Site Analysis & Research analytics MLS sports",
-   "score": 49,
-   "why": [
-    "technical: data science",
-    "internship / fellowship",
-    "Northeast"
-   ],
-   "first_seen": "2026-11-27"
   },
   {
    "id": "greenhouse:8227553",
