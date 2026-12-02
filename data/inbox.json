@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01",
- "count": 67,
+ "updated": "2026-12-02",
+ "count": 70,
  "jobs": [
   {
    "id": "ashby:66384960-0795-4311-a805-c5cc17c1280c",
@@ -21,6 +21,25 @@
     "pay up to $125,000"
    ],
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "greenhouse:7826517003",
+   "company": "PrizePicks",
+   "group": "betting & fantasy",
+   "source": "greenhouse",
+   "title": "Business Intelligence Analyst - Game Ops",
+   "location": "Atlanta, GA preferred, Remote",
+   "url": "https://prizepicks.com/position?gh_jid=7826517003",
+   "posted": "2026-12-01",
+   "description": "At PrizePicks, we are the fastest-growing sports company in North America, as recognized by Inc. 5000. As the leading platform for Daily Fantasy Sports, we cover a diverse range of sports leagues, including the NFL, NBA, and Esports titles like League of Legends and Counter-Strike. Our team of over 550 employees thrives in an inclusive culture that values individuals from diverse backgrounds, regardless of their level of sports fandom. Ready to reimagine the DFS industry together?&nbsp; This role is a data-centric hire for the Game Operations Business Intelligence team whose mission is to \u201cEmpower Game Operations with specialized analyses, tools, and expertise that enhance outcomes.\" What you\u2019ll do: Distill datasets into recommendations with clear visualizations and concise talking points. Scope and complete ad-hoc data requests about game mechanics, product, or user performance. Build, document, and maintain easy-to-use and insightful dashboards and reusable analyses. Partner with Game Operations and Product to address data, performance, and process gaps. Enhance datasets to increase usability and ability to perform nuanced analysis and reporting. Provide subject matter expertise on data, pricing, users, and game operations or mechanics. What you have: Bachelor\u2019s degree or equivalent experience in statistics, finance, math, or business analysis. Advanced technical experience with SQL, data visualization (e.g., Tableau), and Excel formulas.&nbsp; Advanced experience in an analyst, gaming, consulting, finance, or data science role. Extensive knowledge or experience in sports, gaming, DFS, pricing, trading, or finance. Organized, reliable, curious, professional, communicative, and growth-oriented team player.&nbsp; Demonstrated ability with data-driven critical thinking, problem-solving, and recommendations. What makes you stand out: Experience playing or optimizing play at a competitive level within sports, DFS, or other games.&nbsp; Personal projects related to sports, gaming, trading, pricing, DFS, Prediction Markets, or finance. Knowledge or experience with Python, R, MATLAB, or other programming languages. Where you\u2019ll live: While we prefer candidates based in Atlanta, we are open to qualified applicants from anywhere in the U.S. and are willing to consider remote candidates. #LI-Remote&nbsp; Working at PrizePicks: The typical salary range for this position is $80,000 to $110,000. At PrizePicks, we consider your role, level, and where you'll be working when determining our salary ranges. The compensation info you see on our job postings gives you an idea of the starting pay range for the position. Your actual pay within that range will depend on your specific work location, as well as your skills, experience, and education. Your recruiter will be happy to chat more about the specific pay range for your location and how we arrived at it during the hiring process.&nbsp; This application period will remain open for 30 days. We\u2019re committed to finding the best candidate, so this date may be adjusted, and any changes will be reflected in this posting. Date Posted:&nbsp; 8/5/2026 Date Posted: 10/2/26 &nbsp; Benefits you\u2019ll receive: In addition to your great compensation package, full-time employees will be eligible for the following perks:&nbsp; Company-subsidized medical, dental, &amp; vision plans&nbsp; 401(k) plan with company match Annual bonus Flexible PTO to encourage a healthy work/life balance (2 weeks STRONGLY encouraged!) Generous paid leave programs, including 16-week paid parental leave and disability benefits Workplace flexibility and modern work schedules focused on getting the job done, not hours clocked Company-wide in-person events and team outings Lifestyle enhancement program Company equipment provided (Windows &amp; Mac options) Annual performance reviews with opportunities for growth and career development You must be authorized to work for any employer in the U.S.&nbsp; We are unable to sponsor or take over ",
+   "score": 98,
+   "why": [
+    "advisory/business: business intelligence",
+    "entry level",
+    "city: atlanta, ga preferred, remote",
+    "pay up to $110,000"
+   ],
+   "first_seen": "2026-12-02"
   },
   {
    "id": "greenhouse:6144732004",
@@ -60,6 +79,63 @@
    "first_seen": "2026-11-25"
   },
   {
+   "id": "sportscareers:gh-newyorkknicks-5312457007",
+   "company": "MSG Sports (Knicks/Rangers)",
+   "group": "NBA \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Knicks Marketing Strategy - Summer 2027 Student Associate",
+   "location": "New York City, NY",
+   "url": "https://www.msgknicks.com/job/5312457007?gh_jid=5312457007",
+   "posted": "2026-12-01",
+   "description": "Part-time Marketing & Brand Internship Part-Time On-Site Sales & Commercial NBA sports",
+   "score": 83,
+   "why": [
+    "advisory/business: strategy",
+    "entry level",
+    "city: new york city, ny",
+    "Northeast"
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "sportscareers:gh-newyorkrangers-5312458007",
+   "company": "MSG Sports (Knicks/Rangers)",
+   "group": "NHL \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Rangers Marketing Strategy - Summer 2027 Student Associate",
+   "location": "New York City, NY",
+   "url": "https://msgrangers.com/job/5312458007?gh_jid=5312458007",
+   "posted": "2026-12-01",
+   "description": "Part-time Marketing & Brand Internship Internship On-Site Creative & Content NHL sports",
+   "score": 83,
+   "why": [
+    "advisory/business: strategy",
+    "entry level",
+    "city: new york city, ny",
+    "Northeast"
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "greenhouse:5312195007",
+   "company": "Sphere Entertainment",
+   "group": "sports & entertainment",
+   "source": "greenhouse",
+   "title": "Strategy & Consumer Insights - Summer 2027 Graduate Student Associate",
+   "location": "New York City, NY",
+   "url": "https://www.sphereentertainmentco.com/job/5312195007?gh_jid=5312195007",
+   "posted": "2026-12-01",
+   "description": "Sphere Entertainment Co. is a leader in immersive experiences, technology and media. The Company includes Sphere, an experiential medium powered by advanced technologies. The first Sphere opened in Las Vegas, with a second venue planned for Abu Dhabi. In addition, the Company includes MSG Networks, which operates two regional sports and entertainment networks, MSG Network and MSG Sportsnet, as well as a direct-to-consumer and authenticated streaming product, MSG+, delivering a wide range of live sports content and other programming. More information is available at&nbsp; www.sphereentertainmentco.com . &nbsp; Who are we hiring? &nbsp; The Sphere Strategy &amp; Insights Student Associate will work to connect our business goals and aspirations to a strategy and executional plan. The ideal candidate will help us refine the existing Sphere business model to ensure we meet financial performance targets while delivering a consumer experience that makes Sphere a commercial success. &nbsp; What will you do? &nbsp; This person will support the Sphere Strategy &amp; Insights team by taking on one or more projects to improve Sphere operations and growth trajectory &nbsp; Individual projects will depend on business needs at the time, and will cover a range of impactful focus areas included (but not limited to): &nbsp; Identifying and assessing growth strategies for existing Sphere products &nbsp; Developing strategies and plans for new products &nbsp; Assisting with cross-functional business and financial planning projects &nbsp; Identifying and implementing opportunities to enhance our processes and systems &nbsp; Leveraging data to drive insights and new initiatives &nbsp; Manage key workstreams or cross-functional initiatives &nbsp; The Strategy &amp; Insights Student Associate will also engage with Sphere leadership throughout the program by presenting their findings from analysis and making recommendations on next steps &nbsp; Provide exceptional experiences for our guests, partners, and team members, including by adhering to our appearance and presentation guidelines while on-site What do you need to succeed? &nbsp; 3-6 years or work experience prior to graduate school &nbsp; Track record of work or academic experience with strategic analysis &nbsp; Strong interest and dedication to pursuing a career in the Sports &amp; Entertainment industry &nbsp; Experience developing effective working relationships in a cross-functional and bi-coastal environment to drive business decisions &nbsp; Broad business acumen and proven influencing and collaboration skills &nbsp; Exceptional ability to present ideas and deliverables in a compelling manner to a small or large audience at multiple levels of seniority &nbsp; Excellent interpersonal, verbal, and written communication skills &nbsp; Excellent project management and leadership skills, with ability to own projects from start to finish &nbsp; Comfortable working in a fast-paced and ambiguous environment \u2013 willing to pivot quickly if needed and take a nimble approach to work &nbsp; Ability to manage multiple and varied tasks with enthusiasm and prioritize workload with attention to detail and excellent organizational skills &nbsp; STUDENT ASSOCIATE REQUIRMENTS: &nbsp; Enrolled in a graduate degree program&nbsp; GPA of 3.2 or above&nbsp; Provide a letter from your school verifying enrollment&nbsp;&nbsp; Available to work a minimum 21-hour work week and a maximum 35-hour work week (35 hours required for the summer semester)&nbsp; &nbsp; #LI-Onsite Hourly Pay Range $28.50 &mdash; $28.50 USD At MSG, we recognize the importance of upskilling employees\u2019 talents and strengths so they can drive their careers forward. We are proud to offer a robust set of tools and resources to help employees understand their interests and purpose, harness their talents and obtain the skills they need to reach the next step in their careers. Growth and longevity for our employees are top priorities here. We value diversi",
+   "score": 83,
+   "why": [
+    "advisory/business: strategy",
+    "entry level",
+    "city: new york city, ny",
+    "Northeast"
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "greenhouse:6241245004",
    "company": "Alo",
    "group": "brand",
@@ -78,25 +154,6 @@
    "first_seen": "2026-11-25"
   },
   {
-   "id": "greenhouse:7981471003",
-   "company": "PrizePicks",
-   "group": "betting & fantasy",
-   "source": "greenhouse",
-   "title": "Game Operations - Trading Analyst",
-   "location": "Atlanta, GA preferred, Remote",
-   "url": "http://prizepicks.com/position?gh_jid=7981471003",
-   "posted": "2026-10-29",
-   "description": "At PrizePicks, we are the fastest-growing sports company in North America, as recognized by Inc. 5000. As the leading platform for Daily Fantasy Sports, we cover a diverse range of sports leagues, including the NFL, NBA, and Esports titles like League of Legends and Counter-Strike. Our team of over 550 employees thrives in an inclusive culture that values individuals from diverse backgrounds, regardless of their level of sports fandom. Ready to reimagine the DFS industry together?&nbsp; PrizePicks is looking for a detail oriented, statistically-minded individual who excels in a fast-paced environment to monitor and trade precise sports projections on a day-to-day basis. What you\u2019ll do: Maintain accurate pre-game and in-game player projections for all markets. This includes, but isn\u2019t limited to: NFL, NBA, MLB, NHL, CBB, and CFB. Monitor player projections throughout the day and track any key information needed for projections Manage risk and monitor projections accordingly utilizing modeling and quantitative analysis Understand PrizePicks members' play patterns and adjust internal processes accordingly Work with sport owners to implement strategies, best practices, and processes around key markets Help set up standard operating procedures around PrizePicks game operations tasks What you have: Ability to analyze several streams of information concurrently and make thoughtful decisions in a highly time-sensitive environment Strong attention to detail, verbal, and written communication skills Excellent time management, reliability, and ability to meet highly important deadlines Ability to apply strong understanding of DFS and sports gaming industries Thorough understanding of college/major sports league players, teams, players, matchups and understanding of how said information impacts projections Comfort applying Standard Operating Procedures to all sports, regardless of specialized knowledge or experience Openness to different trading philosophies and willingness to adapt to what best achieves company objectives Availability to work on nights &amp; weekends (coinciding with sports schedule) Strong Mathematical and Analytical skills What makes you stand out: A bachelor's degree in a related field (statistics, computer science, engineering, analytics, finance, accounting) preferred but not required One to three years of experience working in or playing Daily Fantasy Sports or Sports Gaming preferred but not required Where you\u2019ll live: While we prefer candidates based in Atlanta, we are open to qualified applicants from anywhere in the U.S. and are willing to consider remote candidates. #LI-Remote Working at PrizePicks: The typical salary range for this position is $60,000 to $70,000. At PrizePicks, we consider your role, level, and where you'll be working when determining our salary ranges. The compensation info you see on our job postings gives you an idea of the starting pay range for the position. Your actual pay within that range will depend on your specific work location, as well as your skills, experience, and education. Your&nbsp; recruiter will be happy to chat more about the specific pay range for your location and how we arrived at it during the hiring process.&nbsp; This application period will remain open for 30 days. We\u2019re committed to finding the best candidate, so this date may be adjusted, and any changes will be reflected in this posting.&nbsp; &nbsp; Date Posted: 8/31/26 Reposted: 9/30/26 &nbsp; &nbsp; Benefits you\u2019ll receive: In addition to your great compensation package, full-time employees will be eligible for the following perks:&nbsp; Company-subsidized medical, dental, &amp; vision plans&nbsp; 401(k) plan with company match Annual bonus Flexible PTO to encourage a healthy work/life balance (2 weeks STRONGLY encouraged!) Generous paid leave programs, including 16-week paid parental leave and disability benefits Workplace flexibility and modern work schedules focused on getting the job done, not hours clock",
-   "score": 79,
-   "why": [
-    "analytics: analyst",
-    "entry level",
-    "city: atlanta, ga preferred, remote",
-    "pay up to $70,000"
-   ],
-   "first_seen": "2026-11-25"
-  },
-  {
    "id": "workday:caa/job/Denver-CO/CAA-ICON-Strategic-Advisory-Intern---Summer-2027--Denver--CO-_JR9390-1",
    "company": "CAA",
    "group": "agency",
@@ -104,7 +161,7 @@
    "title": "CAA ICON Strategic Advisory Intern \u2013 Summer 2027 (Denver, CO)",
    "location": "Denver, CO",
    "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Strategic-Advisory-Intern---Summer-2027--Denver--CO-_JR9390-1",
-   "posted": "2026-11-01",
+   "posted": "2026-11-02",
    "description": "",
    "score": 78,
    "why": [
@@ -113,24 +170,6 @@
     "city: denver, co"
    ],
    "first_seen": "2026-11-26"
-  },
-  {
-   "id": "sportscareers:two-2200106",
-   "company": "Colorado Rockies",
-   "group": "MLB \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Business Strategy Analyst",
-   "location": "Denver, CO",
-   "url": "https://www.teamworkonline.com/baseball-jobs/colorado-rockies/colorado-rockies-jobs/business-strategy-analyst-2200106",
-   "posted": "2026-11-17",
-   "description": "Entry Level Administration & Executive Entry Full-Time Hybrid Analysis & Research analytics MLB sports",
-   "score": 78,
-   "why": [
-    "advisory/business: strategy analyst",
-    "entry level",
-    "city: denver, co"
-   ],
-   "first_seen": "2026-11-27"
   },
   {
    "id": "sportscareers:two-2201006",
@@ -221,6 +260,24 @@
     "city: phoenix, az"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "sportscareers:paycom-715F4103-582817",
+   "company": "New England Patriots / Revolution",
+   "group": "NFL \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Business Intelligence Analyst",
+   "location": "Foxborough, MA",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/jobs/ViewJobDetails?job=582817&clientkey=715F4103F5E4D572C92AFE85684343DC",
+   "posted": "2026-12-01",
+   "description": "SUMMARY The Business Intelligence Analyst is responsible for supporting data-driven sales and service initiatives for Kraft Sports + Entertainment ... Full Time Analytics & Data Entry Full-Time On-Site Analysis & Research analytics NFL sports",
+   "score": 77,
+   "why": [
+    "advisory/business: business intelligence",
+    "entry level",
+    "Northeast"
+   ],
+   "first_seen": "2026-12-02"
   },
   {
    "id": "greenhouse:4471118009",
@@ -333,21 +390,21 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "sportscareers:gh-laclippers-4728743006",
-   "company": "Los Angeles Clippers",
+   "id": "sportscareers:dayforce-bensonenterprises-2891",
+   "company": "New Orleans Saints/Pelicans",
    "group": "NBA \u00b7 via SportsCareers",
    "source": "sportscareers",
-   "title": "Partnership Strategy Associate",
-   "location": "Inglewood, CA",
-   "url": "https://www.nba.com/clippers/company/careers/openpositionlaclippers?gh_jid=4728743006",
-   "posted": "2026-11-12",
-   "description": "LA Clippers Partnerships & Sponsorship Entry Part-Time On-Site Business Administration NBA sports",
+   "title": "Analyst, Strategy & Analytics",
+   "location": "Ochsner Sports Performance Center, 5800 Airline Drive, Metairie, Louisiana, United States of America",
+   "url": "https://jobs.dayforcehcm.com/en-US/bensonenterprises/SAINTSPELSCAREERS/jobs/2891",
+   "posted": "2026-12-01",
+   "description": "Reports to: Manager, Strategy & Analytics Direct Reports: None FLSA Status: Full time, salaried, exempt Work Location: Metairie, LA Our Mission and Your Impact The New Orleans Saints and Pelicans proudly represent both the NFL and NBA, using our platform to uplift the Gulf Coast and create lasting c Analytics & Data Entry Full-Time On-Site Analysis & Research analytics NBA sports",
    "score": 72,
    "why": [
-    "advisory/business: strategy",
+    "advisory/business: strategy & analytics",
     "entry level"
    ],
-   "first_seen": "2026-11-27"
+   "first_seen": "2026-12-02"
   },
   {
    "id": "sportscareers:dayforce-bensonenterprises-2869",
@@ -362,23 +419,6 @@
    "score": 72,
    "why": [
     "advisory/business: strategy",
-    "entry level"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "sportscareers:dayforce-bensonenterprises-2865",
-   "company": "New Orleans Saints/Pelicans",
-   "group": "NBA \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Analyst, Strategy & Analytics",
-   "location": "Ochsner Sports Performance Center, 5800 Airline Drive, Metairie, Louisiana, United States of America",
-   "url": "https://jobs.dayforcehcm.com/en-US/bensonenterprises/SAINTSPELSCAREERS/jobs/2865",
-   "posted": "2026-11-06",
-   "description": "Reports to: Manager, Strategy & Analytics Direct Reports: None FLSA Status: Full time, salaried, exempt Work Location: Metairie, LA Our Mission and Your Impact The New Orleans Saints and Pelicans proudly represent both the NFL and NBA, using our platform to uplift the Gulf Coast and create lasting c Analytics & Data Entry Full-Time On-Site Analysis & Research analytics NBA sports",
-   "score": 72,
-   "why": [
-    "advisory/business: strategy & analytics",
     "entry level"
    ],
    "first_seen": "2026-11-27"
@@ -444,7 +484,7 @@
    "title": "CAA ICON Sports Data Analytics Intern \u2013 Summer 2027 (Denver, CO)",
    "location": "Denver, CO",
    "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391",
-   "posted": "2026-11-06",
+   "posted": "2026-11-05",
    "description": "",
    "score": 68,
    "why": [
@@ -1060,7 +1100,7 @@
    "title": "Sustainability Data Analyst",
    "location": "Customer Support Center",
    "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Customer-Support-Center/Sustainability-Data-Analyst_202640425",
-   "posted": "2026-11-01",
+   "posted": "2026-11-02",
    "description": "",
    "score": 56,
    "why": [
@@ -1077,7 +1117,7 @@
    "title": "Analyst \u2013 Floor Planning",
    "location": "Customer Support Center",
    "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Customer-Support-Center/Analyst---Floor-Planning_202640488",
-   "posted": "2026-11-01",
+   "posted": "2026-11-02",
    "description": "",
    "score": 56,
    "why": [
@@ -1094,7 +1134,7 @@
    "title": "Global Process Delivery Analyst II",
    "location": "Beaverton, Oregon",
    "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Global-Process-Delivery-Analyst-II_R-98133-1",
-   "posted": "2026-12-01",
+   "posted": "2026-11-30",
    "description": "",
    "score": 56,
    "why": [
@@ -1160,6 +1200,24 @@
    "first_seen": "2026-11-25"
   },
   {
+   "id": "sportscareers:two-2200883",
+   "company": "Chicago Fire FC",
+   "group": "MLS \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Data Scientist Intern",
+   "location": "Chicago, IL",
+   "url": "https://www.teamworkonline.com/soccer-jobs/chicago-fire-fc/chicago-fire/data-scientist-intern-2200883",
+   "posted": "2026-11-30",
+   "description": "Intern Soccer Operations Internship Part-Time On-Site Analysis & Research analytics MLS sports",
+   "score": 50,
+   "why": [
+    "technical: data scientist",
+    "internship / fellowship",
+    "city: chicago, il"
+   ],
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "greenhouse:8227553",
    "company": "SeatGeek",
    "group": "ticketing",
@@ -1181,15 +1239,15 @@
    "first_seen": "2026-11-25"
   },
   {
-   "id": "sportscareers:gh-fanduel-8368191",
+   "id": "sportscareers:gh-fanduel-8357302",
    "company": "FanDuel",
    "group": "Sports Betting & Prediction Markets \u00b7 via SportsCareers",
    "source": "sportscareers",
    "title": "Analytics Engineer",
    "location": "New York City",
-   "url": "https://www.fanduel.careers/open-positions?gh_jid=8368191",
+   "url": "https://www.fanduel.careers/open-positions?gh_jid=8357302",
    "posted": "2026-11-12",
-   "description": "United States of America Analytics & Data Mid Full-Time Hybrid Engineering & Technical Sports Betting & Prediction Markets sports",
+   "description": "United States of America Analytics & Data Entry Full-Time Hybrid Analysis & Research analytics Sports Betting & Prediction Markets sports",
    "score": 46,
    "why": [
     "analytics: analytics",
@@ -1197,7 +1255,7 @@
     "Northeast",
     "engineering role (more technical than the goal)"
    ],
-   "first_seen": "2026-11-27"
+   "first_seen": "2026-12-02"
   }
  ]
 }
