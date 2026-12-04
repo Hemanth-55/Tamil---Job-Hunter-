@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03",
- "count": 75,
+ "updated": "2026-12-04",
+ "count": 70,
  "jobs": [
   {
    "id": "ashby:66384960-0795-4311-a805-c5cc17c1280c",
@@ -21,6 +21,25 @@
     "pay up to $125,000"
    ],
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "greenhouse:7826517003",
+   "company": "PrizePicks",
+   "group": "betting & fantasy",
+   "source": "greenhouse",
+   "title": "Business Intelligence Analyst - Game Ops",
+   "location": "Atlanta, GA preferred, Remote",
+   "url": "https://prizepicks.com/position?gh_jid=7826517003",
+   "posted": "2026-12-01",
+   "description": "At PrizePicks, we are the fastest-growing sports company in North America, as recognized by Inc. 5000. As the leading platform for Daily Fantasy Sports, we cover a diverse range of sports leagues, including the NFL, NBA, and Esports titles like League of Legends and Counter-Strike. Our team of over 550 employees thrives in an inclusive culture that values individuals from diverse backgrounds, regardless of their level of sports fandom. Ready to reimagine the DFS industry together?&nbsp; This role is a data-centric hire for the Game Operations Business Intelligence team whose mission is to \u201cEmpower Game Operations with specialized analyses, tools, and expertise that enhance outcomes.\" What you\u2019ll do: Distill datasets into recommendations with clear visualizations and concise talking points. Scope and complete ad-hoc data requests about game mechanics, product, or user performance. Build, document, and maintain easy-to-use and insightful dashboards and reusable analyses. Partner with Game Operations and Product to address data, performance, and process gaps. Enhance datasets to increase usability and ability to perform nuanced analysis and reporting. Provide subject matter expertise on data, pricing, users, and game operations or mechanics. What you have: Bachelor\u2019s degree or equivalent experience in statistics, finance, math, or business analysis. Advanced technical experience with SQL, data visualization (e.g., Tableau), and Excel formulas.&nbsp; Advanced experience in an analyst, gaming, consulting, finance, or data science role. Extensive knowledge or experience in sports, gaming, DFS, pricing, trading, or finance. Organized, reliable, curious, professional, communicative, and growth-oriented team player.&nbsp; Demonstrated ability with data-driven critical thinking, problem-solving, and recommendations. What makes you stand out: Experience playing or optimizing play at a competitive level within sports, DFS, or other games.&nbsp; Personal projects related to sports, gaming, trading, pricing, DFS, Prediction Markets, or finance. Knowledge or experience with Python, R, MATLAB, or other programming languages. Where you\u2019ll live: While we prefer candidates based in Atlanta, we are open to qualified applicants from anywhere in the U.S. and are willing to consider remote candidates. #LI-Remote&nbsp; Working at PrizePicks: The typical salary range for this position is $80,000 to $110,000. At PrizePicks, we consider your role, level, and where you'll be working when determining our salary ranges. The compensation info you see on our job postings gives you an idea of the starting pay range for the position. Your actual pay within that range will depend on your specific work location, as well as your skills, experience, and education. Your recruiter will be happy to chat more about the specific pay range for your location and how we arrived at it during the hiring process.&nbsp; This application period will remain open for 30 days. We\u2019re committed to finding the best candidate, so this date may be adjusted, and any changes will be reflected in this posting. Date Posted:&nbsp; 8/5/2026 Date Posted: 10/2/26 &nbsp; Benefits you\u2019ll receive: In addition to your great compensation package, full-time employees will be eligible for the following perks:&nbsp; Company-subsidized medical, dental, &amp; vision plans&nbsp; 401(k) plan with company match Annual bonus Flexible PTO to encourage a healthy work/life balance (2 weeks STRONGLY encouraged!) Generous paid leave programs, including 16-week paid parental leave and disability benefits Workplace flexibility and modern work schedules focused on getting the job done, not hours clocked Company-wide in-person events and team outings Lifestyle enhancement program Company equipment provided (Windows &amp; Mac options) Annual performance reviews with opportunities for growth and career development You must be authorized to work for any employer in the U.S.&nbsp; We are unable to sponsor or take over ",
+   "score": 98,
+   "why": [
+    "advisory/business: business intelligence",
+    "entry level",
+    "city: atlanta, ga preferred, remote",
+    "pay up to $110,000"
+   ],
+   "first_seen": "2026-12-02"
   },
   {
    "id": "greenhouse:6144732004",
@@ -142,7 +161,7 @@
    "title": "CAA ICON Strategic Advisory Intern \u2013 Summer 2027 (Denver, CO)",
    "location": "Denver, CO",
    "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Strategic-Advisory-Intern---Summer-2027--Denver--CO-_JR9390-1",
-   "posted": "2026-11-03",
+   "posted": "2026-11-04",
    "description": "",
    "score": 78,
    "why": [
@@ -189,24 +208,6 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "sportscareers:two-2195462",
-   "company": "Miami Dolphins",
-   "group": "NFL \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Predictive Insights Analyst Job",
-   "location": "Miami Gardens, FL",
-   "url": "https://www.teamworkonline.com/football-jobs/miami-dolphins-jobs/miami-dolphins/predictive-insights-analyst-job-2195462",
-   "posted": "2026-10-19",
-   "description": "Entry Level Analytics & Data Entry Full-Time On-Site Analysis & Research analytics NFL sports",
-   "score": 78,
-   "why": [
-    "advisory/business: insights analyst",
-    "entry level",
-    "city: miami gardens, fl"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
    "id": "sportscareers:paycor-8a7887aca1f5f45001a22de4721828e9",
    "company": "Minnesota Twins",
    "group": "MLB \u00b7 via SportsCareers",
@@ -241,24 +242,6 @@
     "city: phoenix, az"
    ],
    "first_seen": "2026-11-27"
-  },
-  {
-   "id": "sportscareers:paycom-715F4103-582817",
-   "company": "New England Patriots / Revolution",
-   "group": "NFL \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Business Intelligence Analyst",
-   "location": "Foxborough, MA",
-   "url": "https://www.paycomonline.net/v4/ats/web.php/jobs/ViewJobDetails?job=582817&clientkey=715F4103F5E4D572C92AFE85684343DC",
-   "posted": "2026-12-01",
-   "description": "SUMMARY The Business Intelligence Analyst is responsible for supporting data-driven sales and service initiatives for Kraft Sports + Entertainment ... Full Time Analytics & Data Entry Full-Time On-Site Analysis & Research analytics NFL sports",
-   "score": 77,
-   "why": [
-    "advisory/business: business intelligence",
-    "entry level",
-    "Northeast"
-   ],
-   "first_seen": "2026-12-02"
   },
   {
    "id": "greenhouse:4471118009",
@@ -458,24 +441,6 @@
     "city: san francisco, ca"
    ],
    "first_seen": "2026-11-27"
-  },
-  {
-   "id": "workday:caa/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391",
-   "company": "CAA",
-   "group": "agency",
-   "source": "workday",
-   "title": "CAA ICON Sports Data Analytics Intern \u2013 Summer 2027 (Denver, CO)",
-   "location": "Denver, CO",
-   "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391",
-   "posted": "2026-11-05",
-   "description": "",
-   "score": 68,
-   "why": [
-    "analytics: analytics",
-    "internship / fellowship",
-    "city: denver, co"
-   ],
-   "first_seen": "2026-11-26"
   },
   {
    "id": "sportscareers:wd-caa-JR9391",
@@ -1129,57 +1094,21 @@
    "first_seen": "2026-11-25"
   },
   {
-   "id": "ashby:fa31c080-9bc5-432c-b6e1-5577fcce97e7",
-   "company": "WHOOP",
-   "group": "wearables",
-   "source": "ashby",
-   "title": "Apparel & Accessories Inventory Planner",
-   "location": "Boston, MA",
-   "url": "https://jobs.ashbyhq.com/whoop/fa31c080-9bc5-432c-b6e1-5577fcce97e7",
-   "posted": "2026-10-28",
-   "description": "At WHOOP, we're on a mission to unlock human performance. WHOOP empowers members to perform at a higher level through a deeper understanding of their bodies and daily lives.\n\nAs an Apparel & Accessories Inventory Planner, you will own inventory levels and buy plans for assigned categories and SKUs to support business objectives and achieve financial targets. Reporting to the Senior Inventory Planning Manager, you will manage day-to-day inventory planning and purchasing activities while supporting broader departmental planning initiatives. You will collaborate closely with fellow Inventory Planners, Product Marketing, Go-to-Market (GTM), FP&A, and Operations teams to ensure optimal inventory levels for new product launches, seasonal assortments, and ongoing business needs. The ideal candidate has 3+ years of experience in inventory planning and analysis.\n\nRESPONSIBILITIES:\n\n - Partner with D2C Product Marketing Managers to align inventory plans with product launches, seasonal color stories, and assortment strategies. Develop SKU-level inventory plans across D2C channels and markets to support business needs and product availability.\n\n - Own inventory health and replenishment planning for assigned categories and SKUs. Monitor inventory levels, analyze selling trends, and proactively identify risks and opportunities, including potential stockouts, excess inventory, and slow-moving products. Recommend actions to optimize inventory productivity and availability.\n\n - Translate demand forecasts, sales trends, and product insights into SKU-level buy quantities. Execute purchase orders and adjust purchasing recommendations based on evolving demand, inventory availability, and business priorities.\n\n - Maintain accurate inventory and on-order positions to support the Open-to-Buy (OTB) process. Provide bottom-up analysis of inventory needs, upcoming purchases, and potential risks to inform category-level inventory and financial plans.\n\n - Partner with Supply Chain to align inventory requirements with production lead times, minimum order quantities (MOQs), supplier capacity, and shipping timelines. Proactively identify and communicate potential supply constraints.\n\n - Support inventory allocation and distribution across D2C channels and markets, ensuring the right products are available in the right locations at the right time while balancing customer demand and inventory efficiency.\n\nQUALIFICATIONS:\n\n - 3+ years of experience in inventory management, demand planning, merchandise planning or allocation planning within a consumer goods or innovation-driven industry\n\n - Advanced Excel skills and a strong understanding of retail math required.\n\n - Experience with ERP systems (e.g., NetSuite) and demand and inventory planning platforms (e.g., o9, Anaplan, Blue Yonder, or similar tools) is a plus.\n\n - Experience with AI tools or analytics platforms is a plus, especially for forecasting or demand modeling.\n\n - Strong analytical and problem-solving skills, with the ability to interpret complex data and translate insights into strategic decisions.\n\n - Excellent communication and interpersonal skills; comfortable collaborating with cross-functional teams across operations, supply chain, and marketing.\n\n - Proven ability to thrive in fast-paced, high-growth environments with competing priorities and tight deadlines.\n   \n   \n\nThis role is based in the WHOOP office located in Boston, MA. The successful candidate must be prepared to relocate if necessary to work out of the Boston, MA office.\n\nInterested in the role, but don\u2019t meet every qualification? We encourage you to still apply! At WHOOP, we believe there is much more to a candidate than what is written on paper, and we value character as much as experience. As we continue to build a diverse and inclusive environment, we encourage anyone who is interested in this role to apply.\n\nWHOOP is an Equal Opportunity Employer and participates in E-verify  https://www.e-verify.gov/to determine employment el",
-   "score": 57,
-   "why": [
-    "analyst work in description",
-    "city: boston, ma",
-    "Northeast",
-    "pay up to $110,000"
-   ],
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "workday:dickssportinggoods/job/Customer-Support-Center/Sustainability-Data-Analyst_202640425",
-   "company": "DICK'S Sporting Goods",
-   "group": "brand",
-   "source": "workday",
-   "title": "Sustainability Data Analyst",
-   "location": "Customer Support Center",
-   "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Customer-Support-Center/Sustainability-Data-Analyst_202640425",
-   "posted": "2026-11-03",
-   "description": "",
+   "id": "sportscareers:ukg-8a739aca-fb4a-4f31-801a-73bf95b512f3",
+   "company": "Arizona Cardinals",
+   "group": "NFL \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Analyst, Partnership Solutions Insights",
+   "location": "Tempe, Arizona",
+   "url": "https://recruiting2.ultipro.com/ARI1001CARD/JobBoard/bfe37693-2c0a-46b6-af4e-f984b08a8e7f/OpportunityDetail?opportunityId=8a739aca-fb4a-4f31-801a-73bf95b512f3",
+   "posted": "2026-12-03",
+   "description": "Partnerships & Sponsorship Entry Full-Time On-Site Analysis & Research analytics NFL sports",
    "score": 56,
    "why": [
-    "analytics: data analyst",
+    "analytics: insights",
     "entry level"
    ],
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "workday:dickssportinggoods/job/Customer-Support-Center/Analyst---Floor-Planning_202640488",
-   "company": "DICK'S Sporting Goods",
-   "group": "brand",
-   "source": "workday",
-   "title": "Analyst \u2013 Floor Planning",
-   "location": "Customer Support Center",
-   "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Customer-Support-Center/Analyst---Floor-Planning_202640488",
-   "posted": "2026-11-03",
-   "description": "",
-   "score": 56,
-   "why": [
-    "analytics: analyst",
-    "entry level"
-   ],
-   "first_seen": "2026-11-25"
+   "first_seen": "2026-12-04"
   },
   {
    "id": "workday:nike/job/Beaverton-Oregon/Global-Process-Delivery-Analyst-II_R-98133-1",
@@ -1288,24 +1217,6 @@
     "city: chicago, il"
    ],
    "first_seen": "2026-12-02"
-  },
-  {
-   "id": "sportscareers:gh-prizepicks-8209421003",
-   "company": "PrizePicks",
-   "group": "Sports Betting & Prediction Markets \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Data Science Internship - Spring 2027",
-   "location": "Atlanta, GA preferred, Remote",
-   "url": "https://prizepicks.com/position?gh_jid=8209421003",
-   "posted": "2026-12-02",
-   "description": "Intern Analytics & Data Internship Internship On-Site Analysis & Research analytics Sports Betting & Prediction Markets sports",
-   "score": 50,
-   "why": [
-    "technical: data science",
-    "internship / fellowship",
-    "city: atlanta, ga preferred, remote"
-   ],
-   "first_seen": "2026-12-03"
   },
   {
    "id": "greenhouse:8227553",
