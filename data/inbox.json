@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04",
- "count": 70,
+ "updated": "2026-12-05",
+ "count": 72,
  "jobs": [
   {
    "id": "ashby:66384960-0795-4311-a805-c5cc17c1280c",
@@ -161,7 +161,7 @@
    "title": "CAA ICON Strategic Advisory Intern \u2013 Summer 2027 (Denver, CO)",
    "location": "Denver, CO",
    "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Strategic-Advisory-Intern---Summer-2027--Denver--CO-_JR9390-1",
-   "posted": "2026-11-04",
+   "posted": "2026-11-05",
    "description": "",
    "score": 78,
    "why": [
@@ -170,24 +170,6 @@
     "city: denver, co"
    ],
    "first_seen": "2026-11-26"
-  },
-  {
-   "id": "sportscareers:two-2201006",
-   "company": "D.C. United",
-   "group": "MLS \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Analyst, CRM & Strategy",
-   "location": "Washington, DC",
-   "url": "https://www.teamworkonline.com/soccer-jobs/dc-united/d-c--united/analyst-crm-strategy-2201006",
-   "posted": "2026-11-24",
-   "description": "Entry Level Marketing & Brand Entry Full-Time On-Site Analysis & Research analytics MLS sports",
-   "score": 78,
-   "why": [
-    "advisory/business: strategy",
-    "entry level",
-    "city: washington, dc"
-   ],
-   "first_seen": "2026-11-27"
   },
   {
    "id": "sportscareers:gh-fanaticscollectibles-4507770009",
@@ -224,6 +206,24 @@
     "city: minneapolis, mn"
    ],
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "sportscareers:two-2202266",
+   "company": "Nashville SC",
+   "group": "MLS \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Analyst, Business Strategy & Analytics",
+   "location": "Nashville, TN",
+   "url": "https://www.teamworkonline.com/soccer-jobs/nashville-sc/nashville-sc/analyst-business-strategy-analytics-2202266",
+   "posted": "2026-12-04",
+   "description": "Entry Level Analytics & Data Entry Full-Time On-Site Analysis & Research analytics MLS sports",
+   "score": 78,
+   "why": [
+    "advisory/business: strategy & analytics",
+    "entry level",
+    "city: nashville, tn"
+   ],
+   "first_seen": "2026-12-05"
   },
   {
    "id": "sportscareers:two-2200828",
@@ -339,23 +339,6 @@
    "first_seen": "2026-12-03"
   },
   {
-   "id": "sportscareers:oracle-CX_6001-90886",
-   "company": "Caesars Sportsbook",
-   "group": "Sports Betting & Prediction Markets \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Financial Analyst (Las Vegas)",
-   "location": "Las Vegas, NV, United States",
-   "url": "https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/90886",
-   "posted": "2026-10-20",
-   "description": "Hybrid Finance & Accounting Entry Full-Time Hybrid Business Administration Sports Betting & Prediction Markets sports",
-   "score": 72,
-   "why": [
-    "advisory/business: financial analyst",
-    "entry level"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
    "id": "sportscareers:dayforce-bensonenterprises-2891",
    "company": "New Orleans Saints/Pelicans",
    "group": "NBA \u00b7 via SportsCareers",
@@ -441,6 +424,24 @@
     "city: san francisco, ca"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "workday:caa/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391",
+   "company": "CAA",
+   "group": "agency",
+   "source": "workday",
+   "title": "CAA ICON Sports Data Analytics Intern \u2013 Summer 2027 (Denver, CO)",
+   "location": "Denver, CO",
+   "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391",
+   "posted": "2026-11-05",
+   "description": "",
+   "score": 68,
+   "why": [
+    "analytics: analytics",
+    "internship / fellowship",
+    "city: denver, co"
+   ],
+   "first_seen": "2026-11-26"
   },
   {
    "id": "sportscareers:wd-caa-JR9391",
@@ -692,21 +693,21 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "sportscareers:wd-mlse-JR0000938",
-   "company": "Toronto Raptors (MLSE)",
-   "group": "NBA \u00b7 via SportsCareers",
+   "id": "sportscareers:two-2202175",
+   "company": "Washington Commanders",
+   "group": "NFL \u00b7 via SportsCareers",
    "source": "sportscareers",
-   "title": "Coordinator, Talent Strategy",
-   "location": "Scotiabank Arena",
-   "url": "https://mlse.wd3.myworkdayjobs.com/en-US/MLSE/job/Toronto-Ontario/Coordinator--Talent-Strategy_JR0000938",
-   "posted": "2026-11-11",
-   "description": "Administration & Executive Entry Full-Time On-Site Business Administration NBA sports",
+   "title": "Financial Analyst, FP&A",
+   "location": "College Park , MD, Hybrid",
+   "url": "https://www.teamworkonline.com/football-jobs/washington-commanders-jobs/washington-commanders-jobs/financial-analyst-fp-a-2202175",
+   "posted": "2026-12-04",
+   "description": "Manager Finance & Accounting Mid Full-Time Hybrid Business Administration NFL sports",
    "score": 66,
    "why": [
-    "advisory/business: strategy",
+    "advisory/business: financial analyst",
     "entry level"
    ],
-   "first_seen": "2026-11-27"
+   "first_seen": "2026-12-05"
   },
   {
    "id": "greenhouse:8189302",
@@ -745,15 +746,15 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "greenhouse:8399965",
+   "id": "greenhouse:8414013",
    "company": "Peloton",
    "group": "fitness tech",
    "source": "greenhouse",
    "title": "Data Scientist",
    "location": "New York, New York",
-   "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399965",
-   "posted": "2026-12-02",
-   "description": "ABOUT THE ROLE Peloton is evolving from a pioneer in connected fitness into a comprehensive wellness ecosystem powered by innovation and data. We are looking for a Data Scientist to join our Product Analytics team and spearhead strategic initiatives focused on subscription engagement\u2014including account activation and cancellation saves. Partnering closely with Product, Engineering, and Design, you will turn complex behavioral data into clear, actionable strategies that elevate the member experience, optimize conversion rates, and directly shape our product roadmap. YOUR DAILY IMPACT AT PELOTON Own end-to-end analytics for core engagement and e-commerce funnel initiatives\u2014defining success metrics, conducting deep-dive behavioral analyses, and translating member trends into compelling data stories that influence senior stakeholders Partner with Product Managers to design, launch, and evaluate rigorous A/B and multivariate tests while advocating for clean data instrumentation and experimentation best practices Develop and maintain automated dashboards to track core KPIs, proactively surfacing opportunities to optimize digital performance across our web and app ecosystems YOU BRING TO PELOTON 3+ years of analytics experience in a tech, digital product, or e-commerce environment, backed by a Bachelor\u2019s or Master\u2019s degree in a quantitative field (e.g., Statistics, Data Science, Economics, Computer Science) Fluency in SQL and Python, paired with hands-on experience in product analytics platforms (Amplitude, Mixpanel, or Google Analytics), BI visualization tools (Hex, Looker, or Tableau), and rigorous statistical A/B testing methodologies A user-first, autonomous collaborator who excels at influencing product direction through data storytelling and actively integrates modern AI tools into analytical workflows Applicants must be currently authorized to work in the United States on a full-time basis. This role is not eligible for visa sponsorship, including H-1B transfers. #LI-KN1 #LI-Hybrid The base salary range represents the low and high end of the anticipated salary range for this position based at our New York City headquarters. The actual base salary offered for this position will depend on numerous factors including, without limitation, experience and business objectives and if the location for the job changes. Our base salary is just one component of Peloton\u2019s competitive total rewards strategy that also includes annual equity awards and an Employee Stock Purchase Plan as well as other region-specific health and welfare benefits. As an organization, one of our top priorities is to maintain the health and wellbeing for our employees and their family. To achieve this goal, we offer robust and comprehensive benefits including: Medical, dental and vision insurance&nbsp; Generous paid time off policy Short-term and long-term disability Access to mental health services 401k, tuition reimbursement and student loan paydown plans Employee Stock Purchase Plan Fertility and adoption support and up to 18 weeks of paid parental leave&nbsp; Child care and family care discounts Free access to Peloton Digital App and apparel and product discounts Commuter benefits and Citi Bike Discount Pet insurance and so much more! Base Salary Range $140,389 &mdash; $168,467 USD &nbsp; ABOUT PELOTON: Peloton (NASDAQ: PTON) provides Members with expert instruction, and world class content to create impactful and entertaining workout experiences for anyone, anywhere and at any stage in their fitness journey. At home, outdoors, traveling, or at the gym, Peloton brings together innovative hardware, distinctive software, and exclusive content. Founded in 2012 and headquartered in New York City, Peloton has millions of Members across the US, UK, Canada, Germany, Australia, and Austria. For more information, visit www.onepeloton.com. Peloton is an equal opportunity employer and complies with all applicable federal, state, and local fair employment practices laws. Eq",
+   "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8414013",
+   "posted": "2026-12-04",
+   "description": "ABOUT THE ROLE Peloton is evolving from a pioneer in connected fitness into a comprehensive wellness ecosystem powered by innovation and data. We are looking for a Data Scientist to join our Product Analytics team and spearhead strategic initiatives focused on driving member engagement through habit formation and improved onboarding. Partnering closely with Product, Engineering, and Design, you will turn complex behavioral data into clear, actionable strategies that elevate the member experience, and directly shape our product roadmap. YOUR DAILY IMPACT AT PELOTON Own end-to-end analytics for core Connected Fitness and App Engagement initiatives\u2014defining success metrics, conducting deep-dive behavioral analyses, and translating member trends into compelling data stories that influence senior stakeholders Partner with Product Managers to design, launch, and evaluate rigorous A/B and multivariate tests while advocating for clean data instrumentation and experimentation best practices Develop and maintain automated dashboards to track core KPIs, proactively surfacing opportunities to improve the experiences for our members and our business YOU BRING TO PELOTON 3+ years of analytics experience in a tech, digital product, or e-commerce environment, backed by a Bachelor\u2019s or Master\u2019s degree in a quantitative field (e.g., Statistics, Data Science, Economics, Computer Science) Fluency in SQL and Python, paired with hands-on experience in product analytics platforms (Amplitude, Mixpanel, or Google Analytics), BI visualization tools (Hex, Looker, or Tableau), and rigorous statistical A/B testing methodologies A user-first, autonomous collaborator who excels at influencing product direction through data storytelling and actively integrates modern AI tools into analytical workflows Applicants must be currently authorized to work in the United States on a full-time basis. This role is not eligible for visa sponsorship, including H-1B transfers. #LI-KN1 #LI-Hybrid The base salary range represents the low and high end of the anticipated salary range for this position based at our New York City headquarters. The actual base salary offered for this position will depend on numerous factors including, without limitation, experience and business objectives and if the location for the job changes. Our base salary is just one component of Peloton\u2019s competitive total rewards strategy that also includes annual equity awards and an Employee Stock Purchase Plan as well as other region-specific health and welfare benefits. As an organization, one of our top priorities is to maintain the health and wellbeing for our employees and their family. To achieve this goal, we offer robust and comprehensive benefits including: Medical, dental and vision insurance&nbsp; Generous paid time off policy Short-term and long-term disability Access to mental health services 401k, tuition reimbursement and student loan paydown plans Employee Stock Purchase Plan Fertility and adoption support and up to 18 weeks of paid parental leave&nbsp; Child care and family care discounts Free access to Peloton Digital App and apparel and product discounts Commuter benefits and Citi Bike Discount Pet insurance and so much more! Base Salary Range $140,389 &mdash; $168,467 USD &nbsp; ABOUT PELOTON: Peloton (NASDAQ: PTON) provides Members with expert instruction, and world class content to create impactful and entertaining workout experiences for anyone, anywhere and at any stage in their fitness journey. At home, outdoors, traveling, or at the gym, Peloton brings together innovative hardware, distinctive software, and exclusive content. Founded in 2012 and headquartered in New York City, Peloton has millions of Members across the US, UK, Canada, Germany, Australia, and Austria. For more information, visit www.onepeloton.com. Peloton is an equal opportunity employer and complies with all applicable federal, state, and local fair employment practices laws. Equal employment opportunity has ",
    "score": 63,
    "why": [
     "technical: data scientist",
@@ -761,7 +762,24 @@
     "Northeast",
     "pay up to $168,467"
    ],
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "sportscareers:cs-arizona-27916",
+   "company": "Arizona Wildcats",
+   "group": "NCAA \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Analyst, Football (Athletics)",
+   "location": "Tucson, AZ",
+   "url": "https://arizona.csod.com/ux/ats/careersite/4/home/requisition/27916?c=arizona",
+   "posted": "2026-12-04",
+   "description": "Essential Functions/Responsibilites: Provide assistance to Head Coach, Defensive Coordinator, Offensive Coordinator, Special Teams Coordinator and Director of Recruiting as assigned. Type and print documents created by assistant coaches. Copy and distribute weekly opponent Defensive, Offensive or Sp Football Operations Entry Full-Time On-Site Hands-on Operations NCAA sports",
+   "score": 62,
+   "why": [
+    "analytics: analyst",
+    "entry level"
+   ],
+   "first_seen": "2026-12-05"
   },
   {
    "id": "sportscareers:two-2200440",
@@ -1111,21 +1129,38 @@
    "first_seen": "2026-12-04"
   },
   {
-   "id": "workday:nike/job/Beaverton-Oregon/Global-Process-Delivery-Analyst-II_R-98133-1",
-   "company": "Nike",
+   "id": "workday:dickssportinggoods/job/Customer-Support-Center/Sustainability-Data-Analyst_202640425",
+   "company": "DICK'S Sporting Goods",
    "group": "brand",
    "source": "workday",
-   "title": "Global Process Delivery Analyst II",
-   "location": "Beaverton, Oregon",
-   "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Global-Process-Delivery-Analyst-II_R-98133-1",
-   "posted": "2026-11-30",
+   "title": "Sustainability Data Analyst",
+   "location": "Customer Support Center",
+   "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Customer-Support-Center/Sustainability-Data-Analyst_202640425",
+   "posted": "2026-11-05",
+   "description": "",
+   "score": 56,
+   "why": [
+    "analytics: data analyst",
+    "entry level"
+   ],
+   "first_seen": "2026-11-25"
+  },
+  {
+   "id": "workday:dickssportinggoods/job/Customer-Support-Center/Analyst---Floor-Planning_202640488",
+   "company": "DICK'S Sporting Goods",
+   "group": "brand",
+   "source": "workday",
+   "title": "Analyst \u2013 Floor Planning",
+   "location": "Customer Support Center",
+   "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Customer-Support-Center/Analyst---Floor-Planning_202640488",
+   "posted": "2026-11-05",
    "description": "",
    "score": 56,
    "why": [
     "analytics: analyst",
     "entry level"
    ],
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-11-25"
   },
   {
    "id": "greenhouse:8227548",

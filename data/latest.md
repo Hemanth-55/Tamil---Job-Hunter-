@@ -1,9 +1,12 @@
-# Job Hunter · 04 Dec 2026
+# Job Hunter · 05 Dec 2026
 
-**70** open roles fit · **1** new today · 6,581 postings read from 50 employer boards
+**72** open roles fit · **4** new today · 6,723 postings read from 50 employer boards
 
 | Fit | Role | Company | Location | Posted |
 |:-:|---|---|---|---|
-| 56 | [Analyst, Partnership Solutions Insights](https://recruiting2.ultipro.com/ARI1001CARD/JobBoard/bfe37693-2c0a-46b6-af4e-f984b08a8e7f/OpportunityDetail?opportunityId=8a739aca-fb4a-4f31-801a-73bf95b512f3) | Arizona Cardinals | Tempe, Arizona | 2026-12-03 |
+| 78 | [Analyst, Business Strategy & Analytics](https://www.teamworkonline.com/soccer-jobs/nashville-sc/nashville-sc/analyst-business-strategy-analytics-2202266) | Nashville SC | Nashville, TN | 2026-12-04 |
+| 66 | [Financial Analyst, FP&A](https://www.teamworkonline.com/football-jobs/washington-commanders-jobs/washington-commanders-jobs/financial-analyst-fp-a-2202175) | Washington Commanders | College Park , MD, Hybrid | 2026-12-04 |
+| 63 | [Data Scientist](https://careers.onepeloton.com/en/all-jobs/?gh_jid=8414013) | Peloton | New York, New York | 2026-12-04 |
+| 62 | [Analyst, Football (Athletics)](https://arizona.csod.com/ux/ats/careersite/4/home/requisition/27916?c=arizona) | Arizona Wildcats | Tucson, AZ | 2026-12-04 |
 
 <sub>Every link goes to the employer's own job board. Résumés are tailored in a Claude session: say "Tamil, hunt".</sub>
