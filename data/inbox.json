@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "count": 72,
  "jobs": [
   {
@@ -161,7 +161,7 @@
    "title": "CAA ICON Strategic Advisory Intern \u2013 Summer 2027 (Denver, CO)",
    "location": "Denver, CO",
    "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Strategic-Advisory-Intern---Summer-2027--Denver--CO-_JR9390-1",
-   "posted": "2026-11-05",
+   "posted": "2026-11-06",
    "description": "",
    "score": 78,
    "why": [
@@ -433,7 +433,7 @@
    "title": "CAA ICON Sports Data Analytics Intern \u2013 Summer 2027 (Denver, CO)",
    "location": "Denver, CO",
    "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391",
-   "posted": "2026-11-05",
+   "posted": "2026-11-06",
    "description": "",
    "score": 68,
    "why": [
@@ -460,6 +460,24 @@
     "city: denver, co"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "sportscareers:two-2202309",
+   "company": "Chicago Fire FC",
+   "group": "MLS \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Data Analyst Intern",
+   "location": "Chicago, IL",
+   "url": "https://www.teamworkonline.com/soccer-jobs/chicago-fire-fc/chicago-fire/data-analyst-intern-2202309",
+   "posted": "2026-12-05",
+   "description": "Intern Soccer Operations Internship Part-Time On-Site Analysis & Research analytics MLS sports",
+   "score": 68,
+   "why": [
+    "analytics: data analyst",
+    "internship / fellowship",
+    "city: chicago, il"
+   ],
+   "first_seen": "2026-12-06"
   },
   {
    "id": "sportscareers:ukg-fc0931e9-72b3-495b-a339-49f4cb1e8f2c",
@@ -901,23 +919,6 @@
    "first_seen": "2026-12-03"
   },
   {
-   "id": "sportscareers:two-2200495",
-   "company": "Frisco RoughRiders",
-   "group": "MiLB \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Business Analytics Coordinator",
-   "location": "Frisco, TX",
-   "url": "https://www.teamworkonline.com/baseball-jobs/texasleague/frisco-roughriders-29334/business-analytics-coordinator-2200495",
-   "posted": "2026-11-19",
-   "description": "Entry Level Analytics & Data Entry Full-Time On-Site Analysis & Research analytics MiLB sports",
-   "score": 62,
-   "why": [
-    "analytics: analytics",
-    "entry level"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
    "id": "sportscareers:gh-athleticsbusinessops-8959070002",
    "company": "Las Vegas Athletics",
    "group": "MLB \u00b7 via SportsCareers",
@@ -1136,7 +1137,7 @@
    "title": "Sustainability Data Analyst",
    "location": "Customer Support Center",
    "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Customer-Support-Center/Sustainability-Data-Analyst_202640425",
-   "posted": "2026-11-05",
+   "posted": "2026-11-06",
    "description": "",
    "score": 56,
    "why": [
@@ -1153,7 +1154,7 @@
    "title": "Analyst \u2013 Floor Planning",
    "location": "Customer Support Center",
    "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Customer-Support-Center/Analyst---Floor-Planning_202640488",
-   "posted": "2026-11-05",
+   "posted": "2026-11-06",
    "description": "",
    "score": 56,
    "why": [
