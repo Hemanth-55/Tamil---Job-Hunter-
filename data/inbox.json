@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08",
- "count": 66,
+ "updated": "2026-12-10",
+ "count": 76,
  "jobs": [
   {
    "id": "ashby:66384960-0795-4311-a805-c5cc17c1280c",
@@ -21,25 +21,6 @@
     "pay up to $125,000"
    ],
    "first_seen": "2026-12-01"
-  },
-  {
-   "id": "greenhouse:7826517003",
-   "company": "PrizePicks",
-   "group": "betting & fantasy",
-   "source": "greenhouse",
-   "title": "Business Intelligence Analyst - Game Ops",
-   "location": "Atlanta, GA preferred, Remote",
-   "url": "https://prizepicks.com/position?gh_jid=7826517003",
-   "posted": "2026-12-01",
-   "description": "At PrizePicks, we are the fastest-growing sports company in North America, as recognized by Inc. 5000. As the leading platform for Daily Fantasy Sports, we cover a diverse range of sports leagues, including the NFL, NBA, and Esports titles like League of Legends and Counter-Strike. Our team of over 550 employees thrives in an inclusive culture that values individuals from diverse backgrounds, regardless of their level of sports fandom. Ready to reimagine the DFS industry together?&nbsp; This role is a data-centric hire for the Game Operations Business Intelligence team whose mission is to \u201cEmpower Game Operations with specialized analyses, tools, and expertise that enhance outcomes.\" What you\u2019ll do: Distill datasets into recommendations with clear visualizations and concise talking points. Scope and complete ad-hoc data requests about game mechanics, product, or user performance. Build, document, and maintain easy-to-use and insightful dashboards and reusable analyses. Partner with Game Operations and Product to address data, performance, and process gaps. Enhance datasets to increase usability and ability to perform nuanced analysis and reporting. Provide subject matter expertise on data, pricing, users, and game operations or mechanics. What you have: Bachelor\u2019s degree or equivalent experience in statistics, finance, math, or business analysis. Advanced technical experience with SQL, data visualization (e.g., Tableau), and Excel formulas.&nbsp; Advanced experience in an analyst, gaming, consulting, finance, or data science role. Extensive knowledge or experience in sports, gaming, DFS, pricing, trading, or finance. Organized, reliable, curious, professional, communicative, and growth-oriented team player.&nbsp; Demonstrated ability with data-driven critical thinking, problem-solving, and recommendations. What makes you stand out: Experience playing or optimizing play at a competitive level within sports, DFS, or other games.&nbsp; Personal projects related to sports, gaming, trading, pricing, DFS, Prediction Markets, or finance. Knowledge or experience with Python, R, MATLAB, or other programming languages. Where you\u2019ll live: While we prefer candidates based in Atlanta, we are open to qualified applicants from anywhere in the U.S. and are willing to consider remote candidates. #LI-Remote&nbsp; Working at PrizePicks: The typical salary range for this position is $80,000 to $110,000. At PrizePicks, we consider your role, level, and where you'll be working when determining our salary ranges. The compensation info you see on our job postings gives you an idea of the starting pay range for the position. Your actual pay within that range will depend on your specific work location, as well as your skills, experience, and education. Your recruiter will be happy to chat more about the specific pay range for your location and how we arrived at it during the hiring process.&nbsp; This application period will remain open for 30 days. We\u2019re committed to finding the best candidate, so this date may be adjusted, and any changes will be reflected in this posting. Date Posted:&nbsp; 8/5/2026 Date Posted: 10/2/26 &nbsp; Benefits you\u2019ll receive: In addition to your great compensation package, full-time employees will be eligible for the following perks:&nbsp; Company-subsidized medical, dental, &amp; vision plans&nbsp; 401(k) plan with company match Annual bonus Flexible PTO to encourage a healthy work/life balance (2 weeks STRONGLY encouraged!) Generous paid leave programs, including 16-week paid parental leave and disability benefits Workplace flexibility and modern work schedules focused on getting the job done, not hours clocked Company-wide in-person events and team outings Lifestyle enhancement program Company equipment provided (Windows &amp; Mac options) Annual performance reviews with opportunities for growth and career development You must be authorized to work for any employer in the U.S.&nbsp; We are unable to sponsor or take over ",
-   "score": 98,
-   "why": [
-    "advisory/business: business intelligence",
-    "entry level",
-    "city: atlanta, ga preferred, remote",
-    "pay up to $110,000"
-   ],
-   "first_seen": "2026-12-02"
   },
   {
    "id": "greenhouse:6144732004",
@@ -154,6 +135,24 @@
    "first_seen": "2026-11-25"
   },
   {
+   "id": "workday:caa/job/Denver-CO/CAA-ICON-Strategic-Advisory-Intern---Summer-2027--Denver--CO-_JR9390-1",
+   "company": "CAA",
+   "group": "agency",
+   "source": "workday",
+   "title": "CAA ICON Strategic Advisory Intern \u2013 Summer 2027 (Denver, CO)",
+   "location": "Denver, CO",
+   "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Strategic-Advisory-Intern---Summer-2027--Denver--CO-_JR9390-1",
+   "posted": "2026-11-10",
+   "description": "",
+   "score": 78,
+   "why": [
+    "advisory/business: advisory",
+    "internship / fellowship",
+    "city: denver, co"
+   ],
+   "first_seen": "2026-11-26"
+  },
+  {
    "id": "sportscareers:gh-fanaticscollectibles-4507770009",
    "company": "Fanatics",
    "group": "Sports Betting & Prediction Markets \u00b7 via SportsCareers",
@@ -265,6 +264,23 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "sportscareers:pa-ncstate-238240",
+   "company": "NC State Wolfpack",
+   "group": "NCAA \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Recruiting Strategy Coordinator",
+   "location": "Raleigh, NC",
+   "url": "https://jobs.ncsu.edu/postings/238240",
+   "posted": "2026-12-09",
+   "description": "Posting Number PG195086EP Internal Recruitment No Working Title Recruiting Strategy Coordinator Anticipated Hiring Range Commensurate with experience Work Schedule M-F 8am-5pm with nights, weekends and holidays as needed Job Location Raleigh, NC Department Athletics - Football About the Department T Football Operations Entry Full-Time On-Site Analysis & Research analytics NCAA sports",
+   "score": 72,
+   "why": [
+    "advisory/business: strategy",
+    "entry level"
+   ],
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "sportscareers:dayforce-bensonenterprises-2891",
    "company": "New Orleans Saints/Pelicans",
    "group": "NBA \u00b7 via SportsCareers",
@@ -334,6 +350,24 @@
    "first_seen": "2026-12-08"
   },
   {
+   "id": "sportscareers:wd-nba-JR001241",
+   "company": "NBA League Office",
+   "group": "NBA \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Graphic Designer, Partnership Strategy & Design, GPS",
+   "location": "New York, USA",
+   "url": "https://nba.wd108.myworkdayjobs.com/en-US/nbacareers/job/New-York-USA/Graphic-Designer--Partnership-Strategy---Design--GPS_JR001241",
+   "posted": "2026-12-09",
+   "description": "Full time Partnerships & Sponsorship Mid Full-Time Hybrid Creative & Content NBA sports",
+   "score": 71,
+   "why": [
+    "advisory/business: strategy",
+    "city: new york, usa",
+    "Northeast"
+   ],
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "sportscareers:two-2197401",
    "company": "New York Islanders",
    "group": "NHL \u00b7 via SportsCareers",
@@ -368,6 +402,24 @@
     "city: san francisco, ca"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "workday:caa/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391",
+   "company": "CAA",
+   "group": "agency",
+   "source": "workday",
+   "title": "CAA ICON Sports Data Analytics Intern \u2013 Summer 2027 (Denver, CO)",
+   "location": "Denver, CO",
+   "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391",
+   "posted": "2026-11-10",
+   "description": "",
+   "score": 68,
+   "why": [
+    "analytics: analytics",
+    "internship / fellowship",
+    "city: denver, co"
+   ],
+   "first_seen": "2026-11-26"
   },
   {
    "id": "sportscareers:wd-caa-JR9391",
@@ -424,6 +476,24 @@
    "first_seen": "2026-12-03"
   },
   {
+   "id": "workday:dickssportinggoods/job/Remote---US/Loss-Prevention-Analyst--REMOTE-_202643387",
+   "company": "DICK'S Sporting Goods",
+   "group": "brand",
+   "source": "workday",
+   "title": "Loss Prevention Analyst (REMOTE)",
+   "location": "Remote - US",
+   "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Remote---US/Loss-Prevention-Analyst--REMOTE-_202643387",
+   "posted": "2026-12-10",
+   "description": "",
+   "score": 68,
+   "why": [
+    "analytics: analyst",
+    "entry level",
+    "city: remote - us"
+   ],
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "sportscareers:two-2200425",
    "company": "Detroit Tigers",
    "group": "MLB \u00b7 via SportsCareers",
@@ -442,6 +512,24 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "sportscareers:ashby-efe76d6e-102b-4491-9c56-ded506d73284",
+   "company": "FloSports",
+   "group": "Media \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Corporate Development Analyst",
+   "location": "Austin, TX",
+   "url": "https://jobs.ashbyhq.com/flosports/efe76d6e-102b-4491-9c56-ded506d73284",
+   "posted": "2026-11-25",
+   "description": "FloSports is a world-class sports media company strategically positioned to be the essential destination for passionate sports fans, delighting them with live event coverage, breaking news, highlights, stats, rankings, and team and player profiles. We are growing Our Sports every day by continuin Full-time Media sports",
+   "score": 68,
+   "why": [
+    "analytics: analyst",
+    "entry level",
+    "city: austin, tx"
+   ],
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "sportscareers:two-2199538",
    "company": "Houston Rockets",
    "group": "NBA \u00b7 via SportsCareers",
@@ -458,6 +546,24 @@
     "city: houston, tx"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "sportscareers:gh-la28careers-8201111003",
+   "company": "LA28",
+   "group": "Olympic & Governing Bodies \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Associate, Mapping and Spatial Insights",
+   "location": "Los Angeles, California, United States",
+   "url": "https://job-boards.greenhouse.io/la28careers/jobs/8201111003",
+   "posted": "2026-11-13",
+   "description": "Olympic & Governing Bodies sports",
+   "score": 68,
+   "why": [
+    "analytics: insights",
+    "entry level",
+    "city: los angeles, california, unite"
+   ],
+   "first_seen": "2026-12-10"
   },
   {
    "id": "sportscareers:two-2202549",
@@ -602,6 +708,23 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "workday:caa/job/Los-Angeles-CA/Assistant--Strategic-Client-Advisory_JR9588",
+   "company": "CAA",
+   "group": "agency",
+   "source": "workday",
+   "title": "Assistant, Strategic Client Advisory",
+   "location": "Los Angeles, CA",
+   "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Assistant--Strategic-Client-Advisory_JR9588",
+   "posted": "2026-12-08",
+   "description": "",
+   "score": 66,
+   "why": [
+    "advisory/business: advisory",
+    "city: los angeles, ca"
+   ],
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "sportscareers:ukg-15e8ab08-1e62-462c-a556-b3877387784a",
    "company": "Calgary Flames",
    "group": "NHL \u00b7 via SportsCareers",
@@ -617,6 +740,23 @@
     "entry level"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "sportscareers:ukg-328c9f61-586b-494d-aa84-93ed1a6742aa",
+   "company": "IndyCar",
+   "group": "Motorsports \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Accounting and Finance Analyst, IMS",
+   "location": "Indianapolis, Indiana",
+   "url": "https://recruiting.ultipro.com/PEN1024PMCO/JobBoard/5ad6ac0e-0d86-4154-b9b5-d663b091efca/OpportunityDetail?opportunityId=328c9f61-586b-494d-aa84-93ed1a6742aa",
+   "posted": "2026-11-24",
+   "description": "Motorsports sports",
+   "score": 66,
+   "why": [
+    "advisory/business: finance analyst",
+    "entry level"
+   ],
+   "first_seen": "2026-12-10"
   },
   {
    "id": "sportscareers:two-2202175",
@@ -672,23 +812,23 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "greenhouse:8414013",
+   "id": "greenhouse:8414015",
    "company": "Peloton",
    "group": "fitness tech",
    "source": "greenhouse",
-   "title": "Data Scientist",
+   "title": "Marketing Data Scientist",
    "location": "New York, New York",
-   "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8414013",
-   "posted": "2026-12-04",
-   "description": "ABOUT THE ROLE Peloton is evolving from a pioneer in connected fitness into a comprehensive wellness ecosystem powered by innovation and data. We are looking for a Data Scientist to join our Product Analytics team and spearhead strategic initiatives focused on driving member engagement through habit formation and improved onboarding. Partnering closely with Product, Engineering, and Design, you will turn complex behavioral data into clear, actionable strategies that elevate the member experience, and directly shape our product roadmap. YOUR DAILY IMPACT AT PELOTON Own end-to-end analytics for core Connected Fitness and App Engagement initiatives\u2014defining success metrics, conducting deep-dive behavioral analyses, and translating member trends into compelling data stories that influence senior stakeholders Partner with Product Managers to design, launch, and evaluate rigorous A/B and multivariate tests while advocating for clean data instrumentation and experimentation best practices Develop and maintain automated dashboards to track core KPIs, proactively surfacing opportunities to improve the experiences for our members and our business YOU BRING TO PELOTON 3+ years of analytics experience in a tech, digital product, or e-commerce environment, backed by a Bachelor\u2019s or Master\u2019s degree in a quantitative field (e.g., Statistics, Data Science, Economics, Computer Science) Fluency in SQL and Python, paired with hands-on experience in product analytics platforms (Amplitude, Mixpanel, or Google Analytics), BI visualization tools (Hex, Looker, or Tableau), and rigorous statistical A/B testing methodologies A user-first, autonomous collaborator who excels at influencing product direction through data storytelling and actively integrates modern AI tools into analytical workflows Applicants must be currently authorized to work in the United States on a full-time basis. This role is not eligible for visa sponsorship, including H-1B transfers. #LI-KN1 #LI-Hybrid The base salary range represents the low and high end of the anticipated salary range for this position based at our New York City headquarters. The actual base salary offered for this position will depend on numerous factors including, without limitation, experience and business objectives and if the location for the job changes. Our base salary is just one component of Peloton\u2019s competitive total rewards strategy that also includes annual equity awards and an Employee Stock Purchase Plan as well as other region-specific health and welfare benefits. As an organization, one of our top priorities is to maintain the health and wellbeing for our employees and their family. To achieve this goal, we offer robust and comprehensive benefits including: Medical, dental and vision insurance&nbsp; Generous paid time off policy Short-term and long-term disability Access to mental health services 401k, tuition reimbursement and student loan paydown plans Employee Stock Purchase Plan Fertility and adoption support and up to 18 weeks of paid parental leave&nbsp; Child care and family care discounts Free access to Peloton Digital App and apparel and product discounts Commuter benefits and Citi Bike Discount Pet insurance and so much more! Base Salary Range $140,389 &mdash; $168,467 USD &nbsp; ABOUT PELOTON: Peloton (NASDAQ: PTON) provides Members with expert instruction, and world class content to create impactful and entertaining workout experiences for anyone, anywhere and at any stage in their fitness journey. At home, outdoors, traveling, or at the gym, Peloton brings together innovative hardware, distinctive software, and exclusive content. Founded in 2012 and headquartered in New York City, Peloton has millions of Members across the US, UK, Canada, Germany, Australia, and Austria. For more information, visit www.onepeloton.com. Peloton is an equal opportunity employer and complies with all applicable federal, state, and local fair employment practices laws. Equal employment opportunity has ",
+   "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8414015",
+   "posted": "2026-12-02",
+   "description": "ABOUT THE ROLE We are looking for a Data Scientist specializing in Marketing Mix Modeling (MMM) to help build, maintain, and scale our in-house global marketing measurement capability. In this role, you will contribute to the development, validation, and execution of statistical models that measure the incremental impact of marketing investment across channels, funnel stages, products, and business outcomes. The ideal candidate brings hands-on experience in marketing measurement or econometric modeling, strong statistical programming skills, and a knack for translating analytical findings into clear business insights. You will work directly with model code, collaborate closely with senior data scientists and engineering partners, and partner with Marketing, Media, and Finance teams to inform budget and strategy decisions. YOUR DAILY IMPACT AT PELOTON Develop, update, and run global Marketing Mix Models measuring incremental marketing impact across channels, products, and markets Work directly with underlying modeling code (custom Bayesian models and established MMM frameworks) to debug, test, and refine model specifications Implement and evaluate adstock/carryover transformations and response curves, accounting for differences between upper-funnel brand media and lower-funnel performance channels Incorporate baseline and control variables\u2014such as seasonality, promotions, pricing, product availability, and macroeconomic factors\u2014to isolate true marketing incrementality Run model diagnostics to evaluate fit, stability, multicollinearity, and confounding, and validate results using holdouts, out-of-sample testing, and experimental benchmarks Contribute to models that measure media\u2019s impact on intermediate outcomes, including brand health metrics and organic/direct traffic Generate channel-level response and saturation curves to quantify diminishing marginal returns, incremental CAC, ROI, and marginal effectiveness Run marketing budget optimization and scenario-planning analyses that incorporate real-world constraints (e.g., min/max spend caps, seasonality, and channel scalability) to help teams evaluate different spend strategies Analyze model outputs to uncover the \"why\" behind shifts in marketing performance\u2014distinguishing between changes in spend levels, media efficiency, audience strategy, channel mix, and market conditions Partner closely with Media and Marketing teams to ensure model assumptions and findings reflect how campaigns are actually planned, bought, and optimized Build clear, structured presentations for Marketing, Media, and Finance partners that explain model results, key drivers, uncertainty, and actionable recommendations Partner with Data Engineering and Analytics teams to maintain reliable data pipelines supporting recurring MMM refreshes Help automate model data ingestion, execution, QA checks, and reporting workflows Maintain clear documentation and adhere to QA standards and governance processes to keep our modeling workflows repeatable and scalable YOU BRING TO PELOTON 2\u20134 years of professional experience in Data Science, Marketing Science, Marketing Analytics, Econometrics, or a related quantitative field Hands-on experience building or working with Marketing Mix Models (MMM), econometric models, or causal inference/incrementality measurement Solid understanding of MMM concepts, including adstock/carryover effects, response and saturation curves, diminishing returns, baseline/control variables, and model validation Strong statistical programming skills in Python and/or R, with the ability to read, debug, and modify existing modeling codebases Familiarity with marketing performance metrics and concepts (incrementality, CAC, ROI, marginal returns, attribution, and funnel dynamics) Ability to translate technical model outputs into clear visualizations, narratives, and practical recommendations for non-technical stakeholders Strong collaborative skills with experience working cross-functionally alongside Mar",
    "score": 63,
    "why": [
     "technical: data scientist",
     "city: new york, new york",
     "Northeast",
-    "pay up to $168,467"
+    "pay up to $166,100"
    ],
-   "first_seen": "2026-12-05"
+   "first_seen": "2026-12-10"
   },
   {
    "id": "sportscareers:cs-arizona-27916",
@@ -844,6 +984,23 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "sportscareers:adp-79875354-9201260818626_1",
+   "company": "Minnesota Vikings",
+   "group": "NFL \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Business Analytics & Insights Associate",
+   "location": "Eagan, MN",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=79875354-b46d-4cef-b74b-aff52f5942af&ccId=19000101_000001&lang=en_US&selectedMenuKey=CurrentOpenings",
+   "posted": "2026-12-09",
+   "description": "Salary: Up to 20 (USD) Hourly Analytics & Data Entry Seasonal / Temporary On-Site Analysis & Research analytics NFL sports",
+   "score": 62,
+   "why": [
+    "analytics: analytics",
+    "entry level"
+   ],
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "sportscareers:cs-unm-38404",
    "company": "New Mexico Lobos",
    "group": "NCAA \u00b7 via SportsCareers",
@@ -873,23 +1030,6 @@
    "score": 62,
    "why": [
     "analytics: analyst",
-    "entry level"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "sportscareers:two-2200089",
-   "company": "Portland Timbers",
-   "group": "MLS \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Associate Data Analyst (Soccer)",
-   "location": "Beaverton , OR",
-   "url": "https://www.teamworkonline.com/soccer-jobs/mls/portland-timbers/associate-data-analyst-soccer-2200089",
-   "posted": "2026-11-17",
-   "description": "Manager Soccer Operations Mid Full-Time On-Site Analysis & Research analytics MLS sports",
-   "score": 62,
-   "why": [
-    "analytics: data analyst",
     "entry level"
    ],
    "first_seen": "2026-11-27"
@@ -1011,7 +1151,7 @@
    "title": "Sustainability Data Analyst",
    "location": "Customer Support Center",
    "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Customer-Support-Center/Sustainability-Data-Analyst_202640425",
-   "posted": "2026-11-08",
+   "posted": "2026-11-10",
    "description": "",
    "score": 56,
    "why": [
@@ -1028,7 +1168,7 @@
    "title": "Analyst \u2013 Floor Planning",
    "location": "Customer Support Center",
    "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Customer-Support-Center/Analyst---Floor-Planning_202640488",
-   "posted": "2026-11-08",
+   "posted": "2026-11-10",
    "description": "",
    "score": 56,
    "why": [
@@ -1045,7 +1185,7 @@
    "title": "Global Intelligence Analyst II",
    "location": "Beaverton, Oregon",
    "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Global-Intelligence-Analyst-II_R-96790",
-   "posted": "2026-12-07",
+   "posted": "2026-12-08",
    "description": "",
    "score": 56,
    "why": [
@@ -1053,6 +1193,23 @@
     "entry level"
    ],
    "first_seen": "2026-12-08"
+  },
+  {
+   "id": "sportscareers:gh-prizepicks-8226840003",
+   "company": "PrizePicks",
+   "group": "Sports Betting & Prediction Markets \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Data Scientist - Revenue Analytics",
+   "location": "Atlanta, GA preferred, Remote; Remote",
+   "url": "https://prizepicks.com/position?gh_jid=8226840003",
+   "posted": "2026-12-09",
+   "description": "P2 Analytics & Data Mid Full-Time Remote Analysis & Research analytics Sports Betting & Prediction Markets sports",
+   "score": 56,
+   "why": [
+    "analytics: analytics",
+    "city: atlanta, ga preferred, remote;"
+   ],
+   "first_seen": "2026-12-10"
   },
   {
    "id": "greenhouse:8227548",
@@ -1145,6 +1302,22 @@
    "first_seen": "2026-12-08"
   },
   {
+   "id": "sportscareers:two-2202528",
+   "company": "Minnesota Twins",
+   "group": "MLB \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Assistant, International Scouting",
+   "location": "Fort Myers, FL",
+   "url": "https://www.teamworkonline.com/baseball-jobs/minnesota-twins/minnesota-twins-jobs/assistant-international-scouting-2202528",
+   "posted": "2026-12-07",
+   "description": "Entry Level Baseball Operations Entry Full-Time On-Site Hands-on Operations MLB sports",
+   "score": 50,
+   "why": [
+    "analytics: scouting"
+   ],
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "greenhouse:8227553",
    "company": "SeatGeek",
    "group": "ticketing",
@@ -1166,15 +1339,15 @@
    "first_seen": "2026-11-25"
   },
   {
-   "id": "sportscareers:gh-fanduel-8368191",
+   "id": "sportscareers:gh-fanduel-8357302",
    "company": "FanDuel",
    "group": "Sports Betting & Prediction Markets \u00b7 via SportsCareers",
    "source": "sportscareers",
    "title": "Analytics Engineer",
    "location": "New York City",
-   "url": "https://www.fanduel.careers/open-positions?gh_jid=8368191",
+   "url": "https://www.fanduel.careers/open-positions?gh_jid=8357302",
    "posted": "2026-11-12",
-   "description": "United States of America Analytics & Data Mid Full-Time Hybrid Engineering & Technical Sports Betting & Prediction Markets sports",
+   "description": "United States of America Analytics & Data Entry Full-Time Hybrid Analysis & Research analytics Sports Betting & Prediction Markets sports",
    "score": 46,
    "why": [
     "analytics: analytics",
@@ -1182,7 +1355,7 @@
     "Northeast",
     "engineering role (more technical than the goal)"
    ],
-   "first_seen": "2026-11-27"
+   "first_seen": "2026-12-02"
   }
  ]
 }
