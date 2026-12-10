@@ -45,3 +45,8 @@
 - Top picks: Fanatics AI Enablement Associate, SIG Quant Sports Researcher (grad hire, lists cricket), NBA WNBA Team Business Strategy Analyst, Dodgers Intl Baseball Strategy Analyst, WHOOP BA II, Nashville SC.
 - Sarvam AI: no "AI strategist"; closest Deployment Strategist I (Mumbai on-site, 2–4 yrs). Asked Hemi before tailoring.
 - Next: Hemi picks roles; tailor advisory résumés + narrative cover letters built around Cric Secrets; submit only after his yes.
+
+## 2026-12-10 · Tailored 6 packages (Hemi: "tailor for everything")
+- master.yaml: added Founder, Cric Secrets (experience) and the Next-Batter Model (project, numbers from the model repo's 2024+ test); portfolio link now hemi5.vercel.app (also in build_cover.py).
+- Built advisory/technical résumés + narrative cover letters for Fanatics AI Enablement, SIG Quant Sports Researcher, NBA WNBA Team Business Strategy, Dodgers Intl Baseball Strategy, WHOOP BA II, Nashville SC. All fact-checked, 1 page each.
+- Mac offline from the cloud: packages saved to the project files folder ("Job Hunts" + zip) for Hemi to copy into ~/Desktop/Job Hunts with tracker.csv. Nothing submitted. Sarvam handled on its own task.

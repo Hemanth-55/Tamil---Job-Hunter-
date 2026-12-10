@@ -60,7 +60,7 @@ def build(cfg, nn, out_dir, contact, master_nums):
     doc = Document()
     s = doc.sections[0]; s.top_margin = s.bottom_margin = Inches(0.9); s.left_margin = s.right_margin = Inches(1.0)
     para(doc, "HEMANTH KUMAR GOPI", after=2, align=WD_ALIGN_PARAGRAPH.CENTER, size=15, bold=True)
-    line = " · ".join(x for x in [contact.get("phone"), "hemanthkumargopi55@gmail.com", "hemanthkumargopi.vercel.app", "linkedin.com/in/hemanthkumargopi"] if x)
+    line = " · ".join(x for x in [contact.get("phone"), "hemanthkumargopi55@gmail.com", "hemi5.vercel.app", "linkedin.com/in/hemanthkumargopi"] if x)
     p = para(doc, after=18, align=WD_ALIGN_PARAGRAPH.CENTER); run(p, line, size=9, color=(80, 80, 80))
     para(doc, date.today().strftime("%B %-d, %Y"), after=12)
     para(doc, f"Hiring Team, {L['company']}", after=2)

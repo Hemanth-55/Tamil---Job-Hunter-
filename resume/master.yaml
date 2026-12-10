@@ -8,7 +8,7 @@ contact:
   # phone is kept out of this public repo; it is read from "Job Hunts/_private/contact.yaml" on Hemi's Mac
   email: hemanthkumargopi55@gmail.com
   links:
-    - {label: Portfolio, url: "https://hemanthkumargopi.vercel.app"}
+    - {label: Portfolio, url: "https://hemi5.vercel.app"}
     - {label: LinkedIn, url: "https://www.linkedin.com/in/hemanthkumargopi"}
     - {label: GitHub, url: "https://github.com/Hemanth-55"}
 
@@ -58,6 +58,19 @@ education:
     line: "Certifications: Google Analytics, Market Research, Power BI Workshop"
 
 experience:
+  - id: cricsecrets
+    title: Founder
+    org: "Cric Secrets (cricket decision intelligence)"
+    location: Boston, MA
+    dates: 11/2026 – Present
+    bullets:
+      - "Founding a cricket decision-intelligence venture that answers one question first: which batter, bowler or call gives the team the best chance to win right now."
+      - "Run it as an AI-native company: 42 AI agent roles under a Claude-based CEO agent research, build and test sports machine learning models on free, open data, with a human approving every output."
+      - "Started a social channel (Instagram tamil.datasport) that explains sports data and AI in short Reels, as the first test of market interest."
+    advisory_bullets:
+      - "Founding a cricket decision-intelligence venture around one decision teams still make on instinct: which batter, bowler or tactical call gives the best chance to win right now."
+      - "Run it as an AI-native company: 42 AI agent roles under a Claude-based CEO agent research, build and test sports machine learning models on free, open data, with a human approving every output."
+      - "Testing market interest before building more: a social channel (Instagram tamil.datasport) explains sports data and AI in short Reels."
   - id: ta
     title: Graduate Fellow – Teaching Assistant
     org: Suffolk University
@@ -100,6 +113,17 @@ experience:
     advisory_bullets:
       - "Tracked engagement across 3+ social platforms, and optimized the social media strategy around what audiences responded to: interaction rose 32% within 10 months."
 projects:
+  - id: nextbatter
+    name: Next-Batter Model, a Nate Silver Approach for Cricket
+    tag: Python, Monte Carlo, Gradient Boosting
+    bullets:
+      - "Built a T20 forecasting system in the style of Nate Silver's PECOTA and SPI: an expected-runs model, batter and bowler ratings, and a Monte Carlo chase simulator, on free Cricsheet data of about 6,700 matches and 1.48M deliveries."
+      - "Tuned on 2023 and tested once on 2024+: win-probability Brier score of 0.093 vs 0.107 for the baseline; in 700 real chase decisions, teams already sent the model's top pick 72% of the time."
+      - "Extended it to live win probability, the next-bowler decision and weather, refreshed for free on GitHub Actions, with a read-only check against prediction-market prices."
+    advisory_bullets:
+      - "Asked who should bat next when a wicket falls in a T20 chase, and built a Nate Silver-style answer (PECOTA-style ratings, an expected-runs model, Monte Carlo simulation) on free Cricsheet data of about 6,700 matches and 1.48M deliveries."
+      - "Proved it out of sample: tuned on 2023 and tested once on 2024+ (win-probability Brier 0.093 vs 0.107 baseline); in 700 real chase decisions teams sent the model's top pick 72% of the time, and when they didn't, its pick was worth +1.5 win-% points."
+      - "Extended it to live win probability, the next-bowler call and weather, run for free on GitHub Actions and checked read-only against prediction-market prices."
   - id: soccer
     name: Soccer Player Recruitment Model
     tag: Python, scikit-learn
@@ -130,7 +154,7 @@ projects:
   - id: portfolio
     name: Hemi Portfolio Web App
     tag: JavaScript, HTML/CSS, Claude
-    link: "https://hemanthkumargopi.vercel.app"
+    link: "https://hemi5.vercel.app"
     bullets:
       - "Built an interactive portfolio with Claude as AI coding assistant: a canvas engine with 2,600 particles, 10+ scroll-driven scenes and a dedicated phone layout."
       - "Released through GitHub and Vercel with Playwright tests on 6 screen sizes; reviewed AI output and removed unverified claims."
@@ -165,6 +189,7 @@ story:
   # Hemi's own words, for narrative cover letters. No new numbers here.
   - "Grew up in Chennai; learned the game on the cricket grounds at IIT Madras (Chemplast) and SRMC."
   - "Opening batter, still playing: TNPL for Dindigul Dragons in India; Massachusetts State Cricket League and Charlotte Premier League in the US."
+  - "Now building Cric Secrets: sports machine learning models, starting with cricket, built by a company of AI agents and explained publicly on Instagram (tamil.datasport); the mission is to help as many athletes as possible."
   - "Pivot: from engineering (computer science) and a marketing analyst internship in Chennai to an MS in Business Analytics in Boston, to build a career advising the sports industry."
 never_claim:
   - "NBA Predictive Analytics Platform has no results yet: do not claim numbers for it."
