@@ -51,3 +51,4 @@
 - Built advisory/technical résumés + narrative cover letters for Fanatics AI Enablement, SIG Quant Sports Researcher, NBA WNBA Team Business Strategy, Dodgers Intl Baseball Strategy, WHOOP BA II, Nashville SC. All fact-checked, 1 page each.
 - Mac offline from the cloud: packages saved to the project files folder ("Job Hunts" + zip) for Hemi to copy into ~/Desktop/Job Hunts with tracker.csv. Nothing submitted. Sarvam handled on its own task.
 - Labelled next-batter figures as the v1 back-test (README.md + reports/results.md at commit e5284ac); a retrain is under way, so refresh them once it lands.
+- Swapped in the v2 next-batter results (Cricket-Next-Batter-Model reports/results_v2.md, commit cc20a2b): 6,774 matches, test on 2,407 games, live win prob Brier 0.162 vs 0.175, next batter 73% on 400 chase decisions. Removed weather and next-bowler claims from résumés; rebuilt all 12 files and the zip.
