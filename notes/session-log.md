@@ -50,3 +50,4 @@
 - master.yaml: added Founder, Cric Secrets (experience) and the Next-Batter Model (project, numbers from the model repo's 2024+ test); portfolio link now hemi5.vercel.app (also in build_cover.py).
 - Built advisory/technical résumés + narrative cover letters for Fanatics AI Enablement, SIG Quant Sports Researcher, NBA WNBA Team Business Strategy, Dodgers Intl Baseball Strategy, WHOOP BA II, Nashville SC. All fact-checked, 1 page each.
 - Mac offline from the cloud: packages saved to the project files folder ("Job Hunts" + zip) for Hemi to copy into ~/Desktop/Job Hunts with tracker.csv. Nothing submitted. Sarvam handled on its own task.
+- Labelled next-batter figures as the v1 back-test (README.md + reports/results.md at commit e5284ac); a retrain is under way, so refresh them once it lands.
