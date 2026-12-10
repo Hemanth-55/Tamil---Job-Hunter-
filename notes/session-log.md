@@ -39,3 +39,9 @@
 - Done: scout over 40 verified employer boards (Greenhouse 25, Lever 4, Ashby 6, SmartRecruiters 1, Workday 4); first run read 2,002 postings → 23 fits. Résumé engine in Hemi's layout with fact check; packaging to ~/Job Hunts; agents job-hunter, verifier, resume-tailor; skills hunt, tailor; daily GitHub Action.
 - Example: FanDuel Campaign Analytics Data Analyst résumé built (1 page, facts checked).
 - Next: Hemi creates ~/Job Hunts and connects it; confirms targets (internship vs full-time, locations, sponsorship filter); first full hunt.
+
+## 2026-12-10 · LinkedIn-first hunt
+- LinkedIn read in Hemi's own Chrome (cloud browser is blocked there); 4 searches, ~60 roles. Verified the shortlist on employers' own boards. Report: data/report-2026-12-10.md.
+- Top picks: Fanatics AI Enablement Associate, SIG Quant Sports Researcher (grad hire, lists cricket), NBA WNBA Team Business Strategy Analyst, Dodgers Intl Baseball Strategy Analyst, WHOOP BA II, Nashville SC.
+- Sarvam AI: no "AI strategist"; closest Deployment Strategist I (Mumbai on-site, 2–4 yrs). Asked Hemi before tailoring.
+- Next: Hemi picks roles; tailor advisory résumés + narrative cover letters built around Cric Secrets; submit only after his yes.
