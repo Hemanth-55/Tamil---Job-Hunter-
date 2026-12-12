@@ -117,17 +117,17 @@ projects:
     name: Next-Batter Model, a Nate Silver Approach for Cricket
     tag: Python, Elo, Monte Carlo, Gradient Boosting
     bullets:
-      - "Built a T20 forecasting system in the style of Nate Silver's PECOTA and SPI: team Elo ratings, an expected-runs model, batter and bowler ratings and a Monte Carlo chase simulator, on free Cricsheet data of 6,774 matches and 1.49M deliveries."
-      - "Chose settings on 2023 and tested once on 2,407 games from 2024 on: live win probability scored a Brier of 0.162 against 0.175 from match state alone, and is well calibrated."
-      - "On 400 real chase decisions, teams already sent the model's top next-batter pick 73% of the time; when they didn't, its pick was worth +1.5 win-% points. Runs free on GitHub Actions and is checked read-only against prediction-market prices."
+      - "Built a T20 forecasting system in the style of Nate Silver's PECOTA and SPI: team Elo ratings, an expected-runs model, batter and bowler ratings and a Monte Carlo chase simulator, on free Cricsheet data of 9,544 matches and 2.11M deliveries."
+      - "Chose settings on 2023 and tested once on 3,026 games from 2024 on: live win probability scored a Brier of 0.164 against 0.174 from match state alone, and is well calibrated."
+      - "On 400 real chase decisions, teams already sent the model's top next-batter pick 70% of the time; when they didn't, its pick was worth +1.7 win-% points. Runs free on GitHub Actions and is checked read-only against prediction-market prices."
     advisory_bullets:
-      - "Asked who should bat next when a wicket falls in a T20 chase, and built a Nate Silver-style answer (team Elo, PECOTA-style ratings, an expected-runs model, Monte Carlo simulation) on free Cricsheet data of 6,774 matches and 1.49M deliveries."
-      - "Proved it out of sample: settings chosen on 2023, tested once on 2,407 games from 2024 on; live win probability scored Brier 0.162 against 0.175 from match state alone, and is well calibrated."
-      - "On 400 real chase decisions, teams sent the model's top pick 73% of the time, and when they didn't, its pick was worth +1.5 win-% points; it runs free on GitHub Actions and is checked read-only against prediction-market prices."
+      - "Asked who should bat next when a wicket falls in a T20 chase, and built a Nate Silver-style answer (team Elo, PECOTA-style ratings, an expected-runs model, Monte Carlo simulation) on free Cricsheet data of 9,544 matches and 2.11M deliveries."
+      - "Proved it out of sample: settings chosen on 2023, tested once on 3,026 games from 2024 on; live win probability scored Brier 0.164 against 0.174 from match state alone, and is well calibrated."
+      - "On 400 real chase decisions, teams sent the model's top pick 70% of the time, and when they didn't, its pick was worth +1.7 win-% points; it runs free on GitHub Actions and is checked read-only against prediction-market prices."
     facts:
-      - "Calibration on the 2024+ test: when the live model says 35%, the batting side won 35%."
-      - "Next-bowler layer is weak and reported anyway: captains picked the model's choice only 18% of the time."
-      - "Source: Cricket-Next-Batter-Model repo, reports/results_v2.md (v2 run, 10 Dec 2026)."
+      - "Calibration on the 2024+ test: when the live model says 35%, the batting side won 36%."
+      - "Next-bowler layer is weak and reported anyway: captains picked the model's choice only 21% of the time."
+      - "Source: Cricket-Next-Batter-Model repo, reports/results_v2.md (v2 run on 9,544 matches, 12 Dec 2026)."
   - id: soccer
     name: Soccer Player Recruitment Model
     tag: Python, scikit-learn

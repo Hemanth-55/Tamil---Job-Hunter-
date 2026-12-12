@@ -57,3 +57,8 @@
 - Mac offline from the cloud: packages saved to the project files folder ("Job Hunts" + zip) for Hemi to copy into ~/Desktop/Job Hunts with tracker.csv. Nothing submitted. Sarvam handled on its own task.
 - Labelled next-batter figures as the v1 back-test (README.md + reports/results.md at commit e5284ac); a retrain is under way, so refresh them once it lands.
 - Swapped in the v2 next-batter results (Cricket-Next-Batter-Model reports/results_v2.md, commit cc20a2b): 6,774 matches, test on 2,407 games, live win prob Brier 0.162 vs 0.175, next batter 73% on 400 chase decisions. Removed weather and next-bowler claims from résumés; rebuilt all 12 files and the zip.
+
+## 2026-12-12 · Refresh: model figures to the 12 Dec run
+- Cricket-Next-Batter-Model reports/results_v2.md (commit daaca84): 9,544 matches, 2.11M balls, test on 3,026 games; live win prob Brier 0.164 vs 0.174; next batter 70% top-pick agreement on 400 decisions, +1.7 win-% points; next bowler 21%. Updated master + the 6 Dec-10 packages, rebuilt, zip now holds only those 6.
+- Not changed: the 12 Dec Mets and Utah Jazz packages (made by another session) still carry the 10 Dec figures.
+- Postings: NBA WNBA and Nashville SC read open today; Dodgers open in an 11 Dec copy; Fanatics, SIG, WHOOP not readable fresh from here (the 12 Dec Job Report lists them live).
