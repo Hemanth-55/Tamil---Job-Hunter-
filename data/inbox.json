@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11",
- "count": 80,
+ "updated": "2026-12-12",
+ "count": 79,
  "jobs": [
   {
    "id": "ashby:66384960-0795-4311-a805-c5cc17c1280c",
@@ -142,7 +142,7 @@
    "title": "CAA ICON Strategic Advisory Intern \u2013 Summer 2027 (Denver, CO)",
    "location": "Denver, CO",
    "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Strategic-Advisory-Intern---Summer-2027--Denver--CO-_JR9390-1",
-   "posted": "2026-11-11",
+   "posted": "2026-11-12",
    "description": "",
    "score": 78,
    "why": [
@@ -169,6 +169,24 @@
     "city: los angeles, ca, united states"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "sportscareers:two-2201381",
+   "company": "Minnesota Twins",
+   "group": "MLB \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Intern, Business Strategy & Analytics",
+   "location": "Minneapolis, MN",
+   "url": "https://www.teamworkonline.com/baseball-jobs/minnesota-twins/minnesota-twins-jobs/intern-business-strategy-analytics-2201381",
+   "posted": "2026-12-01",
+   "description": "Intern Baseball Operations Internship Full-Time On-Site Analysis & Research analytics MLB sports",
+   "score": 78,
+   "why": [
+    "advisory/business: strategy & analytics",
+    "internship / fellowship",
+    "city: minneapolis, mn"
+   ],
+   "first_seen": "2026-12-12"
   },
   {
    "id": "sportscareers:two-2202266",
@@ -476,6 +494,24 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "workday:caa/job/Los-Angeles-CA/Treasury-Analyst_JR9608",
+   "company": "CAA",
+   "group": "agency",
+   "source": "workday",
+   "title": "Treasury Analyst",
+   "location": "Los Angeles CA",
+   "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Treasury-Analyst_JR9608",
+   "posted": "2026-12-12",
+   "description": "",
+   "score": 68,
+   "why": [
+    "analytics: analyst",
+    "entry level",
+    "city: los angeles ca"
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
    "id": "workday:caa/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391",
    "company": "CAA",
    "group": "agency",
@@ -483,7 +519,7 @@
    "title": "CAA ICON Sports Data Analytics Intern \u2013 Summer 2027 (Denver, CO)",
    "location": "Denver, CO",
    "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391",
-   "posted": "2026-11-11",
+   "posted": "2026-11-12",
    "description": "",
    "score": 68,
    "why": [
@@ -566,42 +602,6 @@
    "first_seen": "2026-12-03"
   },
   {
-   "id": "workday:dickssportinggoods/job/Remote---US/Loss-Prevention-Analyst--REMOTE-_202643387",
-   "company": "DICK'S Sporting Goods",
-   "group": "brand",
-   "source": "workday",
-   "title": "Loss Prevention Analyst (REMOTE)",
-   "location": "Remote - US",
-   "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Remote---US/Loss-Prevention-Analyst--REMOTE-_202643387",
-   "posted": "2026-12-11",
-   "description": "",
-   "score": 68,
-   "why": [
-    "analytics: analyst",
-    "entry level",
-    "city: remote - us"
-   ],
-   "first_seen": "2026-12-10"
-  },
-  {
-   "id": "sportscareers:two-2202912",
-   "company": "Detroit Tigers",
-   "group": "MLB \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Analyst, Performance Science",
-   "location": "Detroit, MI",
-   "url": "https://www.teamworkonline.com/multiple-properties/ilitch-sports/detroit-tigers/analyst-performance-science-2202912",
-   "posted": "2026-12-10",
-   "description": "Entry Level Baseball Operations Entry Full-Time On-Site Analysis & Research analytics MLB sports",
-   "score": 68,
-   "why": [
-    "analytics: analyst",
-    "entry level",
-    "city: detroit, mi"
-   ],
-   "first_seen": "2026-12-11"
-  },
-  {
    "id": "sportscareers:two-2200425",
    "company": "Detroit Tigers",
    "group": "MLB \u00b7 via SportsCareers",
@@ -638,6 +638,24 @@
    "first_seen": "2026-12-10"
   },
   {
+   "id": "sportscareers:ukg-64c94676-8a12-4c47-87a3-24ffe0503f9a",
+   "company": "Houston Astros",
+   "group": "MLB \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Analyst, Baseball Solutions",
+   "location": "Houston, Texas",
+   "url": "https://recruiting2.ultipro.com/HOU1000/JobBoard/e68ddd55-8f58-ba9d-0b3a-76742aed1055/OpportunityDetail?opportunityId=64c94676-8a12-4c47-87a3-24ffe0503f9a",
+   "posted": "2026-12-11",
+   "description": "Baseball Operations Mid Full-Time On-Site Analysis & Research analytics MLB sports",
+   "score": 68,
+   "why": [
+    "analytics: analyst",
+    "entry level",
+    "city: houston, texas"
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
    "id": "sportscareers:two-2199538",
    "company": "Houston Rockets",
    "group": "NBA \u00b7 via SportsCareers",
@@ -654,24 +672,6 @@
     "city: houston, tx"
    ],
    "first_seen": "2026-11-27"
-  },
-  {
-   "id": "sportscareers:gh-la28careers-8201111003",
-   "company": "LA28",
-   "group": "Olympic & Governing Bodies \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Associate, Mapping and Spatial Insights",
-   "location": "Los Angeles, California, United States",
-   "url": "https://job-boards.greenhouse.io/la28careers/jobs/8201111003",
-   "posted": "2026-11-13",
-   "description": "Software & Product Entry Full-Time On-Site Engineering & Technical Olympic & Governing Bodies sports",
-   "score": 68,
-   "why": [
-    "analytics: insights",
-    "entry level",
-    "city: los angeles, california, unite"
-   ],
-   "first_seen": "2026-12-10"
   },
   {
    "id": "sportscareers:two-2202549",
@@ -816,23 +816,6 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "workday:caa/job/Los-Angeles-CA/Assistant--Strategic-Client-Advisory_JR9588",
-   "company": "CAA",
-   "group": "agency",
-   "source": "workday",
-   "title": "Assistant, Strategic Client Advisory",
-   "location": "Los Angeles, CA",
-   "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Assistant--Strategic-Client-Advisory_JR9588",
-   "posted": "2026-12-08",
-   "description": "",
-   "score": 66,
-   "why": [
-    "advisory/business: advisory",
-    "city: los angeles, ca"
-   ],
-   "first_seen": "2026-12-10"
-  },
-  {
    "id": "sportscareers:ukg-15e8ab08-1e62-462c-a556-b3877387784a",
    "company": "Calgary Flames",
    "group": "NHL \u00b7 via SportsCareers",
@@ -956,6 +939,23 @@
    "first_seen": "2026-12-05"
   },
   {
+   "id": "sportscareers:two-2203182",
+   "company": "Detroit Tigers",
+   "group": "MLB \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Analyst, Performance Science",
+   "location": "Lakeland, FL",
+   "url": "https://www.teamworkonline.com/multiple-properties/ilitch-sports/detroit-tigers/analyst-performance-science-2203182",
+   "posted": "2026-12-11",
+   "description": "Entry Level Baseball Operations Entry Full-Time On-Site Analysis & Research analytics MLB sports",
+   "score": 62,
+   "why": [
+    "analytics: analyst",
+    "entry level"
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
    "id": "sportscareers:two-2199111",
    "company": "Detroit Tigers",
    "group": "MLB \u00b7 via SportsCareers",
@@ -1041,6 +1041,23 @@
    "first_seen": "2026-12-03"
   },
   {
+   "id": "sportscareers:dayforce-indianapoliscolts-2221",
+   "company": "Indianapolis Colts",
+   "group": "NFL \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Business Analytics Intern (2027-2028 Season)",
+   "location": "Indiana Farm Bureau Football Center, 7001 W 56th St, Indianapolis, Indiana, United States of America",
+   "url": "https://jobs.dayforcehcm.com/en-US/indianapoliscolts/CANDIDATEPORTAL/jobs/2221",
+   "posted": "2026-12-11",
+   "description": "The Indianapolis Colts are seeking applicants who possess a strong knowledge and interest in assisting the analytical initiatives supporting the commercial business across all departments (Ticket Sales and Service, Corporate Partnerships, Marketing, etc.). The successful candidate will be responsibl Analytics & Data Internship Internship On-Site Analysis & Research analytics NFL sports",
+   "score": 62,
+   "why": [
+    "analytics: analytics",
+    "internship / fellowship"
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
    "id": "sportscareers:gh-athleticsbusinessops-8959070002",
    "company": "Las Vegas Athletics",
    "group": "MLB \u00b7 via SportsCareers",
@@ -1109,23 +1126,6 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "sportscareers:two-2197483",
-   "company": "New York Yankees",
-   "group": "MLB \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Advance Scouting Analyst",
-   "location": "Tampa, FL",
-   "url": "https://www.teamworkonline.com/baseball-jobs/new-york-yankees/new-york-yankees/advance-scouting-analyst-2197483",
-   "posted": "2026-10-30",
-   "description": "Entry Level Baseball Operations Entry Full-Time On-Site Scouting & Talent Evaluation MLB sports",
-   "score": 62,
-   "why": [
-    "analytics: analyst",
-    "entry level"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
    "id": "sportscareers:two-2202946",
    "company": "Tampa Bay Rays",
    "group": "MLB \u00b7 via SportsCareers",
@@ -1143,22 +1143,22 @@
    "first_seen": "2026-12-11"
   },
   {
-   "id": "sportscareers:gh-rushstreetinteractive-6232032004",
-   "company": "Rush Street Interactive",
-   "group": "Sports Betting & Prediction Markets \u00b7 via SportsCareers",
+   "id": "sportscareers:wd-sterlingmets-R1547",
+   "company": "New York Mets",
+   "group": "MLB \u00b7 via SportsCareers",
    "source": "sportscareers",
-   "title": "Risk and Payments Analyst",
-   "location": "New Jersey",
-   "url": "https://job-boards.greenhouse.io/rushstreetinteractive/jobs/6232032004",
-   "posted": "2026-10-27",
-   "description": "Trading & Risk Entry Full-Time Hybrid Business Administration Sports Betting & Prediction Markets sports",
+   "title": "Associate, International Scouting - Mandarin Interpreter",
+   "location": "NY Binghamton",
+   "url": "https://sterlingmets.wd5.myworkdayjobs.com/en-US/Mets/job/NYSEG-Stadium--Binghamton-New-York/Associate--International-Scouting---Mandarin-Interpreter_R1547",
+   "posted": "2026-12-11",
+   "description": "Baseball Operations Entry Full-Time On-Site Scouting & Talent Evaluation MLB sports",
    "score": 61,
    "why": [
-    "analytics: analyst",
+    "analytics: scouting",
     "entry level",
     "Northeast"
    ],
-   "first_seen": "2026-11-27"
+   "first_seen": "2026-12-12"
   },
   {
    "id": "greenhouse:6253632004",
@@ -1224,7 +1224,7 @@
    "title": "Sustainability Data Analyst",
    "location": "Customer Support Center",
    "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Customer-Support-Center/Sustainability-Data-Analyst_202640425",
-   "posted": "2026-11-11",
+   "posted": "2026-11-12",
    "description": "",
    "score": 56,
    "why": [
@@ -1241,7 +1241,7 @@
    "title": "Analyst \u2013 Floor Planning",
    "location": "Customer Support Center",
    "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Customer-Support-Center/Analyst---Floor-Planning_202640488",
-   "posted": "2026-11-11",
+   "posted": "2026-11-12",
    "description": "",
    "score": 56,
    "why": [
@@ -1407,27 +1407,6 @@
     "pay up to $126,923"
    ],
    "first_seen": "2026-12-11"
-  },
-  {
-   "id": "greenhouse:8227553",
-   "company": "SeatGeek",
-   "group": "ticketing",
-   "source": "greenhouse",
-   "title": "Software Engineer - Internship",
-   "location": "New York, New York",
-   "url": "https://seatgeek.com/jobs/8227553?gh_jid=8227553",
-   "posted": "2026-10-28",
-   "description": "SeatGeek believes live events are powerful experiences that unite humans. With our technological savvy and fan-first attitude we\u2019re simplifying and modernizing the ticketing industry. By catering to both consumers and enterprises, we\u2019re powering a new, open entertainment ecosystem where fans have effortless access to experiences, and teams, venues, and shows have seamless access to their audiences. Because everyone should expect more from ticketing. Open roles for interns We are looking for the best and brightest college interns who graduate in the spring/summer of 2028 to help us make live entertainment even better! Experience is preferred, but not required \u2013 in fact, we look forward to supporting you by teaching you new technologies and mentoring you in software development craft as a member of our world-class engineering team. Backend (Python, Go) Frontend Web (Typescript + React) Mobile (Kotlin, Swift) Platform (AWS, Docker, Python, Go) This is a 12 week summer Internship Program with a hybrid work style (expected to be on-site 50% of the week) at our corporate office in NYC. What you'll do Design cloud-native software architecture Build performant, beautiful, inclusive user interfaces that delight our users and enhance our brand Scale our software to support a booming business Leverage cutting-edge AI tools to bring ideas to life faster than ever while upholding SeatGeek\u2019s technical and product standards; no token limits Build a many-sided marketplace Empower decision-making at a rapidly growing data-driven company&nbsp; Run experiments and evaluate new technologies that will determine the future of our business for years to come What you have You are currently enrolled college student studying Computer Science or a related degree Experience in building or testing software. We'll be interested in hearing about what you've built and how you built it Problem solving skills - adept at handling technical challenges. SeatGeek engineers create custom solutions to unique ticketing problems, including venue mapping, inventory tracking, and event matching Passion for software craftsmanship and products. You hold yourself and your code to a high standard Commitment to your teammates. You enjoy working with a diverse group of people with different experiences and take pride in mentoring and learning from others Our stack You do not need experience with all of these, but we thought you might be curious. What we care about is your experience, skills, and approach to problem-solving. Tools can be learned. Languages: Python, Go, C#+.NET Core, React+Typescript, Swift, Kotlin Datastores: Postgres, Redis, Elasticsearch Cloud: AWS Version control: Gitlab Internship perks $360 per quarter to spend on tickets to live events Monthly commuter card for transportation Subscription to Headspace Free lunch &amp; snacks is provided every day in the office Weekly planned events like comedy/broadway shows, sports games, museum visits and more Housing stipend **Please note you are expected to come into the SeatGeek New York City office at least 3 days a week** The compensation for this role is $55/hour USD (based on a 40 hour work week). SeatGeek is committed to providing equal employment opportunities to all employees and applicants for employment regardless of race, color, religion, creed, age, national origin or ancestry, ethnicity, sex, sexual orientation, gender identity or expression, disability, military or veteran status, or any other category protected by federal, state, or local law. As an equal opportunities employer, we recognize that diversity is a positive attribute and we welcome the differences and benefits that a diverse culture brings. Come join us! To review our candidate privacy notice,&nbsp; click here .",
-   "score": 48,
-   "why": [
-    "technical: software engineer",
-    "internship / fellowship",
-    "city: new york, new york",
-    "Northeast",
-    "pay $55/hr",
-    "engineering role (more technical than the goal)"
-   ],
-   "first_seen": "2026-11-25"
   }
  ]
 }
