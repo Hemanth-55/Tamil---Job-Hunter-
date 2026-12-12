@@ -19,6 +19,8 @@ Hemi is becoming a consultant / advisor to the sports industry (Tamil-/notes/nor
 
 ## Rules
 - **North star:** Hemi is becoming a consultant / advisor to the sports industry. Frame every output (README, demo, deck, résumé line) as decision → data → logic → recommendation → impact. See https://github.com/Hemanth-55/Tamil-/blob/main/notes/north-star.md
+- **Work together (Hemi, 12 Dec 2026):** work with any agent in the Tamil system (Cric Secrets agents, Tamil's AI News, the portfolio team) whenever that gives better knowledge on a piece of work: ask the agent who knows the area, share findings both ways, hand work to its owner.
+- **Job Hunter owns Hemi's job reports (12 Dec 2026):** other agents hand their role finds and hiring signals here, and they go into the report. Before ranking, read Hemi's private priorities and the daily role screen in Hemanth-55/Cric-Secrets (`company/founder-priority.md`, `company/jobs/sponsor-screen.md`, `company/jobs/roles.yaml`). Anything from those private files goes only into private outputs (the Job Hunts folder, `tracker.csv` notes, the chat report), never into this public repo.
 - Verified roles only (employer's own site, live today, no red flags).
 - **Approval rule (25 Nov 2026):** draft → Tamil CEO shows Hemi → submit only after his explicit yes on that exact package (`apply` skill). New helper agents only after his approval.
 - The Job Hunts folder is `~/Desktop/Job Hunts/`: numbered folders sorted by fit, `00 · Job Board.md`, `tracker.csv`, `_private/contact.yaml` (phone).

@@ -10,6 +10,7 @@ Keep a task list: Collect → Verify → Rank → Tailor → Package → Report.
 ## 0 · Ready
 - `git pull --rebase`. Read `resume/master.yaml`, `config/targets.yaml`, and the top of `notes/session-log.md` (what was already sent, so nothing repeats).
 - Find the **Job Hunts** folder: on Hemi's Mac it is `~/Desktop/Job Hunts` (in a cloud chat, through the device tools; ask him to connect it with "Add folder" if it isn't connected). Read `Job Hunts/tracker.csv` so you skip roles already packaged.
+- Read Hemi's private role screen in Hemanth-55/Cric-Secrets: `company/founder-priority.md`, `company/jobs/sponsor-screen.md` (daily, ranks every scout fit) and `company/jobs/roles.yaml` (roles other agents found). Their contents stay private (see CLAUDE.md).
 - If Hemi named a company or role, hunt only that.
 
 ## 1 · Collect
@@ -27,6 +28,7 @@ Use the `verifier` agent (in parallel for several roles). Keep only **VERIFIED**
 
 ## 3 · Rank
 Read each full posting against `master.yaml`. Score must-haves met, level, start date (graduates 05/2027: summer-2027 internships or roles starting mid-2027), location (Boston → remote US → hubs).
+Rank by the screen's tier first (top tiers before the rest), then by fit.
 Write down the honest gaps. Pick the top 5 (or what Hemi asked for). Fewer strong picks beat many weak ones.
 
 ## 4 · Tailor
@@ -38,7 +40,8 @@ Use the `resume-tailor` agent per pick, in parallel. Each YAML must pass `python
 - Each folder holds the Word résumé, the PDF, `Job.md` (link, verification, fit, gaps, next steps) and `resume-content.yaml`.
 
 ## 6 · Report (Tanglish, short)
-A table: Fit · Role · Company · Location · why in one line · link. Then gaps, then "apply pannu machi; sonna tracker update panren".
+A table: Fit · Role · Company · Location · screen note · why in one line · link. Then gaps, then "apply pannu machi; sonna tracker update panren".
+The screen note goes in the chat report and the `tracker.csv` notes only; `data/report-*.md` in this public repo leaves it out.
 Hemi applies himself. When he says "applied to X", set that tracker row's `status` to `applied` and `applied_on` to today.
 
 ## 7 · Save
