@@ -1,5 +1,10 @@
 # Session log (newest first)
 
+## 2026-12-12 · Utah Jazz + Mets packaged; Job Hunter owns the job reports
+- Packaged (not submitted): Utah Jazz · Basketball Data Scientist (New Grad Summer 2027) and New York Mets · Data Scientist, with narrative cover letters; check_facts OK, 1 page each. In the Job Hunts folder (project files) + "Job Hunts 2026-12-12.zip".
+- Closed on employer boards: Red Sox Data Scientist and Analyst (Baseball Analytics), FanDuel Data Scientist (Market Making), Genius Sports roles.
+- New rules: work together across the Tamil system; the Job Hunter owns Hemi's job reports and reads the private role screen in Cric-Secrets before ranking (its notes stay in private outputs). Private report: Job Hunts/00 · Job Report.md.
+
 ## 2026-11-28 · Morning hunt (SportsCareers first batch)
 - Packaged 4 (not submitted): Orioles · Analyst, Business Strategy ($70–90K + bonus, starts early 2027 → ask about a mid-2027 start); Orioles · Analyst, Major League Strategy & Analytics ($60–80K, baseball-specific gap); D.C. United · Analyst, CRM & Strategy (pinned); Rockies · Business Strategy Analyst. Narrative cover letters for all 4. check_facts OK, 1 page each.
 - Verified: both Orioles roles via the Greenhouse API (live, no sponsorship restriction stated). D.C. United + Rockies: live in the SportsCareers feed, but TeamWork Online blocks scripts and Hemi's Mac was offline, so the full postings (and work-authorization wording) still need one read in his browser before applying.
