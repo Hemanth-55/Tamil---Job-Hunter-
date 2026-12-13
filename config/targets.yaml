@@ -59,7 +59,9 @@ exclude_titles: [retail, store, sales associate, stock associate, warehouse, dis
                  compliance, cyber, clinical, musketeer, territory manager, account executive, sales representative,
                  inside sales, customer support, help desk, security, privacy, soc analyst, threat, fraud,
                  implementation consultant, it support, network, cybersecurity, ticket sales, sales and service,
-                 sales & service, sales consultant, membership sales, premium sales]
+                 sales & service, sales consultant, membership sales, premium sales,
+                 # front-line event staff (13 Dec 2026): not analyst work
+                 greeter, steward, ambassador, crew, " host", (pt), show team, usher, safety, trainee]
 
 min_score: 45        # 0–100; below this a posting is dropped
 max_age_days: 45     # ignore postings older than this when the board gives a date
