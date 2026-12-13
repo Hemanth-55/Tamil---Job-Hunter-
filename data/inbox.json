@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-13",
- "count": 77,
+ "count": 132,
  "jobs": [
   {
    "id": "ashby:66384960-0795-4311-a805-c5cc17c1280c",
@@ -60,6 +60,25 @@
    "first_seen": "2026-11-25"
   },
   {
+   "id": "sportscareers:gh-fanaticscollectibles-4507753009",
+   "company": "Fanatics",
+   "group": "Sports Betting & Prediction Markets \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Summer 2027 Intern - Pre-Press & Business Operations",
+   "location": "New York, NY, United States",
+   "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507753009",
+   "posted": "2026-11-15",
+   "description": "Intern Retail & Merchandise Internship Internship On-Site Hands-on Operations Sports Betting & Prediction Markets sports",
+   "score": 83,
+   "why": [
+    "advisory/business: business operations",
+    "internship / fellowship",
+    "city: new york, ny, united states",
+    "Northeast"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
    "id": "sportscareers:gh-newyorkknicks-5312457007",
    "company": "MSG Sports (Knicks/Rangers)",
    "group": "NBA \u00b7 via SportsCareers",
@@ -77,6 +96,25 @@
     "Northeast"
    ],
    "first_seen": "2026-12-02"
+  },
+  {
+   "id": "sportscareers:gh-newyorkknicks-5312452007",
+   "company": "MSG Sports (Knicks/Rangers)",
+   "group": "NBA \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Youth Programs & Fan Development - Summer 2027 Student Associate",
+   "location": "New York City, NY",
+   "url": "https://www.msgknicks.com/job/5312452007?gh_jid=5312452007",
+   "posted": "2026-12-01",
+   "description": "Part-time Community & Foundation Internship Internship On-Site Business Administration NBA sports",
+   "score": 83,
+   "why": [
+    "advisory/business: fan development",
+    "entry level",
+    "city: new york city, ny",
+    "Northeast"
+   ],
+   "first_seen": "2026-12-13"
   },
   {
    "id": "sportscareers:gh-newyorkrangers-5312458007",
@@ -135,6 +173,96 @@
    "first_seen": "2026-11-25"
   },
   {
+   "id": "sportscareers:two-2202939",
+   "company": "Atlanta Dream",
+   "group": "WNBA \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Coordinator, Ticket Operations",
+   "location": "Atlanta, GA",
+   "url": "https://www.teamworkonline.com/basketball-jobs/nbateamjobs/atlanta-dream/coordinator-ticket-operations-2202939",
+   "posted": "2026-12-09",
+   "description": "Entry Level Sales & Membership Entry Full-Time On-Site Hands-on Operations WNBA sports",
+   "score": 78,
+   "why": [
+    "advisory/business: ticket operations",
+    "entry level",
+    "city: atlanta, ga"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:two-2203360",
+   "company": "Atlanta Hawks",
+   "group": "NBA \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Coordinator, Event Operations",
+   "location": "Atlanta, GA",
+   "url": "https://www.teamworkonline.com/basketball-jobs/atlanta-hawks-jobs/atlanta-hawks-jobs/coordinator-event-operations-2203360",
+   "posted": "2026-12-11",
+   "description": "Entry Level Events & Game Presentation Entry Full-Time On-Site Hands-on Operations NBA sports",
+   "score": 78,
+   "why": [
+    "advisory/business: event operations",
+    "entry level",
+    "city: atlanta, ga"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "workday:caa/job/Denver-CO/CAA-ICON-Strategic-Advisory-Intern---Summer-2027--Denver--CO-_JR9390-1",
+   "company": "CAA",
+   "group": "agency",
+   "source": "workday",
+   "title": "CAA ICON Strategic Advisory Intern \u2013 Summer 2027 (Denver, CO)",
+   "location": "Denver, CO",
+   "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Strategic-Advisory-Intern---Summer-2027--Denver--CO-_JR9390-1",
+   "posted": "2026-11-13",
+   "description": "",
+   "score": 78,
+   "why": [
+    "advisory/business: advisory",
+    "internship / fellowship",
+    "city: denver, co"
+   ],
+   "first_seen": "2026-11-26"
+  },
+  {
+   "id": "sportscareers:two-2201956",
+   "company": "D.C. United",
+   "group": "MLS \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Coordinator, Ticket Operations",
+   "location": "Washington, DC",
+   "url": "https://www.teamworkonline.com/soccer-jobs/dc-united/d-c--united/coordinator-ticket-operations-2201956",
+   "posted": "2026-12-03",
+   "description": "Entry Level Sales & Membership Entry Full-Time On-Site Business Administration MLS sports",
+   "score": 78,
+   "why": [
+    "advisory/business: ticket operations",
+    "entry level",
+    "city: washington, dc"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:two-2201790",
+   "company": "D.C. United",
+   "group": "MLS \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Stadium Operations Intern (Spring 2027)",
+   "location": "Washington, DC",
+   "url": "https://www.teamworkonline.com/soccer-jobs/dc-united/d-c--united/stadium-operations-intern-spring-2027-2201790",
+   "posted": "2026-12-02",
+   "description": "Intern Events & Game Presentation Internship Internship On-Site Hands-on Operations MLS sports",
+   "score": 78,
+   "why": [
+    "advisory/business: stadium operations",
+    "internship / fellowship",
+    "city: washington, dc"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
    "id": "sportscareers:gh-fanaticscollectibles-4507770009",
    "company": "Fanatics",
    "group": "Sports Betting & Prediction Markets \u00b7 via SportsCareers",
@@ -151,6 +279,60 @@
     "city: los angeles, ca, united states"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "sportscareers:paycor-8a78859fa2397f4601a25ceae9521f0e",
+   "company": "Kroenke Sports (Nuggets/Avalanche/Rapids)",
+   "group": "NBA \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Coordinator, Fan Engagement",
+   "location": "Denver, CO",
+   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c693dc38f10193f3d11bba0774&id=8a78859fa2397f4601a25ceae9521f0e&source=&lang=en",
+   "posted": "2026-12-10",
+   "description": "Marketing & Brand Entry Full-Time On-Site Analysis & Research analytics NBA sports",
+   "score": 78,
+   "why": [
+    "advisory/business: fan engagement",
+    "entry level",
+    "city: denver, co"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:two-2202783",
+   "company": "Milwaukee Brewers",
+   "group": "MLB \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Intern - Spring Training Business Operations",
+   "location": "Phoenix, AZ",
+   "url": "https://www.teamworkonline.com/baseball-jobs/milwaukeebaseball/milwaukee-brewers/intern-spring-training-business-operations-2202783",
+   "posted": "2026-12-08",
+   "description": "Intern Partnerships & Sponsorship Internship Internship On-Site Sales & Commercial MLB sports",
+   "score": 78,
+   "why": [
+    "advisory/business: business operations",
+    "internship / fellowship",
+    "city: phoenix, az"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:wd-nascar-JR14458",
+   "company": "NASCAR",
+   "group": "Motorsports \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Coordinator, International Business Operations",
+   "location": "Charlotte, NC",
+   "url": "https://nascar.wd1.myworkdayjobs.com/en-US/NASCAR/job/Charlotte-NC/Coordinator--International-Business-Operations_JR14458",
+   "posted": "2026-12-01",
+   "description": "Full time Administration & Executive Entry Full-Time On-Site Business Administration Motorsports sports",
+   "score": 78,
+   "why": [
+    "advisory/business: business operations",
+    "entry level",
+    "city: charlotte, nc"
+   ],
+   "first_seen": "2026-12-13"
   },
   {
    "id": "sportscareers:two-2202266",
@@ -223,6 +405,96 @@
     "city: denver, colorado, us"
    ],
    "first_seen": "2026-12-11"
+  },
+  {
+   "id": "sportscareers:two-2201373",
+   "company": "Lehigh Valley IronPigs",
+   "group": "MiLB \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Ticket Operations Internship",
+   "location": "Allentown, PA",
+   "url": "https://www.teamworkonline.com/baseball-jobs/internationalleague/lehigh-valley-iron-pigs/ticket-operations-internship-2201373",
+   "posted": "2026-11-30",
+   "description": "Intern Sales & Membership Internship Seasonal / Temporary On-Site Hands-on Operations MiLB sports",
+   "score": 77,
+   "why": [
+    "advisory/business: ticket operations",
+    "internship / fellowship",
+    "Northeast"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:sr-RedBull-744000163139949",
+   "company": "New York Red Bulls",
+   "group": "MLS \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "2027 Internship, Spring - Event Operations",
+   "location": "Harrison, NJ, us",
+   "url": "https://jobs.smartrecruiters.com/RedBull/744000163139949",
+   "posted": "2026-11-23",
+   "description": "Intern Events & Game Presentation Internship Internship On-Site Hands-on Operations MLS sports",
+   "score": 77,
+   "why": [
+    "advisory/business: event operations",
+    "internship / fellowship",
+    "Northeast"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:two-2203023",
+   "company": "Trenton Ironhawks",
+   "group": "ECHL \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Game Day Fan Experience Intern",
+   "location": "Trenton, NJ",
+   "url": "https://www.teamworkonline.com/hockey-jobs/echl/pro-hockey-partners-llc/game-day-fan-experience-intern-2203023",
+   "posted": "2026-12-10",
+   "description": "Intern Events & Game Presentation Internship Internship On-Site Hands-on Operations ECHL sports",
+   "score": 77,
+   "why": [
+    "advisory/business: fan experience",
+    "internship / fellowship",
+    "Northeast"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:two-2201289",
+   "company": "Worcester Railers",
+   "group": "ECHL \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Community & Fan Engagement Intern Spring 2027",
+   "location": "Worcester, MA",
+   "url": "https://www.teamworkonline.com/hockey-jobs/echl/worcester-railers-hc-/community-fan-engagement-intern-spring-2027-2201289",
+   "posted": "2026-11-30",
+   "description": "Intern Community & Foundation Internship Internship On-Site Hands-on Operations ECHL sports",
+   "score": 77,
+   "why": [
+    "advisory/business: fan engagement",
+    "internship / fellowship",
+    "Northeast"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:two-2198654",
+   "company": "Worcester Railers",
+   "group": "ECHL \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Ticket Operations and Analytics Intern Spring 2027",
+   "location": "Worcester, MA",
+   "url": "https://www.teamworkonline.com/hockey-jobs/echl/worcester-railers-hc-/ticket-operations-and-analytics-intern-spring-2027-2198654",
+   "posted": "2026-11-06",
+   "description": "Intern Sales & Membership Internship Internship On-Site Hands-on Operations ECHL sports",
+   "score": 77,
+   "why": [
+    "advisory/business: ticket operations",
+    "internship / fellowship",
+    "Northeast"
+   ],
+   "first_seen": "2026-11-27"
   },
   {
    "id": "sportscareers:gh-fanduel-8412171",
@@ -301,6 +573,193 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "sportscareers:two-2199863",
+   "company": "Birmingham Barons",
+   "group": "MiLB \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "2027 Ticket Operations Associate",
+   "location": "Birmingham, AL",
+   "url": "https://www.teamworkonline.com/baseball-jobs/southernleague/birmingham-barons/2027-ticket-operations-associate-2199863",
+   "posted": "2026-11-16",
+   "description": "Intern Sales & Membership Internship Internship On-Site Hands-on Operations MiLB sports",
+   "score": 72,
+   "why": [
+    "advisory/business: ticket operations",
+    "entry level"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:two-2201658",
+   "company": "Bowling Green Hot Rods",
+   "group": "MiLB \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Stadium Operations Internship",
+   "location": "Bowling Green, KY",
+   "url": "https://www.teamworkonline.com/baseball-jobs/southatlanticleague/bowling-green-hot-rods-jobs/stadium-operations-internship-2201658",
+   "posted": "2026-12-01",
+   "description": "Intern Facilities & Grounds Internship Internship On-Site Hands-on Operations MiLB sports",
+   "score": 72,
+   "why": [
+    "advisory/business: stadium operations",
+    "internship / fellowship"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:two-2201645",
+   "company": "Columbus Clingstones",
+   "group": "MiLB \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Stadium Operations Intern",
+   "location": "Columbus, GA",
+   "url": "https://www.teamworkonline.com/baseball-jobs/diamond-baseball-holdings/columbus-professional-baseball-club-jobs/stadium-operations-intern-2201645",
+   "posted": "2026-12-01",
+   "description": "Intern Events & Game Presentation Internship Internship On-Site Hands-on Operations MiLB sports",
+   "score": 72,
+   "why": [
+    "advisory/business: stadium operations",
+    "internship / fellowship"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:two-2202984",
+   "company": "Columbus Crew",
+   "group": "MLS \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Coordinator, Ticket Operations",
+   "location": "Columbus, OH",
+   "url": "https://www.teamworkonline.com/soccer-jobs/columbus-crew-jobs/columbus-crew/coordinator-ticket-operations-2202984",
+   "posted": "2026-12-09",
+   "description": "Entry Level Sales & Membership Entry Full-Time On-Site Business Administration MLS sports",
+   "score": 72,
+   "why": [
+    "advisory/business: ticket operations",
+    "entry level"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:two-2197372",
+   "company": "El Paso Chihuahuas",
+   "group": "MiLB \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Stadium Operations Intern",
+   "location": "El Paso, TX",
+   "url": "https://www.teamworkonline.com/baseball-jobs/pclbaseball/el-paso-chihuahuas-/stadium-operations-intern-2197372",
+   "posted": "2026-10-29",
+   "description": "Intern Events & Game Presentation Internship Internship On-Site Hands-on Operations MiLB sports",
+   "score": 72,
+   "why": [
+    "advisory/business: stadium operations",
+    "internship / fellowship"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:gh-fccincinnati-8106621003",
+   "company": "FC Cincinnati",
+   "group": "MLS \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Fan Engagement Associate",
+   "location": "Cincinnati, OH",
+   "url": "https://job-boards.greenhouse.io/fccincinnati/jobs/8106621003",
+   "posted": "2026-10-30",
+   "description": "Part Time Events & Game Presentation Entry Part-Time On-Site Hands-on Operations MLS sports",
+   "score": 72,
+   "why": [
+    "advisory/business: fan engagement",
+    "entry level"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:gh-fccincinnati-8106933003",
+   "company": "FC Cincinnati",
+   "group": "MLS \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Guest Experience Intern",
+   "location": "Cincinnati, OH",
+   "url": "https://job-boards.greenhouse.io/fccincinnati/jobs/8106933003",
+   "posted": "2026-10-30",
+   "description": "Intern Guest Experience & Security Internship Internship On-Site Hands-on Operations MLS sports",
+   "score": 72,
+   "why": [
+    "advisory/business: guest experience",
+    "internship / fellowship"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:gh-fanaticscollectibles-4507664009",
+   "company": "Fanatics",
+   "group": "Sports Betting & Prediction Markets \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Summer 2027 Internship - Manufacturing and Business Operations Summer 2027 Intern",
+   "location": "Sunnyvale, TX, United States",
+   "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507664009",
+   "posted": "2026-11-15",
+   "description": "Intern Facilities & Grounds Internship Internship On-Site Hands-on Operations Sports Betting & Prediction Markets sports",
+   "score": 72,
+   "why": [
+    "advisory/business: business operations",
+    "internship / fellowship"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:two-2201464",
+   "company": "Greenville Drive",
+   "group": "MiLB \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Full-Time Ticket Operations Internship",
+   "location": "Greenville, SC",
+   "url": "https://www.teamworkonline.com/baseball-jobs/southatlanticleague/greenville-drive/full-time-ticket-operations-internship-2201464",
+   "posted": "2026-11-30",
+   "description": "Intern Sales & Membership Internship Internship On-Site Hands-on Operations MiLB sports",
+   "score": 72,
+   "why": [
+    "advisory/business: ticket operations",
+    "internship / fellowship"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:gh-athleticsbusinessops-8959070002",
+   "company": "Las Vegas Athletics",
+   "group": "MLB \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Analyst, Business Operations",
+   "location": "Las Vegas, Nevada, United States",
+   "url": "https://job-boards.greenhouse.io/athleticsbusinessops/jobs/8959070002",
+   "posted": "2026-11-23",
+   "description": "Full-time Analytics & Data Entry Full-Time On-Site Analysis & Research analytics MLB sports",
+   "score": 72,
+   "why": [
+    "advisory/business: business operations",
+    "entry level"
+   ],
+   "first_seen": "2026-11-27"
+  },
+  {
+   "id": "sportscareers:gh-laclippers-4732385006",
+   "company": "Los Angeles Clippers",
+   "group": "NBA \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "2027 Business Operations Intern",
+   "location": "Inglewood, CA",
+   "url": "https://www.nba.com/clippers/company/careers/openpositionlaclippers?gh_jid=4732385006",
+   "posted": "2026-11-27",
+   "description": "LA Clippers Partnerships & Sponsorship Internship Internship Hybrid Creative & Content NBA sports",
+   "score": 72,
+   "why": [
+    "advisory/business: business operations",
+    "internship / fellowship"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
    "id": "sportscareers:two-2202974",
    "company": "Minnesota Wild",
    "group": "NHL \u00b7 via SportsCareers",
@@ -369,6 +828,91 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "sportscareers:two-2199446",
+   "company": "Norfolk Admirals",
+   "group": "ECHL \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Game Day Operations Internship",
+   "location": "Norfolk, VA",
+   "url": "https://www.teamworkonline.com/hockey-jobs/echl/norfolk-admirals-29261/game-day-operations-internship-2199446",
+   "posted": "2026-11-12",
+   "description": "Intern Events & Game Presentation Internship Internship On-Site Hands-on Operations ECHL sports",
+   "score": 72,
+   "why": [
+    "advisory/business: game day operations",
+    "internship / fellowship"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:two-2202942",
+   "company": "North Carolina Courage",
+   "group": "NWSL \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Game Day Operations Coordinator",
+   "location": "Raleigh , NC",
+   "url": "https://www.teamworkonline.com/soccer-jobs/nwslsoccer/north-carolina-courage-/game-day-operations-coordinator-2202942",
+   "posted": "2026-12-09",
+   "description": "Entry Level Events & Game Presentation Entry Full-Time On-Site Hands-on Operations NWSL sports",
+   "score": 72,
+   "why": [
+    "advisory/business: game day operations",
+    "entry level"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:two-2203234",
+   "company": "Omaha Storm Chasers",
+   "group": "MiLB \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Associate, Stadium Operations",
+   "location": "Papillion, NE",
+   "url": "https://www.teamworkonline.com/baseball-jobs/diamond-baseball-holdings/omaha-storm-chasers/associate-stadium-operations-2203234",
+   "posted": "2026-12-11",
+   "description": "Intern Facilities & Grounds Internship Internship On-Site Hands-on Operations MiLB sports",
+   "score": 72,
+   "why": [
+    "advisory/business: stadium operations",
+    "entry level"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:two-2202941",
+   "company": "Omaha Storm Chasers",
+   "group": "MiLB \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Coordinator, Stadium Operations",
+   "location": "Papillion, NE",
+   "url": "https://www.teamworkonline.com/baseball-jobs/diamond-baseball-holdings/omaha-storm-chasers/coordinator-stadium-operations-2202941",
+   "posted": "2026-12-09",
+   "description": "Entry Level Facilities & Grounds Entry Full-Time On-Site Hands-on Operations MiLB sports",
+   "score": 72,
+   "why": [
+    "advisory/business: stadium operations",
+    "entry level"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:two-2199842",
+   "company": "Peoria Chiefs",
+   "group": "MiLB \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Promotions & Fan Experience Intern",
+   "location": "Peoria, IL",
+   "url": "https://www.teamworkonline.com/baseball-jobs/midwestleague/peoria-chiefs/promotions-fan-experience-intern-2199842",
+   "posted": "2026-11-16",
+   "description": "Intern Events & Game Presentation Internship Internship On-Site Hands-on Operations MiLB sports",
+   "score": 72,
+   "why": [
+    "advisory/business: fan experience",
+    "internship / fellowship"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
    "id": "sportscareers:two-2203393",
    "company": "St. Louis City SC",
    "group": "MLS \u00b7 via SportsCareers",
@@ -382,6 +926,23 @@
    "why": [
     "advisory/business: crm analyst",
     "entry level"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:two-2201335",
+   "company": "Tulsa Drillers",
+   "group": "MiLB \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Intern, Stadium Operations",
+   "location": "Tulsa, OK",
+   "url": "https://www.teamworkonline.com/baseball-jobs/texasleague/tulsa-drillers/intern-stadium-operations-2201335",
+   "posted": "2026-11-30",
+   "description": "Intern Facilities & Grounds Internship Internship On-Site Hands-on Operations MiLB sports",
+   "score": 72,
+   "why": [
+    "advisory/business: stadium operations",
+    "internship / fellowship"
    ],
    "first_seen": "2026-12-13"
   },
@@ -401,6 +962,75 @@
     "entry level"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "sportscareers:two-2201097",
+   "company": "Wichita Thunder",
+   "group": "ECHL \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "2026-2027 Game Operations/Fan Engagement Internship",
+   "location": "Wichita, KS",
+   "url": "https://www.teamworkonline.com/hockey-jobs/echl/wichita-thunder--29294/2026-2027-game-operations-fan-engagement-internship-2201097",
+   "posted": "2026-11-25",
+   "description": "Intern Events & Game Presentation Internship Internship On-Site Hands-on Operations ECHL sports",
+   "score": 72,
+   "why": [
+    "advisory/business: fan engagement",
+    "internship / fellowship"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:two-2202621",
+   "company": "Wilson Warbirds",
+   "group": "MiLB \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Stadium Operations - Intern",
+   "location": "Wilson, NC",
+   "url": "https://www.teamworkonline.com/baseball-jobs/carolinaleague/wilson-warbirds-jobs/stadium-operations-intern-2202621",
+   "posted": "2026-12-08",
+   "description": "Intern Facilities & Grounds Internship Internship On-Site Hands-on Operations MiLB sports",
+   "score": 72,
+   "why": [
+    "advisory/business: stadium operations",
+    "internship / fellowship"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:two-2201260",
+   "company": "Wisconsin Timber Rattlers",
+   "group": "MiLB \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Stadium Operations Internship",
+   "location": "Appleton, WI",
+   "url": "https://www.teamworkonline.com/baseball-jobs/midwestleague/wisconsin-timber-rattlers/stadium-operations-internship-2201260",
+   "posted": "2026-11-30",
+   "description": "Intern Facilities & Grounds Internship Internship On-Site Hands-on Operations MiLB sports",
+   "score": 72,
+   "why": [
+    "advisory/business: stadium operations",
+    "internship / fellowship"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:radancy-jobs.disneycareers.com-104399668752",
+   "company": "ESPN",
+   "group": "Media \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Production &amp; Business Operations Coordinator I",
+   "location": "Connecticut",
+   "url": "https://www.disneycareers.com/en/job/connecticut/production-and-business-operations-coordinator-i/391/104399668752",
+   "posted": "2026-12-09",
+   "description": "Administration & Executive Entry Full-Time Remote Business Administration Media sports",
+   "score": 71,
+   "why": [
+    "advisory/business: business operations",
+    "entry level",
+    "Northeast"
+   ],
+   "first_seen": "2026-12-13"
   },
   {
    "id": "sportscareers:ashby-1d51ef87-51fe-4a32-964d-8c9767e27dc4",
@@ -473,6 +1103,42 @@
     "city: san francisco, ca"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "workday:caa/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391",
+   "company": "CAA",
+   "group": "agency",
+   "source": "workday",
+   "title": "CAA ICON Sports Data Analytics Intern \u2013 Summer 2027 (Denver, CO)",
+   "location": "Denver, CO",
+   "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391",
+   "posted": "2026-11-13",
+   "description": "",
+   "score": 68,
+   "why": [
+    "analytics: analytics",
+    "internship / fellowship",
+    "city: denver, co"
+   ],
+   "first_seen": "2026-11-26"
+  },
+  {
+   "id": "workday:caa/job/Los-Angeles-CA/Treasury-Analyst_JR9608",
+   "company": "CAA",
+   "group": "agency",
+   "source": "workday",
+   "title": "Treasury Analyst",
+   "location": "Los Angeles CA",
+   "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Treasury-Analyst_JR9608",
+   "posted": "2026-12-11",
+   "description": "",
+   "score": 68,
+   "why": [
+    "analytics: analyst",
+    "entry level",
+    "city: los angeles ca"
+   ],
+   "first_seen": "2026-12-12"
   },
   {
    "id": "sportscareers:wd-caa-JR9391",
@@ -745,24 +1411,6 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "sportscareers:two-2198654",
-   "company": "Worcester Railers",
-   "group": "ECHL \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Ticket Operations and Analytics Intern Spring 2027",
-   "location": "Worcester, MA",
-   "url": "https://www.teamworkonline.com/hockey-jobs/echl/worcester-railers-hc-/ticket-operations-and-analytics-intern-spring-2027-2198654",
-   "posted": "2026-11-06",
-   "description": "Intern Sales & Membership Internship Internship On-Site Hands-on Operations ECHL sports",
-   "score": 67,
-   "why": [
-    "analytics: analytics",
-    "internship / fellowship",
-    "Northeast"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
    "id": "sportscareers:wd-ambgroup-R0029454",
    "company": "Atlanta Falcons / United",
    "group": "NFL \u00b7 via SportsCareers",
@@ -797,6 +1445,23 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "workday:caa/job/Los-Angeles-CA/Assistant--Strategic-Client-Advisory_JR9588",
+   "company": "CAA",
+   "group": "agency",
+   "source": "workday",
+   "title": "Assistant, Strategic Client Advisory",
+   "location": "Los Angeles, CA",
+   "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Assistant--Strategic-Client-Advisory_JR9588",
+   "posted": "2026-12-07",
+   "description": "",
+   "score": 66,
+   "why": [
+    "advisory/business: advisory",
+    "city: los angeles, ca"
+   ],
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "sportscareers:ukg-15e8ab08-1e62-462c-a556-b3877387784a",
    "company": "Calgary Flames",
    "group": "NHL \u00b7 via SportsCareers",
@@ -829,6 +1494,91 @@
     "entry level"
    ],
    "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sportscareers:paylocity-4ec3259e-4716914",
+   "company": "Inter Miami CF",
+   "group": "MLS \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Stadium Operations Crew (Nu Stadium) | 2027 Season",
+   "location": "Miami, FL",
+   "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/4716914",
+   "posted": "2026-12-07",
+   "description": "Facilities & Grounds Entry Part-Time On-Site Hands-on Operations MLS sports",
+   "score": 66,
+   "why": [
+    "advisory/business: stadium operations",
+    "city: miami, fl"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:gh-majorleaguebaseball-7742777",
+   "company": "MLB League Office",
+   "group": "MLB \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Intern, Event Operations",
+   "location": "Vero Beach, Florida",
+   "url": "https://www.mlb.com/careers/jobs/league?gh_jid=7742777",
+   "posted": "2026-11-03",
+   "description": "Events & Game Presentation Internship Internship On-Site Hands-on Operations MLB sports",
+   "score": 66,
+   "why": [
+    "advisory/business: event operations",
+    "internship / fellowship"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:ukg-826c2eb9-906e-4873-8f69-cde68e51a0d2",
+   "company": "Miami Heat",
+   "group": "NBA \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Guest Experience Greeter",
+   "location": "Miami, Florida",
+   "url": "https://recruiting.ultipro.com/MIA1004MHLP/JobBoard/b34868a3-6ce1-4a28-b8fb-afb1cd5be9d3/OpportunityDetail?opportunityId=826c2eb9-906e-4873-8f69-cde68e51a0d2",
+   "posted": "2026-12-11",
+   "description": "Guest Experience & Security Entry Part-Time On-Site Hands-on Operations NBA sports",
+   "score": 66,
+   "why": [
+    "advisory/business: guest experience",
+    "city: miami, florida"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:two-2201544",
+   "company": "Nashville SC",
+   "group": "MLS \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Guest Experience - Guest Experience Host PT",
+   "location": "Nashville, TN",
+   "url": "https://www.teamworkonline.com/soccer-jobs/nashville-sc/nashville-sc/guest-experience-guest-experience-host-pt-2201544",
+   "posted": "2026-12-01",
+   "description": "Part Time Guest Experience & Security Entry Part-Time On-Site Hands-on Operations MLS sports",
+   "score": 66,
+   "why": [
+    "advisory/business: guest experience",
+    "city: nashville, tn"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:wd-nshe-R0154263",
+   "company": "UNLV Rebels",
+   "group": "NCAA \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Athletics Business Operations Coordinator [R0154263]",
+   "location": "UNLV1-Maryland Campus",
+   "url": "https://nshe.wd1.myworkdayjobs.com/en-US/UNLV-External/job/UNLV1-Main-Campus-Las-Vegas/Athletics-Business-Operations-Coordinator--R0154263-_R0154263",
+   "posted": "2026-11-09",
+   "description": "Administration & Executive Entry Full-Time On-Site Business Administration NCAA sports",
+   "score": 66,
+   "why": [
+    "advisory/business: business operations",
+    "entry level"
+   ],
+   "first_seen": "2026-12-13"
   },
   {
    "id": "sportscareers:two-2202175",
@@ -1039,23 +1789,6 @@
    "first_seen": "2026-12-13"
   },
   {
-   "id": "sportscareers:gh-athleticsbusinessops-8959070002",
-   "company": "Las Vegas Athletics",
-   "group": "MLB \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Analyst, Business Operations",
-   "location": "Las Vegas, Nevada, United States",
-   "url": "https://job-boards.greenhouse.io/athleticsbusinessops/jobs/8959070002",
-   "posted": "2026-11-23",
-   "description": "Full-time Analytics & Data Entry Full-Time On-Site Analysis & Research analytics MLB sports",
-   "score": 62,
-   "why": [
-    "analytics: analyst",
-    "entry level"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
    "id": "sportscareers:gh-athleticsbaseballops-8945863002",
    "company": "Las Vegas Athletics",
    "group": "MLB \u00b7 via SportsCareers",
@@ -1159,6 +1892,182 @@
    "first_seen": "2026-12-12"
   },
   {
+   "id": "sportscareers:two-2203166",
+   "company": "Biloxi Shuckers",
+   "group": "MiLB \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Stadium Operations Trainee",
+   "location": "Biloxi, MS",
+   "url": "https://www.teamworkonline.com/baseball-jobs/southernleague/biloxi-shuckers/stadium-operations-trainee-2203166",
+   "posted": "2026-12-10",
+   "description": "Intern Facilities & Grounds Internship Internship On-Site Hands-on Operations MiLB sports",
+   "score": 60,
+   "why": [
+    "advisory/business: stadium operations"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:oracle-CX_6001-92626",
+   "company": "Caesars Sportsbook",
+   "group": "Sports Betting & Prediction Markets \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "iGaming Loyalty Ambassador (Las Vegas)",
+   "location": "Las Vegas, NV, United States",
+   "url": "https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/92626",
+   "posted": "2026-12-02",
+   "description": "On-site Sales & Membership Entry Full-Time On-Site Sales & Commercial Sports Betting & Prediction Markets sports",
+   "score": 60,
+   "why": [
+    "advisory/business: loyalty"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:two-2200450",
+   "company": "Columbus Crew",
+   "group": "MLS \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Guest Experience Team",
+   "location": "Columbus, OH",
+   "url": "https://www.teamworkonline.com/soccer-jobs/columbus-crew-jobs/columbus-crew/guest-experience-team-2200450",
+   "posted": "2026-11-19",
+   "description": "Part Time Guest Experience & Security Entry Part-Time On-Site Hands-on Operations MLS sports",
+   "score": 60,
+   "why": [
+    "advisory/business: guest experience"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:two-2199806",
+   "company": "Lake County Captains",
+   "group": "MiLB \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Fan Engagement Specialist",
+   "location": "Eastlake, OH",
+   "url": "https://www.teamworkonline.com/baseball-jobs/midwestleague/lake-county-captains-28709/fan-engagement-specialist-2199806",
+   "posted": "2026-11-16",
+   "description": "Entry Level Sales & Membership Entry Full-Time On-Site Sales & Commercial MiLB sports",
+   "score": 60,
+   "why": [
+    "advisory/business: fan engagement"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:two-2201515",
+   "company": "New Hampshire Fisher Cats",
+   "group": "MiLB \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Stadium Operations Assistant",
+   "location": "Manchester, NH",
+   "url": "https://www.teamworkonline.com/baseball-jobs/diamond-baseball-holdings/new-hampshire-fisher-cats/stadium-operations-assistant-2201515",
+   "posted": "2026-12-01",
+   "description": "Intern Facilities & Grounds Internship Seasonal / Temporary On-Site Hands-on Operations MiLB sports",
+   "score": 60,
+   "why": [
+    "advisory/business: stadium operations"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:two-2200359",
+   "company": "North Carolina Courage",
+   "group": "NWSL \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "2027 Fan Experience -Show Team",
+   "location": "Raleigh , NC",
+   "url": "https://www.teamworkonline.com/soccer-jobs/nwslsoccer/north-carolina-courage-/2027-fan-experience-show-team-2200359",
+   "posted": "2026-11-19",
+   "description": "Part Time Events & Game Presentation Entry Seasonal / Temporary On-Site Hands-on Operations NWSL sports",
+   "score": 60,
+   "why": [
+    "advisory/business: fan experience"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:two-2202474",
+   "company": "Orlando City SC",
+   "group": "MLS \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Stadium Operations - Facilities Operations Assistant",
+   "location": "Orlando, FL",
+   "url": "https://www.teamworkonline.com/soccer-jobs/orlando-city-sc-pride/orlando-city-sc-pride/stadium-operations-facilities-operations-assistant-2202474",
+   "posted": "2026-12-07",
+   "description": "Part Time Facilities & Grounds Entry Part-Time On-Site Hands-on Operations MLS sports",
+   "score": 60,
+   "why": [
+    "advisory/business: stadium operations"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:dayforce-onesse-4792",
+   "company": "San Antonio Spurs",
+   "group": "NBA \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Fan Experience Representative (PT)",
+   "location": "San Antonio, TX, USA",
+   "url": "https://jobs.dayforcehcm.com/en-US/onesse/CANDIDATEPORTAL/jobs/4792",
+   "posted": "2026-12-03",
+   "description": "At Spurs Sports & Entertainment (SS&E), we treat everyone like family \u2013 that is our standard. As a member of our team, you will help us redefine the limits of the fan experience by creating lasting, positive memories for every guest at every venue. The Fan Experience Representative will uphold Guest Experience & Security Entry Part-Time On-Site Hands-on Operations NBA sports",
+   "score": 60,
+   "why": [
+    "advisory/business: fan experience"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:two-2201390",
+   "company": "San Diego Wave FC",
+   "group": "NWSL \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Fan Experience & Grassroots Brand Ambassador (Swell Squad) | 2027 Season",
+   "location": "San Diego, CA",
+   "url": "https://www.teamworkonline.com/soccer-jobs/nwslsoccer/nwsl-sandiego/fan-experience-grassroots-brand-ambassador-swell-squad-2027-season-2201390",
+   "posted": "2026-11-30",
+   "description": "Entry Level Events & Game Presentation Entry Seasonal / Temporary On-Site Hands-on Operations NWSL sports",
+   "score": 60,
+   "why": [
+    "advisory/business: fan experience"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:two-2197443",
+   "company": "St. Louis Blues",
+   "group": "NHL \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Guest Experience Safety Ambassador",
+   "location": "St. Louis, MO",
+   "url": "https://www.teamworkonline.com/hockey-jobs/hockeyjobs/st--louis-blues/guest-experience-safety-ambassador-2197443",
+   "posted": "2026-10-29",
+   "description": "Part Time Guest Experience & Security Entry Part-Time On-Site Hands-on Operations NHL sports",
+   "score": 60,
+   "why": [
+    "advisory/business: guest experience"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:two-2197442",
+   "company": "St. Louis Blues",
+   "group": "NHL \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Guest Experience Steward",
+   "location": "St. Louis, MO",
+   "url": "https://www.teamworkonline.com/hockey-jobs/hockeyjobs/st--louis-blues/guest-experience-steward-2197442",
+   "posted": "2026-10-29",
+   "description": "Part Time Guest Experience & Security Entry Part-Time On-Site Hands-on Operations NHL sports",
+   "score": 60,
+   "why": [
+    "advisory/business: guest experience"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
    "id": "greenhouse:6253632004",
    "company": "Alo",
    "group": "brand",
@@ -1249,6 +2158,23 @@
    "first_seen": "2026-11-25"
   },
   {
+   "id": "workday:nike/job/Beaverton-Oregon/Global-Intelligence-Analyst-II_R-96790",
+   "company": "Nike",
+   "group": "brand",
+   "source": "workday",
+   "title": "Global Intelligence Analyst II",
+   "location": "Beaverton, Oregon",
+   "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Global-Intelligence-Analyst-II_R-96790",
+   "posted": "2026-12-07",
+   "description": "",
+   "score": 56,
+   "why": [
+    "analytics: analyst",
+    "entry level"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "sportscareers:gh-prizepicks-8226840003",
    "company": "PrizePicks",
    "group": "Sports Betting & Prediction Markets \u00b7 via SportsCareers",
@@ -1281,6 +2207,41 @@
     "internship / fellowship"
    ],
    "first_seen": "2026-12-03"
+  },
+  {
+   "id": "sportscareers:gh-philadelphiaeagles-4714493006",
+   "company": "Philadelphia Eagles",
+   "group": "NFL \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Virtual Development Series- Business Operations (Networking Event)",
+   "location": "Virtual",
+   "url": "https://job-boards.greenhouse.io/philadelphiaeagles/jobs/4714493006",
+   "posted": "2026-12-03",
+   "description": "General Application Entry Internship Remote Other NFL sports",
+   "score": 54,
+   "why": [
+    "advisory/business: business operations"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "greenhouse:4530867009",
+   "company": "Fanatics",
+   "group": "brand",
+   "source": "greenhouse",
+   "title": "Recruiting Coordinator",
+   "location": "New York, NY, United States",
+   "url": "https://job-boards.greenhouse.io/fanaticsinc/jobs/4530867009",
+   "posted": "2026-12-11",
+   "description": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses \u2014 Fanatics Commerce, Fanatics Collectibles, Fanatics Betting &amp; Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios \u2014 maximize the presence and reach for hundreds of partners globally and create a one-stop experience that allows fans to buy, bet, collect, and earn, while engaging with sports in deeper, more immersive ways. This includes licensed fan gear and lifestyle products, sportsbook and iGaming, physical and digital trading cards, live events, premium sports entertainment content, credit card offerings and more. Together, they form a powerful, integrated ecosystem \u2014 connected by the Fanatics ONE loyalty program and FanCash, the currency of sport \u2014 delivering personalized experiences to over 100 million fans worldwide. Fanatics holds partnerships with over 900 sports properties, from professional leagues and players\u2019 associations to teams, colleges and retail partners; over 7,000 athletes and celebrities; and over 2,000 retail locations, including all Lids stores. Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience. &nbsp; The Role &nbsp; As a Recruiting Coordinator, you'll be the engine behind our Recruiting team, making sure every candidate and hiring manager has a seamless experience from first hello through day one and beyond! You'll own interview logistics, job postings, sourcing support, and recruiting data, and you'll be a go-to partner for hiring managers, candidates, and leadership. You'll also help shape how we use AI to make recruiting faster, smarter, and more human. &nbsp; What You'll Do &nbsp; Build strong relationships with hiring managers and candidates as their primary point of contact throughout the hiring process &nbsp; Schedule interviews, share details, coordinate candidate travel, and give on-site candidates a warm welcome &nbsp; Support sourcing and initial outreach, and review and screen resumes &nbsp; Use AI tools to draft outreach, summarize interview feedback, and streamline scheduling and candidate communications, always with human judgment in the loop &nbsp; Keep Greenhouse accurate and current, including candidate data, job records, and databases &nbsp; Manage internal and external job postings, using AI to sharpen job descriptions and posting copy &nbsp; Produce recruiting metrics and reporting, using AI-assisted analysis to surface trends and insights &nbsp; Conduct reference checks and process offer letters and new hire paperwork &nbsp; Manage vendor accounts and relationships, including fee agreements and invoicing &nbsp; Maintain the recruiting calendar and organize recruiting events and logistics &nbsp; Help run the internship program &nbsp; Spot and implement process improvements, including AI-enabled automation, that boost efficiency, effectiveness, and service &nbsp; Provide general administrative support and jump into recruiting projects as needed &nbsp; Handle sensitive matters with the highest professionalism and strict confidentiality &nbsp; What We're Looking For &nbsp; 2+ years of hands-on Greenhouse experience (required) &nbsp; Experience with Airtable, Oracle HCM/ORC, and Dimensions (preferred) &nbsp; Bachelor's degree or equivalent experience (preferred) &nbsp; Working knowledge of AI tools (such as Claude or similar assistants) and curiosity about applying them to recruiting workflows, including strong prompting skills, good judgment on when to use AI, and awareness of data privacy and bias considerations &nbsp; A customer-service mindset, great interpersonal skills, and a positive attitude &nbsp; Clear, confident communication, written and verbal, with candidates, employees, and senior leaders &nbsp; Ability to juggle priorities and thrive in a fast-paced environment &nbsp; Sharp organizational skills and an eye for detail &nbsp; A se",
+   "score": 53,
+   "why": [
+    "analyst work in description",
+    "entry level",
+    "city: new york, ny, united states",
+    "Northeast"
+   ],
+   "first_seen": "2026-12-13"
   },
   {
    "id": "ashby:9f0a92fb-ebd2-4c8b-9735-b2f852924509",
@@ -1317,22 +2278,6 @@
     "city: chicago, il"
    ],
    "first_seen": "2026-12-02"
-  },
-  {
-   "id": "sportscareers:paycor-8a78839fa2397dff01a2524fe35e0805",
-   "company": "Minnesota Twins",
-   "group": "MLB \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Assistant, International Scouting",
-   "location": "Fort Myers, FL",
-   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08b729b3e018b72dc67f6007f&id=8a78839fa2397dff01a2524fe35e0805&source=&lang=en",
-   "posted": "2026-12-07",
-   "description": "Baseball Operations Entry Full-Time On-Site Business Administration MLB sports",
-   "score": 50,
-   "why": [
-    "analytics: scouting"
-   ],
-   "first_seen": "2026-12-08"
   },
   {
    "id": "sportscareers:two-2202528",
