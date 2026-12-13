@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12",
- "count": 79,
+ "updated": "2026-12-13",
+ "count": 77,
  "jobs": [
   {
    "id": "ashby:66384960-0795-4311-a805-c5cc17c1280c",
@@ -135,24 +135,6 @@
    "first_seen": "2026-11-25"
   },
   {
-   "id": "workday:caa/job/Denver-CO/CAA-ICON-Strategic-Advisory-Intern---Summer-2027--Denver--CO-_JR9390-1",
-   "company": "CAA",
-   "group": "agency",
-   "source": "workday",
-   "title": "CAA ICON Strategic Advisory Intern \u2013 Summer 2027 (Denver, CO)",
-   "location": "Denver, CO",
-   "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Strategic-Advisory-Intern---Summer-2027--Denver--CO-_JR9390-1",
-   "posted": "2026-11-12",
-   "description": "",
-   "score": 78,
-   "why": [
-    "advisory/business: advisory",
-    "internship / fellowship",
-    "city: denver, co"
-   ],
-   "first_seen": "2026-11-26"
-  },
-  {
    "id": "sportscareers:gh-fanaticscollectibles-4507770009",
    "company": "Fanatics",
    "group": "Sports Betting & Prediction Markets \u00b7 via SportsCareers",
@@ -169,24 +151,6 @@
     "city: los angeles, ca, united states"
    ],
    "first_seen": "2026-11-27"
-  },
-  {
-   "id": "sportscareers:two-2201381",
-   "company": "Minnesota Twins",
-   "group": "MLB \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Intern, Business Strategy & Analytics",
-   "location": "Minneapolis, MN",
-   "url": "https://www.teamworkonline.com/baseball-jobs/minnesota-twins/minnesota-twins-jobs/intern-business-strategy-analytics-2201381",
-   "posted": "2026-12-01",
-   "description": "Intern Baseball Operations Internship Full-Time On-Site Analysis & Research analytics MLB sports",
-   "score": 78,
-   "why": [
-    "advisory/business: strategy & analytics",
-    "internship / fellowship",
-    "city: minneapolis, mn"
-   ],
-   "first_seen": "2026-12-12"
   },
   {
    "id": "sportscareers:two-2202266",
@@ -405,6 +369,23 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "sportscareers:two-2203393",
+   "company": "St. Louis City SC",
+   "group": "MLS \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Revenue & CRM Analyst",
+   "location": "St. Louis, MO",
+   "url": "https://www.teamworkonline.com/soccer-jobs/st-louis-city-sc/mls-st-louis/revenue-crm-analyst-2203393",
+   "posted": "2026-12-11",
+   "description": "Entry Level Analytics & Data Entry Full-Time On-Site Analysis & Research analytics MLS sports",
+   "score": 72,
+   "why": [
+    "advisory/business: crm analyst",
+    "entry level"
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
    "id": "sportscareers:paylocity-9a780808-4666784",
    "company": "Vegas Golden Knights",
    "group": "NHL \u00b7 via SportsCareers",
@@ -494,42 +475,6 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "workday:caa/job/Los-Angeles-CA/Treasury-Analyst_JR9608",
-   "company": "CAA",
-   "group": "agency",
-   "source": "workday",
-   "title": "Treasury Analyst",
-   "location": "Los Angeles CA",
-   "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Treasury-Analyst_JR9608",
-   "posted": "2026-12-12",
-   "description": "",
-   "score": 68,
-   "why": [
-    "analytics: analyst",
-    "entry level",
-    "city: los angeles ca"
-   ],
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "workday:caa/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391",
-   "company": "CAA",
-   "group": "agency",
-   "source": "workday",
-   "title": "CAA ICON Sports Data Analytics Intern \u2013 Summer 2027 (Denver, CO)",
-   "location": "Denver, CO",
-   "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391",
-   "posted": "2026-11-12",
-   "description": "",
-   "score": 68,
-   "why": [
-    "analytics: analytics",
-    "internship / fellowship",
-    "city: denver, co"
-   ],
-   "first_seen": "2026-11-26"
-  },
-  {
    "id": "sportscareers:wd-caa-JR9391",
    "company": "CAA Sports",
    "group": "Sports Agencies \u00b7 via SportsCareers",
@@ -564,6 +509,24 @@
     "city: 800 s mint st, charlotte, nc 2"
    ],
    "first_seen": "2026-12-11"
+  },
+  {
+   "id": "sportscareers:two-2203236",
+   "company": "Chicago Fire FC",
+   "group": "MLS \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "First Team Video Analyst",
+   "location": "Chicago, IL",
+   "url": "https://www.teamworkonline.com/soccer-jobs/chicago-fire-fc/chicago-fire/first-team-video-analyst-2203236",
+   "posted": "2026-12-11",
+   "description": "Entry Level Soccer Operations Entry Full-Time On-Site Scouting & Talent Evaluation MLS sports",
+   "score": 68,
+   "why": [
+    "analytics: analyst",
+    "entry level",
+    "city: chicago, il"
+   ],
+   "first_seen": "2026-12-13"
   },
   {
    "id": "sportscareers:two-2202309",
@@ -672,6 +635,24 @@
     "city: houston, tx"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "sportscareers:two-2203370",
+   "company": "Nashville SC",
+   "group": "MLS \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "First Team Analyst",
+   "location": "Nashville, TN",
+   "url": "https://www.teamworkonline.com/soccer-jobs/nashville-sc/nashville-sc/first-team-analyst-2203370",
+   "posted": "2026-12-11",
+   "description": "Entry Level Soccer Operations Entry Full-Time On-Site Scouting & Talent Evaluation MLS sports",
+   "score": 68,
+   "why": [
+    "analytics: analyst",
+    "entry level",
+    "city: nashville, tn"
+   ],
+   "first_seen": "2026-12-13"
   },
   {
    "id": "sportscareers:two-2202549",
@@ -946,7 +927,7 @@
    "title": "Analyst, Performance Science",
    "location": "Lakeland, FL",
    "url": "https://www.teamworkonline.com/multiple-properties/ilitch-sports/detroit-tigers/analyst-performance-science-2203182",
-   "posted": "2026-12-11",
+   "posted": "2026-12-10",
    "description": "Entry Level Baseball Operations Entry Full-Time On-Site Analysis & Research analytics MLB sports",
    "score": 62,
    "why": [
@@ -1007,23 +988,6 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "sportscareers:gh-fanaticscommerce-4468119009",
-   "company": "Fanatics",
-   "group": "Sports Betting & Prediction Markets \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "AV/IT Systems Analyst",
-   "location": "Redwood City, CA, United States",
-   "url": "https://job-boards.greenhouse.io/fanaticscommerce/jobs/4468119009",
-   "posted": "2026-10-28",
-   "description": "Regular Software & Product Mid Full-Time On-Site Engineering & Technical Sports Betting & Prediction Markets sports",
-   "score": 62,
-   "why": [
-    "analytics: analyst",
-    "entry level"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
    "id": "sportscareers:two-2201707",
    "company": "Florida Everblades",
    "group": "ECHL \u00b7 via SportsCareers",
@@ -1056,6 +1020,23 @@
     "internship / fellowship"
    ],
    "first_seen": "2026-12-12"
+  },
+  {
+   "id": "sportscareers:two-2203366",
+   "company": "Jacksonville Jaguars",
+   "group": "NFL \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Technical Support Analyst",
+   "location": "Jacksonville, FL",
+   "url": "https://www.teamworkonline.com/football-jobs/footballjobs/jacksonville-jaguars/technical-support-analyst-2203366",
+   "posted": "2026-12-11",
+   "description": "Entry Level Software & Product Entry Full-Time On-Site Engineering & Technical NFL sports",
+   "score": 62,
+   "why": [
+    "analytics: analyst",
+    "entry level"
+   ],
+   "first_seen": "2026-12-13"
   },
   {
    "id": "sportscareers:gh-athleticsbusinessops-8959070002",
@@ -1124,6 +1105,23 @@
     "entry level"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "sportscareers:two-2200756",
+   "company": "PGA Tour",
+   "group": "Golf \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "AV Support Analyst II",
+   "location": "Ponte Vedra Beach, FL",
+   "url": "https://www.teamworkonline.com/golf-tennis-jobs/pgatour/pga-tour-/av-support-analyst-ii-2200756",
+   "posted": "2026-11-23",
+   "description": "Manager Software & Product Mid Full-Time On-Site Engineering & Technical Golf sports",
+   "score": 62,
+   "why": [
+    "analytics: analyst",
+    "entry level"
+   ],
+   "first_seen": "2026-12-13"
   },
   {
    "id": "sportscareers:two-2202946",
@@ -1224,7 +1222,7 @@
    "title": "Sustainability Data Analyst",
    "location": "Customer Support Center",
    "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Customer-Support-Center/Sustainability-Data-Analyst_202640425",
-   "posted": "2026-11-12",
+   "posted": "2026-11-13",
    "description": "",
    "score": 56,
    "why": [
@@ -1241,7 +1239,7 @@
    "title": "Analyst \u2013 Floor Planning",
    "location": "Customer Support Center",
    "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Customer-Support-Center/Analyst---Floor-Planning_202640488",
-   "posted": "2026-11-12",
+   "posted": "2026-11-13",
    "description": "",
    "score": 56,
    "why": [
@@ -1249,23 +1247,6 @@
     "entry level"
    ],
    "first_seen": "2026-11-25"
-  },
-  {
-   "id": "workday:nike/job/Beaverton-Oregon/Global-Intelligence-Analyst-II_R-96790",
-   "company": "Nike",
-   "group": "brand",
-   "source": "workday",
-   "title": "Global Intelligence Analyst II",
-   "location": "Beaverton, Oregon",
-   "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Global-Intelligence-Analyst-II_R-96790",
-   "posted": "2026-12-08",
-   "description": "",
-   "score": 56,
-   "why": [
-    "analytics: analyst",
-    "entry level"
-   ],
-   "first_seen": "2026-12-08"
   },
   {
    "id": "sportscareers:gh-prizepicks-8226840003",
@@ -1283,27 +1264,6 @@
     "city: atlanta, ga preferred, remote;"
    ],
    "first_seen": "2026-12-10"
-  },
-  {
-   "id": "greenhouse:8227548",
-   "company": "SeatGeek",
-   "group": "ticketing",
-   "source": "greenhouse",
-   "title": "Software Engineer - New Grad",
-   "location": "New York, New York",
-   "url": "https://seatgeek.com/jobs/8227548?gh_jid=8227548",
-   "posted": "2026-10-28",
-   "description": "SeatGeek believes live events are powerful experiences that unite humans. With our technological savvy and fan-first attitude we\u2019re simplifying and modernizing the ticketing industry. We\u2019re building an awesome entertainment ecosystem where fans have effortless access to incredible live experiences, while sports teams, venues, and shows have unprecedented access to their audiences \u2013 because everyone should expect more from the ticketing industry. Open roles for new graduates We are looking for the best and brightest spring/summer of 2027 college graduates to help us make live entertainment even better! Experience is preferred, but not required \u2013 in fact, we look forward to supporting you by teaching you new technologies and mentoring you in software development craft as a member of our world-class engineering team.&nbsp; We have roles open in the following technologies:&nbsp; Backend (Python, Go, C#) Frontend Web (Typescript + React) Mobile (Kotlin, Swift) Platform (AWS, Docker, Python, Go) Machine Learning (PyTorch, lightGBM, LangChain, Strands) What you'll do Solve unique and challenging customer problems Work with leading-edge tech in the cloud or on web and mobile Leverage cutting-edge AI tools to bring ideas to life faster than ever while upholding SeatGeek\u2019s technical and product standards; no token limits Help scale our software as we grow our booming business Take on the challenges of building software for a many-sided marketplace Empower decision-making at a rapidly growing data-driven company&nbsp; Run experiments and evaluate new technologies that will determine the future of our business for years to come Build performant, beautiful, inclusive user interfaces that delight our users and enhance our brand What you have You are a college student graduating in the spring/summer of 2027, ideally in computer science or a related degree Experience in building software. We'll be interested in hearing about what you've built and how you built it Problem solving abilities, adept at handling technical challenges. SeatGeek engineers create custom solutions to unique ticketing problems, including venue mapping, inventory tracking, and event matching. We'll be excited to hear about the problems you've solved Passion for software craftsmanship and product. You hold yourself and your code to a high standard Commitment to your teammates. You enjoy working with a diverse group of people with different experiences and take pride in mentoring and learning from others Our stack You do not need experience with all of these, but we thought you might be curious. What we care about is your experience, skills, and approach to problem-solving. Tools can be learned. Languages: Python, Go, C#+.NET Core, React+Typescript, Swift, Kotlin Datastores: Postgres, Redis, Elasticsearch Cloud: AWS Version control: Gitlab Perks Equity stake Discretionary annual bonus A WFH stipend to support your home office setup Unlimited PTO Up to 16 weeks of fully-paid family leave&nbsp; 401(k) matching&nbsp; Student loan matching program Health, vision, dental, and life insurance Up to $25k towards family building, reproductive health services and Gender-affirming care $500 per year for wellness expenses Subscriptions to Headspace (meditation), Headspace Care (therapy), and One Medical $360 per quarter to spend on tickets to live events Annual subscription to Spotify, Apple Music, or Amazon music **Please note you are expected to come into the SeatGeek New York City Office at least 3 days a week during your first year of employment** The salary range for this role is $120,000-$150,000 USD. This role is equity eligible. In addition, you may receive a discretionary annual bonus based on individual and company performance. Actual compensation packages are based on a wide array of factors unique to each candidate, including but not limited to skill set, years and depth of experience, certifications, and specific location. SeatGeek is committed to providing equal employme",
-   "score": 56,
-   "why": [
-    "technical: software engineer",
-    "entry level",
-    "city: new york, new york",
-    "Northeast",
-    "pay up to $150,000",
-    "engineering role (more technical than the goal)"
-   ],
-   "first_seen": "2026-11-25"
   },
   {
    "id": "sportscareers:two-2192527",

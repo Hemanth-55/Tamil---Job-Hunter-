@@ -1,14 +1,13 @@
-# Job Hunter · 12 Dec 2026
+# Job Hunter · 13 Dec 2026
 
-**79** open roles fit · **6** new today · 6,900 postings read from 50 employer boards
+**77** open roles fit · **5** new today · 6,761 postings read from 50 employer boards
 
 | Fit | Role | Company | Location | Posted |
 |:-:|---|---|---|---|
-| 78 | [Intern, Business Strategy & Analytics](https://www.teamworkonline.com/baseball-jobs/minnesota-twins/minnesota-twins-jobs/intern-business-strategy-analytics-2201381) | Minnesota Twins | Minneapolis, MN | 2026-12-01 |
-| 68 | [Treasury Analyst](https://caa.wd1.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Treasury-Analyst_JR9608) | CAA | Los Angeles CA | 2026-12-12 |
-| 68 | [Analyst, Baseball Solutions](https://recruiting2.ultipro.com/HOU1000/JobBoard/e68ddd55-8f58-ba9d-0b3a-76742aed1055/OpportunityDetail?opportunityId=64c94676-8a12-4c47-87a3-24ffe0503f9a) | Houston Astros | Houston, Texas | 2026-12-11 |
-| 62 | [Analyst, Performance Science](https://www.teamworkonline.com/multiple-properties/ilitch-sports/detroit-tigers/analyst-performance-science-2203182) | Detroit Tigers | Lakeland, FL | 2026-12-11 |
-| 62 | [Business Analytics Intern (2027-2028 Season)](https://jobs.dayforcehcm.com/en-US/indianapoliscolts/CANDIDATEPORTAL/jobs/2221) | Indianapolis Colts | Indiana Farm Bureau Football Center, 7001 W 56th St, Indianapolis, Indiana, United States of America | 2026-12-11 |
-| 61 | [Associate, International Scouting - Mandarin Interpreter](https://sterlingmets.wd5.myworkdayjobs.com/en-US/Mets/job/NYSEG-Stadium--Binghamton-New-York/Associate--International-Scouting---Mandarin-Interpreter_R1547) | New York Mets | NY Binghamton | 2026-12-11 |
+| 72 | [Revenue & CRM Analyst](https://www.teamworkonline.com/soccer-jobs/st-louis-city-sc/mls-st-louis/revenue-crm-analyst-2203393) | St. Louis City SC | St. Louis, MO | 2026-12-11 |
+| 68 | [First Team Video Analyst](https://www.teamworkonline.com/soccer-jobs/chicago-fire-fc/chicago-fire/first-team-video-analyst-2203236) | Chicago Fire FC | Chicago, IL | 2026-12-11 |
+| 68 | [First Team Analyst](https://www.teamworkonline.com/soccer-jobs/nashville-sc/nashville-sc/first-team-analyst-2203370) | Nashville SC | Nashville, TN | 2026-12-11 |
+| 62 | [Technical Support Analyst](https://www.teamworkonline.com/football-jobs/footballjobs/jacksonville-jaguars/technical-support-analyst-2203366) | Jacksonville Jaguars | Jacksonville, FL | 2026-12-11 |
+| 62 | [AV Support Analyst II](https://www.teamworkonline.com/golf-tennis-jobs/pgatour/pga-tour-/av-support-analyst-ii-2200756) | PGA Tour | Ponte Vedra Beach, FL | 2026-11-23 |
 
 <sub>Every link goes to the employer's own job board. Résumés are tailored in a Claude session: say "Tamil, hunt".</sub>
