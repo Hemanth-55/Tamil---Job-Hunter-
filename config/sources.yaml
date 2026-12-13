@@ -29,6 +29,7 @@ greenhouse:
   - {slug: fsg, name: Fenway Sports Group, group: team}
   - {slug: seatgeek, name: SeatGeek, group: ticketing}
   - {slug: vividseatsllc, name: Vivid Seats, group: ticketing}   # added 13 Dec 2026: ticketing + fan data roles
+  - {slug: gametimeunited, name: Gametime, group: ticketing}      # added 13 Dec 2026
   # consulting & advisory (checked 2026-11-25)
   - {slug: playsports, name: Playfly Sports, group: consulting}
   - {slug: prophet, name: Prophet, group: consulting}
@@ -99,4 +100,13 @@ manual:
   - {name: Elevate, url: "https://elevate.co/careers", why: "Sports & entertainment consulting"}
   - {name: Two Circles, url: "https://twocircles.com/careers", why: "Sports marketing & data agency"}
   - {name: Wasserman, url: "https://www.teamwass.com/careers", why: "Sports agency: strategy & analytics"}
-  - {name: Oak View Group, url: "https://www.oakviewgroup.com/careers", why: "Venues & sports business"}
+  - {name: Oak View Group, url: "https://www.oakviewgroup.com/careers", why: "Venues & sports business (iCIMS: careers-ovg.icims.com)"}
+  # Stadium revenue, ticketing and fan experience (13 Dec 2026, with Cric Secrets' Arangam department). Boards the scout can't read yet:
+  - {name: Delaware North, url: "https://careers.delawarenorth.com", why: "Owns TD Garden and the Bruins in Boston; venue BI, F&B and premium analytics"}
+  - {name: Legends Global (incl. ASM Global), url: "https://www.teamworkonline.com/multiple-properties/legendshm", why: "Venue operations, ticketing and BI analysts"}
+  - {name: Aramark Sports & Entertainment, url: "https://careers.aramark.com", why: "Stadium F&B and research analysts"}
+  - {name: Levy, url: "https://www.levyrestaurants.com/careers", why: "Stadium F&B and premium analytics"}
+  - {name: Ticketmaster / Live Nation, url: "https://www.livenationentertainment.com/careers", why: "Pricing, data and client strategy analysts"}
+  - {name: AXS, url: "https://www.axs.com/careers", why: "Ticketing platform: data and client strategy"}
+  - {name: KORE Software, url: "https://www.koresoftware.com/careers", why: "Fan CRM and sponsorship data for teams"}
+  - {name: StellarAlgo, url: "https://www.stellaralgo.com/careers", why: "Fan data platform for teams"}
