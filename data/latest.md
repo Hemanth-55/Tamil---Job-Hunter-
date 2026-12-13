@@ -1,6 +1,6 @@
 # Job Hunter · 13 Dec 2026
 
-**132** open roles fit · **56** new today · 6,865 postings read from 51 employer boards
+**123** open roles fit · **47** new today · 6,955 postings read from 51 employer boards
 
 | Fit | Role | Company | Location | Posted |
 |:-:|---|---|---|---|
@@ -40,9 +40,9 @@
 | 71 | [Production &amp; Business Operations Coordinator I](https://www.disneycareers.com/en/job/connecticut/production-and-business-operations-coordinator-i/391/104399668752) | ESPN | Connecticut | 2026-12-09 |
 | 68 | [First Team Video Analyst](https://www.teamworkonline.com/soccer-jobs/chicago-fire-fc/chicago-fire/first-team-video-analyst-2203236) | Chicago Fire FC | Chicago, IL | 2026-12-11 |
 | 68 | [First Team Analyst](https://www.teamworkonline.com/soccer-jobs/nashville-sc/nashville-sc/first-team-analyst-2203370) | Nashville SC | Nashville, TN | 2026-12-11 |
-| 66 | [Stadium Operations Crew (Nu Stadium) | 2027 Season](https://recruiting.paylocity.com/recruiting/jobs/Details/4716914) | Inter Miami CF | Miami, FL | 2026-12-07 |
 | 66 | [Intern, Event Operations](https://www.mlb.com/careers/jobs/league?gh_jid=7742777) | MLB League Office | Vero Beach, Florida | 2026-11-03 |
-| 66 | [Guest Experience Greeter](https://recruiting.ultipro.com/MIA1004MHLP/JobBoard/b34868a3-6ce1-4a28-b8fb-afb1cd5be9d3/OpportunityDetail?opportunityId=826c2eb9-906e-4873-8f69-cde68e51a0d2) | Miami Heat | Miami, Florida | 2026-12-11 |
-| 66 | [Guest Experience - Guest Experience Host PT](https://www.teamworkonline.com/soccer-jobs/nashville-sc/nashville-sc/guest-experience-guest-experience-host-pt-2201544) | Nashville SC | Nashville, TN | 2026-12-01 |
+| 66 | [Guest Experience Representative](https://recruiting.ultipro.com/MIA1004MHLP/JobBoard/b34868a3-6ce1-4a28-b8fb-afb1cd5be9d3/OpportunityDetail?opportunityId=6dd5ed2f-1cf5-458f-8cb8-5f49ef070558) | Miami Heat | Miami, Florida | 2026-11-20 |
+| 66 | [Athletics Business Operations Coordinator [R0154263]](https://nshe.wd1.myworkdayjobs.com/en-US/UNLV-External/job/UNLV1-Main-Campus-Las-Vegas/Athletics-Business-Operations-Coordinator--R0154263-_R0154263) | UNLV Rebels | UNLV1-Maryland Campus | 2026-11-09 |
+| 62 | [Technical Support Analyst](https://www.teamworkonline.com/football-jobs/footballjobs/jacksonville-jaguars/technical-support-analyst-2203366) | Jacksonville Jaguars | Jacksonville, FL | 2026-12-11 |
 
 <sub>Every link goes to the employer's own job board. Résumés are tailored in a Claude session: say "Tamil, hunt".</sub>

@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-13",
- "count": 132,
+ "count": 123,
  "jobs": [
   {
    "id": "ashby:66384960-0795-4311-a805-c5cc17c1280c",
@@ -1496,23 +1496,6 @@
    "first_seen": "2026-12-10"
   },
   {
-   "id": "sportscareers:paylocity-4ec3259e-4716914",
-   "company": "Inter Miami CF",
-   "group": "MLS \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Stadium Operations Crew (Nu Stadium) | 2027 Season",
-   "location": "Miami, FL",
-   "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/4716914",
-   "posted": "2026-12-07",
-   "description": "Facilities & Grounds Entry Part-Time On-Site Hands-on Operations MLS sports",
-   "score": 66,
-   "why": [
-    "advisory/business: stadium operations",
-    "city: miami, fl"
-   ],
-   "first_seen": "2026-12-13"
-  },
-  {
    "id": "sportscareers:gh-majorleaguebaseball-7742777",
    "company": "MLB League Office",
    "group": "MLB \u00b7 via SportsCareers",
@@ -1530,36 +1513,19 @@
    "first_seen": "2026-12-13"
   },
   {
-   "id": "sportscareers:ukg-826c2eb9-906e-4873-8f69-cde68e51a0d2",
+   "id": "sportscareers:ukg-6dd5ed2f-1cf5-458f-8cb8-5f49ef070558",
    "company": "Miami Heat",
    "group": "NBA \u00b7 via SportsCareers",
    "source": "sportscareers",
-   "title": "Guest Experience Greeter",
+   "title": "Guest Experience Representative",
    "location": "Miami, Florida",
-   "url": "https://recruiting.ultipro.com/MIA1004MHLP/JobBoard/b34868a3-6ce1-4a28-b8fb-afb1cd5be9d3/OpportunityDetail?opportunityId=826c2eb9-906e-4873-8f69-cde68e51a0d2",
-   "posted": "2026-12-11",
-   "description": "Guest Experience & Security Entry Part-Time On-Site Hands-on Operations NBA sports",
+   "url": "https://recruiting.ultipro.com/MIA1004MHLP/JobBoard/b34868a3-6ce1-4a28-b8fb-afb1cd5be9d3/OpportunityDetail?opportunityId=6dd5ed2f-1cf5-458f-8cb8-5f49ef070558",
+   "posted": "2026-11-20",
+   "description": "Guest Experience & Security Entry Part-Time On-Site NBA sports",
    "score": 66,
    "why": [
     "advisory/business: guest experience",
     "city: miami, florida"
-   ],
-   "first_seen": "2026-12-13"
-  },
-  {
-   "id": "sportscareers:two-2201544",
-   "company": "Nashville SC",
-   "group": "MLS \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Guest Experience - Guest Experience Host PT",
-   "location": "Nashville, TN",
-   "url": "https://www.teamworkonline.com/soccer-jobs/nashville-sc/nashville-sc/guest-experience-guest-experience-host-pt-2201544",
-   "posted": "2026-12-01",
-   "description": "Part Time Guest Experience & Security Entry Part-Time On-Site Hands-on Operations MLS sports",
-   "score": 66,
-   "why": [
-    "advisory/business: guest experience",
-    "city: nashville, tn"
    ],
    "first_seen": "2026-12-13"
   },
@@ -1892,38 +1858,6 @@
    "first_seen": "2026-12-12"
   },
   {
-   "id": "sportscareers:two-2203166",
-   "company": "Biloxi Shuckers",
-   "group": "MiLB \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Stadium Operations Trainee",
-   "location": "Biloxi, MS",
-   "url": "https://www.teamworkonline.com/baseball-jobs/southernleague/biloxi-shuckers/stadium-operations-trainee-2203166",
-   "posted": "2026-12-10",
-   "description": "Intern Facilities & Grounds Internship Internship On-Site Hands-on Operations MiLB sports",
-   "score": 60,
-   "why": [
-    "advisory/business: stadium operations"
-   ],
-   "first_seen": "2026-12-13"
-  },
-  {
-   "id": "sportscareers:oracle-CX_6001-92626",
-   "company": "Caesars Sportsbook",
-   "group": "Sports Betting & Prediction Markets \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "iGaming Loyalty Ambassador (Las Vegas)",
-   "location": "Las Vegas, NV, United States",
-   "url": "https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/92626",
-   "posted": "2026-12-02",
-   "description": "On-site Sales & Membership Entry Full-Time On-Site Sales & Commercial Sports Betting & Prediction Markets sports",
-   "score": 60,
-   "why": [
-    "advisory/business: loyalty"
-   ],
-   "first_seen": "2026-12-13"
-  },
-  {
    "id": "sportscareers:two-2200450",
    "company": "Columbus Crew",
    "group": "MLS \u00b7 via SportsCareers",
@@ -1972,22 +1906,6 @@
    "first_seen": "2026-12-13"
   },
   {
-   "id": "sportscareers:two-2200359",
-   "company": "North Carolina Courage",
-   "group": "NWSL \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "2027 Fan Experience -Show Team",
-   "location": "Raleigh , NC",
-   "url": "https://www.teamworkonline.com/soccer-jobs/nwslsoccer/north-carolina-courage-/2027-fan-experience-show-team-2200359",
-   "posted": "2026-11-19",
-   "description": "Part Time Events & Game Presentation Entry Seasonal / Temporary On-Site Hands-on Operations NWSL sports",
-   "score": 60,
-   "why": [
-    "advisory/business: fan experience"
-   ],
-   "first_seen": "2026-12-13"
-  },
-  {
    "id": "sportscareers:two-2202474",
    "company": "Orlando City SC",
    "group": "MLS \u00b7 via SportsCareers",
@@ -2000,70 +1918,6 @@
    "score": 60,
    "why": [
     "advisory/business: stadium operations"
-   ],
-   "first_seen": "2026-12-13"
-  },
-  {
-   "id": "sportscareers:dayforce-onesse-4792",
-   "company": "San Antonio Spurs",
-   "group": "NBA \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Fan Experience Representative (PT)",
-   "location": "San Antonio, TX, USA",
-   "url": "https://jobs.dayforcehcm.com/en-US/onesse/CANDIDATEPORTAL/jobs/4792",
-   "posted": "2026-12-03",
-   "description": "At Spurs Sports & Entertainment (SS&E), we treat everyone like family \u2013 that is our standard. As a member of our team, you will help us redefine the limits of the fan experience by creating lasting, positive memories for every guest at every venue. The Fan Experience Representative will uphold Guest Experience & Security Entry Part-Time On-Site Hands-on Operations NBA sports",
-   "score": 60,
-   "why": [
-    "advisory/business: fan experience"
-   ],
-   "first_seen": "2026-12-13"
-  },
-  {
-   "id": "sportscareers:two-2201390",
-   "company": "San Diego Wave FC",
-   "group": "NWSL \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Fan Experience & Grassroots Brand Ambassador (Swell Squad) | 2027 Season",
-   "location": "San Diego, CA",
-   "url": "https://www.teamworkonline.com/soccer-jobs/nwslsoccer/nwsl-sandiego/fan-experience-grassroots-brand-ambassador-swell-squad-2027-season-2201390",
-   "posted": "2026-11-30",
-   "description": "Entry Level Events & Game Presentation Entry Seasonal / Temporary On-Site Hands-on Operations NWSL sports",
-   "score": 60,
-   "why": [
-    "advisory/business: fan experience"
-   ],
-   "first_seen": "2026-12-13"
-  },
-  {
-   "id": "sportscareers:two-2197443",
-   "company": "St. Louis Blues",
-   "group": "NHL \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Guest Experience Safety Ambassador",
-   "location": "St. Louis, MO",
-   "url": "https://www.teamworkonline.com/hockey-jobs/hockeyjobs/st--louis-blues/guest-experience-safety-ambassador-2197443",
-   "posted": "2026-10-29",
-   "description": "Part Time Guest Experience & Security Entry Part-Time On-Site Hands-on Operations NHL sports",
-   "score": 60,
-   "why": [
-    "advisory/business: guest experience"
-   ],
-   "first_seen": "2026-12-13"
-  },
-  {
-   "id": "sportscareers:two-2197442",
-   "company": "St. Louis Blues",
-   "group": "NHL \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Guest Experience Steward",
-   "location": "St. Louis, MO",
-   "url": "https://www.teamworkonline.com/hockey-jobs/hockeyjobs/st--louis-blues/guest-experience-steward-2197442",
-   "posted": "2026-10-29",
-   "description": "Part Time Guest Experience & Security Entry Part-Time On-Site Hands-on Operations NHL sports",
-   "score": 60,
-   "why": [
-    "advisory/business: guest experience"
    ],
    "first_seen": "2026-12-13"
   },
