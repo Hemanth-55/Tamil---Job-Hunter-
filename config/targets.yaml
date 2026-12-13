@@ -15,7 +15,13 @@ roles:
                partnerships analyst, sponsorship analyst, revenue analyst, revenue strategy, ticketing analyst, pricing analyst,
                fan insights, consumer insights, market research, operations analyst, finance analyst, financial analyst, fp&a,
                investment analyst, deal analyst, valuation, research analyst, product analyst, marketing analyst, crm analyst,
-               analyst program, rotational, associate consultant, sports analyst, sports business]
+               analyst program, rotational, associate consultant, sports analyst, sports business,
+               # Stadium operations, ticketing and fan engagement (Hemi, 13 Dec 2026): the business side of venues and fans
+               fan engagement, fan experience, fan development, fan insights, guest experience, stadium operations,
+               venue operations, arena operations, event operations, game day operations, gameday operations,
+               ticket operations, ticketing operations, ticketing strategy, ticket strategy, ticketing analytics,
+               dynamic pricing, revenue management, yield, attendance, loyalty, database marketing, crm strategy,
+               premium seating strategy, business operations]
   analytics:  [data analyst, analytics analyst, analytics, data & analytics, reporting analyst, insights, analyst,
                baseball operations, basketball operations, hockey operations, football operations, scouting, academy scout,
                video analysis, team analysis, performance analysis, match analysis]
@@ -44,8 +50,8 @@ pay:
   good_hourly: 25
 
 # Sports tilt: sports employers get a bonus; consulting firms get it when the posting mentions sports, media or entertainment.
-sports_words: [sport, sports, athlet, league, team, fan, stadium, arena, club, soccer, football, basketball, baseball, hockey,
-               cricket, betting, media, entertainment]
+sports_words: [sport, sports, athlet, league, team, fan, stadium, arena, venue, ticketing, club, soccer, football, basketball,
+               baseball, hockey, cricket, betting, media, entertainment]
 
 exclude_titles: [retail, store, sales associate, stock associate, warehouse, distribution associate, driver, cashier,
                  seasonal, part-time, part time, nurse, physician, attorney, counsel, paralegal, recruiter, chef,

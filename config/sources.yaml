@@ -28,6 +28,7 @@ greenhouse:
   - {slug: monumentalsports, name: Monumental Sports & Entertainment, group: team}
   - {slug: fsg, name: Fenway Sports Group, group: team}
   - {slug: seatgeek, name: SeatGeek, group: ticketing}
+  - {slug: vividseatsllc, name: Vivid Seats, group: ticketing}   # added 13 Dec 2026: ticketing + fan data roles
   # consulting & advisory (checked 2026-11-25)
   - {slug: playsports, name: Playfly Sports, group: consulting}
   - {slug: prophet, name: Prophet, group: consulting}

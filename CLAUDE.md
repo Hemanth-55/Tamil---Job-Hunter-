@@ -6,6 +6,8 @@ Claude: read this file, then `notes/`, at the start of every session. For a hunt
 ## North star
 Hemi is becoming a consultant / advisor to the sports industry (Tamil-/notes/north-star.md). Hunt advisory, consulting and business analyst roles first (internships + full-time), major cities first, pay matters, Northeast bonus. Résumés default to `style: advisory`; the base is `resume/advisory_base.yaml`.
 
+Also hunt (Hemi, 13 Dec 2026): **stadium operations, ticketing and fan engagement** roles across US sports (teams, leagues, venues, ticketing and fan-tech companies). For these, lead résumés with the fan projects in `master.yaml` (rivalry messaging experiment, Ben & Jerry's word of mouth, Cheers engagement) and the business-strategy framing. Cric Secrets is building a ticketing and fan-engagement department, so share finds with it (principle: work together).
+
 ## The project
 - `src/scout.py` reads 40 employer boards from `config/sources.yaml`, scores postings with `config/targets.yaml` and writes `data/`. GitHub Actions runs it every morning (`.github/workflows/scout.yml`) and commits as github-actions[bot], so **always `git pull --rebase` before pushing.**
 - `resume/master.yaml` is the only source of facts about Hemi. Update it when he gives a new fact; never invent one.
