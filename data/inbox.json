@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13",
- "count": 123,
+ "updated": "2026-12-14",
+ "count": 115,
  "jobs": [
   {
    "id": "ashby:66384960-0795-4311-a805-c5cc17c1280c",
@@ -207,24 +207,6 @@
     "city: atlanta, ga"
    ],
    "first_seen": "2026-12-13"
-  },
-  {
-   "id": "workday:caa/job/Denver-CO/CAA-ICON-Strategic-Advisory-Intern---Summer-2027--Denver--CO-_JR9390-1",
-   "company": "CAA",
-   "group": "agency",
-   "source": "workday",
-   "title": "CAA ICON Strategic Advisory Intern \u2013 Summer 2027 (Denver, CO)",
-   "location": "Denver, CO",
-   "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Strategic-Advisory-Intern---Summer-2027--Denver--CO-_JR9390-1",
-   "posted": "2026-11-13",
-   "description": "",
-   "score": 78,
-   "why": [
-    "advisory/business: advisory",
-    "internship / fellowship",
-    "city: denver, co"
-   ],
-   "first_seen": "2026-11-26"
   },
   {
    "id": "sportscareers:two-2201956",
@@ -641,23 +623,6 @@
    "first_seen": "2026-12-13"
   },
   {
-   "id": "sportscareers:two-2197372",
-   "company": "El Paso Chihuahuas",
-   "group": "MiLB \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Stadium Operations Intern",
-   "location": "El Paso, TX",
-   "url": "https://www.teamworkonline.com/baseball-jobs/pclbaseball/el-paso-chihuahuas-/stadium-operations-intern-2197372",
-   "posted": "2026-10-29",
-   "description": "Intern Events & Game Presentation Internship Internship On-Site Hands-on Operations MiLB sports",
-   "score": 72,
-   "why": [
-    "advisory/business: stadium operations",
-    "internship / fellowship"
-   ],
-   "first_seen": "2026-12-13"
-  },
-  {
    "id": "sportscareers:gh-fccincinnati-8106621003",
    "company": "FC Cincinnati",
    "group": "MLS \u00b7 via SportsCareers",
@@ -1069,24 +1034,6 @@
    "first_seen": "2026-12-10"
   },
   {
-   "id": "sportscareers:two-2197401",
-   "company": "New York Islanders",
-   "group": "NHL \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Product Development Consultant",
-   "location": "Elmont, NY, Remote",
-   "url": "https://www.teamworkonline.com/hockey-jobs/new-york-islanders/new-york-islanders/product-development-consultant-2197401",
-   "posted": "2026-10-29",
-   "description": "Part Time Retail & Merchandise Mid Part-Time Hybrid Creative & Content NHL sports",
-   "score": 71,
-   "why": [
-    "advisory/business: consultant",
-    "city: elmont, ny, remote",
-    "Northeast"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
    "id": "sportscareers:two-2199895",
    "company": "Bay FC",
    "group": "NWSL \u00b7 via SportsCareers",
@@ -1103,42 +1050,6 @@
     "city: san francisco, ca"
    ],
    "first_seen": "2026-11-27"
-  },
-  {
-   "id": "workday:caa/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391",
-   "company": "CAA",
-   "group": "agency",
-   "source": "workday",
-   "title": "CAA ICON Sports Data Analytics Intern \u2013 Summer 2027 (Denver, CO)",
-   "location": "Denver, CO",
-   "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391",
-   "posted": "2026-11-13",
-   "description": "",
-   "score": 68,
-   "why": [
-    "analytics: analytics",
-    "internship / fellowship",
-    "city: denver, co"
-   ],
-   "first_seen": "2026-11-26"
-  },
-  {
-   "id": "workday:caa/job/Los-Angeles-CA/Treasury-Analyst_JR9608",
-   "company": "CAA",
-   "group": "agency",
-   "source": "workday",
-   "title": "Treasury Analyst",
-   "location": "Los Angeles CA",
-   "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Treasury-Analyst_JR9608",
-   "posted": "2026-12-11",
-   "description": "",
-   "score": 68,
-   "why": [
-    "analytics: analyst",
-    "entry level",
-    "city: los angeles ca"
-   ],
-   "first_seen": "2026-12-12"
   },
   {
    "id": "sportscareers:wd-caa-JR9391",
@@ -1443,23 +1354,6 @@
     "entry level"
    ],
    "first_seen": "2026-11-27"
-  },
-  {
-   "id": "workday:caa/job/Los-Angeles-CA/Assistant--Strategic-Client-Advisory_JR9588",
-   "company": "CAA",
-   "group": "agency",
-   "source": "workday",
-   "title": "Assistant, Strategic Client Advisory",
-   "location": "Los Angeles, CA",
-   "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Assistant--Strategic-Client-Advisory_JR9588",
-   "posted": "2026-12-07",
-   "description": "",
-   "score": 66,
-   "why": [
-    "advisory/business: advisory",
-    "city: los angeles, ca"
-   ],
-   "first_seen": "2026-12-10"
   },
   {
    "id": "sportscareers:ukg-15e8ab08-1e62-462c-a556-b3877387784a",
@@ -1978,40 +1872,6 @@
    "first_seen": "2026-12-04"
   },
   {
-   "id": "workday:dickssportinggoods/job/Customer-Support-Center/Sustainability-Data-Analyst_202640425",
-   "company": "DICK'S Sporting Goods",
-   "group": "brand",
-   "source": "workday",
-   "title": "Sustainability Data Analyst",
-   "location": "Customer Support Center",
-   "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Customer-Support-Center/Sustainability-Data-Analyst_202640425",
-   "posted": "2026-11-13",
-   "description": "",
-   "score": 56,
-   "why": [
-    "analytics: data analyst",
-    "entry level"
-   ],
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "workday:dickssportinggoods/job/Customer-Support-Center/Analyst---Floor-Planning_202640488",
-   "company": "DICK'S Sporting Goods",
-   "group": "brand",
-   "source": "workday",
-   "title": "Analyst \u2013 Floor Planning",
-   "location": "Customer Support Center",
-   "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Customer-Support-Center/Analyst---Floor-Planning_202640488",
-   "posted": "2026-11-13",
-   "description": "",
-   "score": 56,
-   "why": [
-    "analytics: analyst",
-    "entry level"
-   ],
-   "first_seen": "2026-11-25"
-  },
-  {
    "id": "workday:nike/job/Beaverton-Oregon/Global-Intelligence-Analyst-II_R-96790",
    "company": "Nike",
    "group": "brand",
@@ -2019,7 +1879,7 @@
    "title": "Global Intelligence Analyst II",
    "location": "Beaverton, Oregon",
    "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Global-Intelligence-Analyst-II_R-96790",
-   "posted": "2026-12-07",
+   "posted": "2026-12-08",
    "description": "",
    "score": 56,
    "why": [
