@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-16",
- "count": 120,
+ "count": 116,
  "jobs": [
   {
    "id": "ashby:66384960-0795-4311-a805-c5cc17c1280c",
@@ -249,24 +249,6 @@
    "first_seen": "2026-12-13"
   },
   {
-   "id": "workday:caa/job/Denver-CO/CAA-ICON-Strategic-Advisory-Intern---Summer-2027--Denver--CO-_JR9390-1",
-   "company": "CAA",
-   "group": "agency",
-   "source": "workday",
-   "title": "CAA ICON Strategic Advisory Intern \u2013 Summer 2027 (Denver, CO)",
-   "location": "Denver, CO",
-   "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Strategic-Advisory-Intern---Summer-2027--Denver--CO-_JR9390-1",
-   "posted": "2026-11-16",
-   "description": "",
-   "score": 78,
-   "why": [
-    "advisory/business: advisory",
-    "internship / fellowship",
-    "city: denver, co"
-   ],
-   "first_seen": "2026-11-26"
-  },
-  {
    "id": "sportscareers:pa-charlotte-72653",
    "company": "Charlotte 49ers",
    "group": "NCAA \u00b7 via SportsCareers",
@@ -445,24 +427,6 @@
     "city: denver, colorado, us"
    ],
    "first_seen": "2026-12-11"
-  },
-  {
-   "id": "sportscareers:two-2201373",
-   "company": "Lehigh Valley IronPigs",
-   "group": "MiLB \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Ticket Operations Internship",
-   "location": "Allentown, PA",
-   "url": "https://www.teamworkonline.com/baseball-jobs/internationalleague/lehigh-valley-iron-pigs/ticket-operations-internship-2201373",
-   "posted": "2026-11-30",
-   "description": "Intern Sales & Membership Internship Seasonal / Temporary On-Site Hands-on Operations MiLB sports",
-   "score": 77,
-   "why": [
-    "advisory/business: ticket operations",
-    "internship / fellowship",
-    "Northeast"
-   ],
-   "first_seen": "2026-12-13"
   },
   {
    "id": "sportscareers:two-2203486",
@@ -885,21 +849,55 @@
    "first_seen": "2026-12-13"
   },
   {
-   "id": "sportscareers:two-2199842",
-   "company": "Peoria Chiefs",
+   "id": "sportscareers:two-2203827",
+   "company": "Salem RidgeYaks",
    "group": "MiLB \u00b7 via SportsCareers",
    "source": "sportscareers",
-   "title": "Promotions & Fan Experience Intern",
-   "location": "Peoria, IL",
-   "url": "https://www.teamworkonline.com/baseball-jobs/midwestleague/peoria-chiefs/promotions-fan-experience-intern-2199842",
-   "posted": "2026-11-16",
-   "description": "Intern Events & Game Presentation Internship Internship On-Site Hands-on Operations MiLB sports",
+   "title": "Ticket Operations Senior Intern",
+   "location": "Salem, VA",
+   "url": "https://www.teamworkonline.com/baseball-jobs/carolinaleague/salem-ridgeyaks-jobs/ticket-operations-senior-intern-2203827",
+   "posted": "2026-12-15",
+   "description": "Intern Sales & Membership Internship Seasonal / Temporary On-Site Sales & Commercial MiLB sports",
    "score": 72,
    "why": [
-    "advisory/business: fan experience",
+    "advisory/business: ticket operations",
     "internship / fellowship"
    ],
-   "first_seen": "2026-12-13"
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "sportscareers:two-2203786",
+   "company": "St. Louis City SC",
+   "group": "MLS \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "2027 Summer Internship: Fan Engagement and Grassroots Marketing",
+   "location": "St. Louis, MO",
+   "url": "https://www.teamworkonline.com/soccer-jobs/st-louis-city-sc/mls-st-louis/2027-summer-internship-fan-engagement-and-grassroots-marketing-2203786",
+   "posted": "2026-12-15",
+   "description": "Intern Community & Foundation Internship Internship On-Site Hands-on Operations MLS sports",
+   "score": 72,
+   "why": [
+    "advisory/business: fan engagement",
+    "internship / fellowship"
+   ],
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "sportscareers:two-2203782",
+   "company": "St. Louis City SC",
+   "group": "MLS \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "2027 Summer Internship: Guest Experience Intern",
+   "location": "St. Louis, MO",
+   "url": "https://www.teamworkonline.com/soccer-jobs/st-louis-city-sc/mls-st-louis/2027-summer-internship-guest-experience-intern-2203782",
+   "posted": "2026-12-15",
+   "description": "Intern Guest Experience & Security Internship Internship On-Site Hands-on Operations MLS sports",
+   "score": 72,
+   "why": [
+    "advisory/business: guest experience",
+    "internship / fellowship"
+   ],
+   "first_seen": "2026-12-16"
   },
   {
    "id": "sportscareers:two-2203393",
@@ -1004,24 +1002,6 @@
    "first_seen": "2026-12-13"
   },
   {
-   "id": "sportscareers:radancy-jobs.disneycareers.com-104399668752",
-   "company": "ESPN",
-   "group": "Media \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Production &amp; Business Operations Coordinator I",
-   "location": "Connecticut",
-   "url": "https://www.disneycareers.com/en/job/connecticut/production-and-business-operations-coordinator-i/391/104399668752",
-   "posted": "2026-12-09",
-   "description": "Administration & Executive Entry Full-Time Remote Business Administration Media sports",
-   "score": 71,
-   "why": [
-    "advisory/business: business operations",
-    "entry level",
-    "Northeast"
-   ],
-   "first_seen": "2026-12-13"
-  },
-  {
    "id": "sportscareers:ashby-1d51ef87-51fe-4a32-964d-8c9767e27dc4",
    "company": "Kalshi",
    "group": "Sports Betting & Prediction Markets \u00b7 via SportsCareers",
@@ -1074,24 +1054,6 @@
     "Northeast"
    ],
    "first_seen": "2026-12-16"
-  },
-  {
-   "id": "sportscareers:two-2199895",
-   "company": "Bay FC",
-   "group": "NWSL \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Individual Coach Analyst",
-   "location": "San Francisco, CA",
-   "url": "https://www.teamworkonline.com/soccer-jobs/nwslsoccer/Bay-FC-Jobs/individual-coach-analyst-2199895",
-   "posted": "2026-11-16",
-   "description": "Manager Soccer Operations Mid Full-Time On-Site Scouting & Talent Evaluation NWSL sports",
-   "score": 68,
-   "why": [
-    "analytics: analyst",
-    "entry level",
-    "city: san francisco, ca"
-   ],
-   "first_seen": "2026-11-27"
   },
   {
    "id": "sportscareers:wd-caa-JR9391",
@@ -1310,24 +1272,6 @@
    "first_seen": "2026-12-13"
   },
   {
-   "id": "smartrecruiters:744000167248279",
-   "company": "Red Bull (incl. Red Bull New York)",
-   "group": "team",
-   "source": "smartrecruiters",
-   "title": "Distribution Analyst",
-   "location": "Chicago, IL, us",
-   "url": "https://jobs.smartrecruiters.com/RedBull/744000167248279",
-   "posted": "2026-12-15",
-   "description": "",
-   "score": 68,
-   "why": [
-    "analytics: analyst",
-    "entry level",
-    "city: chicago, il, us"
-   ],
-   "first_seen": "2026-12-16"
-  },
-  {
    "id": "sportscareers:two-2202549",
    "company": "Washington Nationals",
    "group": "MLB \u00b7 via SportsCareers",
@@ -1344,24 +1288,6 @@
     "city: washington, dc"
    ],
    "first_seen": "2026-12-08"
-  },
-  {
-   "id": "sportscareers:two-2199418",
-   "company": "NJ/NY Gotham FC",
-   "group": "NWSL \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Performance Analyst",
-   "location": "Whippany, NJ",
-   "url": "https://www.teamworkonline.com/soccer-jobs/nwslsoccer/gotham-fc-jobs/performance-analyst-2199418",
-   "posted": "2026-11-18",
-   "description": "Manager Soccer Operations Mid Full-Time On-Site Scouting & Talent Evaluation NWSL sports",
-   "score": 67,
-   "why": [
-    "analytics: analyst",
-    "entry level",
-    "Northeast"
-   ],
-   "first_seen": "2026-11-27"
   },
   {
    "id": "sportscareers:wd-ambgroup-R0029454",
@@ -1810,22 +1736,6 @@
    "first_seen": "2026-12-13"
   },
   {
-   "id": "sportscareers:two-2199806",
-   "company": "Lake County Captains",
-   "group": "MiLB \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Fan Engagement Specialist",
-   "location": "Eastlake, OH",
-   "url": "https://www.teamworkonline.com/baseball-jobs/midwestleague/lake-county-captains-28709/fan-engagement-specialist-2199806",
-   "posted": "2026-11-16",
-   "description": "Entry Level Sales & Membership Entry Full-Time On-Site Sales & Commercial MiLB sports",
-   "score": 60,
-   "why": [
-    "advisory/business: fan engagement"
-   ],
-   "first_seen": "2026-12-13"
-  },
-  {
    "id": "sportscareers:two-2201515",
    "company": "New Hampshire Fisher Cats",
    "group": "MiLB \u00b7 via SportsCareers",
@@ -1856,6 +1766,22 @@
     "advisory/business: stadium operations"
    ],
    "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:oracle-usf-44981",
+   "company": "South Florida Bulls",
+   "group": "NCAA \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "AVP Athletics Revenue Strategy",
+   "location": "Tampa, FL, United States",
+   "url": "https://jobs.usf.edu/hcmUI/CandidateExperience/en/sites/USF/job/44981",
+   "posted": "2026-12-16",
+   "description": "Reporting to the Chief Business Officer, the AVP plays a key role in developing data-driven strategies across ticketing, premium seating, corporate partnerships, retail, CRM, analytics, and integrated revenue campaigns. The AVP connects business priorities with audience insights, coordinated market On-site Administration & Executive Senior Full-Time On-Site Business Administration NCAA sports",
+   "score": 60,
+   "why": [
+    "advisory/business: strategy"
+   ],
+   "first_seen": "2026-12-16"
   },
   {
    "id": "greenhouse:6253632004",
@@ -1938,7 +1864,7 @@
    "title": "Global Intelligence Analyst II",
    "location": "Beaverton, Oregon",
    "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Global-Intelligence-Analyst-II_R-96790",
-   "posted": "2026-12-08",
+   "posted": "2026-12-07",
    "description": "",
    "score": 56,
    "why": [
@@ -2112,14 +2038,14 @@
    "title": "Media Planner",
    "location": "Atlanta, Austin, Chicago, San Francisco",
    "url": "https://job-boards.greenhouse.io/prophet/jobs/4764264005",
-   "posted": "2026-12-14",
+   "posted": "2026-12-16",
    "description": "ABOUT THE ROLE &nbsp; We're looking for a strategic, results-driven Media Planner focused on digital investment and activation to help develop and execute data-driven digital media plans across programmatic, digital direct, connected TV, content syndication, and emerging channels, with expanded opportunities into traditional and offline media. &nbsp; You'll build tactical media plan options, translating client objectives into audience-centric, performance-oriented channel recommendations. You'll activate and manage campaigns end to end, build and maintain digital tagging and tracking structures, and optimize programmatic performance against KPIs while managing work to budget and deadline and maintaining strong client and vendor relationships. Experience across B2B and account-based marketing (ABM) is strongly preferred. &nbsp; The ideal candidate is a confident self-starter, team player, and analytical problem-solver who thrives in a fast-paced environment and can manage multiple campaigns at once. This role requires sharp attention to detail, fluency in digital media operations, and the ability to turn data into actionable optimizations. You must communicate effectively with internal teams, clients, and vendors and bring a hunger for responsibility and continuous learning. &nbsp; YOUR DAY TO DAY &nbsp; Develop and execute digital media plans across programmatic, display, video, connected TV, and other digital channels, with clear, insights-led rationale for channel mix and budget allocation. &nbsp; Own campaign activation end to end, building and managing trafficking sheets, URL tracking, and digital tagging structures in partnership with Ad Ops and Analytics. &nbsp; Manage campaigns across setup, pacing, and in-flight optimization to hit performance KPIs and efficiency targets. &nbsp; Operate DCM (Campaign Manager 360) for ad trafficking, tag management/QA, creative deployment, and reporting. &nbsp; Conduct audience, competitive, and category research to develop insights-led channel and budget recommendations, with a focus on B2B and ABM audience strategies. &nbsp; Manage deliverables throughout the campaign life cycle across research, planning, execution, tracking, and optimization. &nbsp; Support vendor and platform RFP evaluations and negotiations. &nbsp; Assist with campaign reporting, drawing insights from data, and recommending optimizations. &nbsp; Build presentation materials and contribute to client status calls and presentations. &nbsp; Work closely with client engagement leads, project management, and external teams to ensure operational efficiency. &nbsp; Handle media reconciliation and billing for your accounts. &nbsp; Supports the needs of direct manager and Media Directors &nbsp; &nbsp; WHAT YOU BRING &nbsp; 2+ years of digital media planning, investment, and activation experience. &nbsp; Hands-on DCM / Campaign Manager 360 (CM360) experience, including trafficking, tagging, and reporting. &nbsp; Proven media operations experience, including trafficking sheets, URL tracking setup, QA, and campaign activation workflows. &nbsp; Digital investment experience, including building and managing digital budgets against performance goals. &nbsp; Familiarity with digital tagging structures (pixels, Floodlight tags, UTM frameworks, and tag management). &nbsp; Programmatic campaign management and optimization experience, including setup, pacing, bid and audience strategy, and in-flight optimization. &nbsp; Strong data and analytics skills, including the ability to interpret performance data and KPIs to drive optimizations. &nbsp; Ability to multitask and work effectively within a fast-paced agency environment. &nbsp; Must be highly self-motivated, with strong communication skills and a high level of professionalism. &nbsp; Demonstrated experience with client-facing interactions and preparing and delivering presentation materials. &nbsp; Comfortable communicating and coordinating with both internal teams and external partn",
    "score": 45,
    "why": [
     "analyst work in description",
     "city: atlanta, austin, chicago, san ",
     "sports/media practice",
-    "pay up to $70,000"
+    "pay up to $75,000"
    ],
    "first_seen": "2026-12-16"
   }
