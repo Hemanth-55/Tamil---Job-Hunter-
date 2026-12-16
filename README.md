@@ -1,3 +1,5 @@
+<img src="assets/hemi-header.svg" alt="Tamil · Job Hunter. Finds verified sports-industry roles and tailors a résumé for each. By Hemi, Hemanth Kumar Gopi." width="100%">
+
 # Tamil · Job Hunter
 
 **An AI agent that finds verified sports-industry roles that fit me, and writes a tailored one-page résumé for each.**
