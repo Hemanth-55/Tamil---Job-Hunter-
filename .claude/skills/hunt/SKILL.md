@@ -39,6 +39,9 @@ Use the `resume-tailor` agent per pick, in parallel. Each YAML must pass `python
 - In a cloud chat: run `package.py` into a local `Job Hunts/` folder in the workspace, then copy each new folder and `tracker.csv` to the Mac with the device tools. If no Mac folder is connected, send the files in chat and say so.
 - Each folder holds the Word résumé, the PDF, `Job.md` (link, verification, fit, gaps, next steps) and `resume-content.yaml`.
 
+## 5b · Recruiter step (with the social team)
+For each packaged role, hand the company, role and link to the social team. They find the recruiter on LinkedIn, or someone tied to that role at the company, and draft a short intro for Hemi to edit (who he is, that he's applying for this role, what he's building, a request for guidance). Put the name and profile link in `tracker.csv` (`recruiter`, `recruiter_linkedin`) and set `intro_status`. Bring Hemi the recruiter's LinkedIn before he applies. Nothing is sent or connected without his yes. These names stay out of this public repo.
+
 ## 6 · Report (Tanglish, short)
 A table: Fit · Role · Company · Location · screen note · why in one line · link. Then gaps, then "apply pannu machi; sonna tracker update panren".
 The screen note goes in the chat report and the `tracker.csv` notes only; `data/report-*.md` in this public repo leaves it out.
