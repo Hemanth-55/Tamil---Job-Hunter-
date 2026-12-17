@@ -156,7 +156,7 @@ projects:
       - "Asked which players clubs are overpaying or underpaying for, and modeled market value from performance and career metrics across European leagues (Gradient Boosting, ~80% better than linear baselines, R² 0.612)."
       - "Recommended a shortlist of 64 undervalued transfer targets and cut valuation error by €1.7M per player, so recruitment budgets go where the data shows value."
   - id: portfolio
-    name: Hemi Portfolio Web App
+    name: Personal Portfolio Web App
     tag: JavaScript, HTML/CSS, Claude
     link: "https://hemi5.vercel.app"
     bullets:
