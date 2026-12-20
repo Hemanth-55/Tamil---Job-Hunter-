@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19",
- "count": 125,
+ "updated": "2026-12-20",
+ "count": 126,
  "jobs": [
   {
    "id": "ashby:66384960-0795-4311-a805-c5cc17c1280c",
@@ -236,7 +236,7 @@
    "title": "CAA ICON Strategic Advisory Intern \u2013 Summer 2027 (Denver, CO)",
    "location": "Denver, CO",
    "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Strategic-Advisory-Intern---Summer-2027--Denver--CO-_JR9390-1",
-   "posted": "2026-11-19",
+   "posted": "2026-11-20",
    "description": "",
    "score": 78,
    "why": [
@@ -1202,7 +1202,7 @@
    "title": "CAA ICON Sports Data Analytics Intern \u2013 Summer 2027 (Denver, CO)",
    "location": "Denver, CO",
    "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391",
-   "posted": "2026-11-19",
+   "posted": "2026-11-20",
    "description": "",
    "score": 68,
    "why": [
@@ -1409,6 +1409,24 @@
     "city: nashville, tn"
    ],
    "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:two-2202549",
+   "company": "Washington Nationals",
+   "group": "MLB \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Analyst, Baseball Sciences",
+   "location": "Washington, DC",
+   "url": "https://www.teamworkonline.com/baseball-jobs/washington-nationals/washington-nationals/analyst-baseball-sciences-2202549",
+   "posted": "2026-12-07",
+   "description": "Entry Level Baseball Operations Entry Full-Time On-Site Analysis & Research analytics MLB sports",
+   "score": 68,
+   "why": [
+    "analytics: analyst",
+    "entry level",
+    "city: washington, dc"
+   ],
+   "first_seen": "2026-12-08"
   },
   {
    "id": "sportscareers:paycom-715F4103-598116",
@@ -1690,23 +1708,6 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "sportscareers:two-2198341",
-   "company": "Detroit Tigers",
-   "group": "MLB \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Associate, Amateur Scouting",
-   "location": "Lakeland, FL",
-   "url": "https://www.teamworkonline.com/multiple-properties/ilitch-sports/detroit-tigers/associate-amateur-scouting-2198341",
-   "posted": "2026-11-04",
-   "description": "Entry Level Baseball Operations Entry Seasonal / Temporary On-Site Hands-on Operations MLB sports",
-   "score": 62,
-   "why": [
-    "analytics: scouting",
-    "entry level"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
    "id": "sportscareers:gh-fanaticscollectibles-4507789009",
    "company": "Fanatics",
    "group": "Sports Betting & Prediction Markets \u00b7 via SportsCareers",
@@ -1885,7 +1886,7 @@
    "location": "Troy, AL",
    "url": "https://www.troyuniversityjobs.com/postings/49149",
    "posted": "2026-12-17",
-   "description": "Posting Number SF2632P Position Title Football Analyst Position Type Professional/Salaried Department Athletics - Football - Troy Division Athletics Campus Troy Work Status Full-Time (FT) Temporary No Location Troy - T01 Job Summary The Football Analyst position in Athleticsl is responsible for perf Full Time NCAA sports",
+   "description": "Posting Number SF2632P Position Title Football Analyst Position Type Professional/Salaried Department Athletics - Football - Troy Division Athletics Campus Troy Work Status Full-Time (FT) Temporary No Location Troy - T01 Job Summary The Football Analyst position in Athleticsl is responsible for perf Full Time Football Operations Entry Full-Time On-Site Scouting & Talent Evaluation NCAA sports",
    "score": 62,
    "why": [
     "analytics: analyst",
@@ -2103,6 +2104,22 @@
     "internship / fellowship"
    ],
    "first_seen": "2026-12-03"
+  },
+  {
+   "id": "workday:dickssportinggoods/job/Store1417-Col-Mills-Golden-CO/Team-Captain-Endzone---Loyalty--Front-End-_202644145-1",
+   "company": "DICK'S Sporting Goods",
+   "group": "brand",
+   "source": "workday",
+   "title": "Team Captain Endzone & Loyalty (Front End)",
+   "location": "Store1417 Col Mills Golden CO",
+   "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Store1417-Col-Mills-Golden-CO/Team-Captain-Endzone---Loyalty--Front-End-_202644145-1",
+   "posted": "2026-12-18",
+   "description": "",
+   "score": 54,
+   "why": [
+    "advisory/business: loyalty"
+   ],
+   "first_seen": "2026-12-20"
   },
   {
    "id": "sportscareers:ukg-eda82dd9-da2b-442d-8a4a-5d22c38c0e2a",
