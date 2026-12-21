@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20",
- "count": 126,
+ "updated": "2026-12-21",
+ "count": 123,
  "jobs": [
   {
    "id": "ashby:66384960-0795-4311-a805-c5cc17c1280c",
@@ -236,7 +236,7 @@
    "title": "CAA ICON Strategic Advisory Intern \u2013 Summer 2027 (Denver, CO)",
    "location": "Denver, CO",
    "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Strategic-Advisory-Intern---Summer-2027--Denver--CO-_JR9390-1",
-   "posted": "2026-11-20",
+   "posted": "2026-11-21",
    "description": "",
    "score": 78,
    "why": [
@@ -1195,24 +1195,6 @@
    "first_seen": "2026-12-19"
   },
   {
-   "id": "workday:caa/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391",
-   "company": "CAA",
-   "group": "agency",
-   "source": "workday",
-   "title": "CAA ICON Sports Data Analytics Intern \u2013 Summer 2027 (Denver, CO)",
-   "location": "Denver, CO",
-   "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391",
-   "posted": "2026-11-20",
-   "description": "",
-   "score": 68,
-   "why": [
-    "analytics: analytics",
-    "internship / fellowship",
-    "city: denver, co"
-   ],
-   "first_seen": "2026-11-26"
-  },
-  {
    "id": "workday:caa/job/Los-Angeles-CA/Treasury-Analyst_JR9608",
    "company": "CAA",
    "group": "agency",
@@ -1229,24 +1211,6 @@
     "city: los angeles ca"
    ],
    "first_seen": "2026-12-12"
-  },
-  {
-   "id": "sportscareers:wd-caa-JR9391",
-   "company": "CAA Sports",
-   "group": "Sports Agencies \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "CAA ICON Sports Data Analytics Intern \u2013 Summer 2027 (Denver, CO)",
-   "location": "Denver, CO",
-   "url": "https://caa.wd1.myworkdayjobs.com/en-US/Careers/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391",
-   "posted": "2026-11-05",
-   "description": "Analytics & Data Internship Internship On-Site Analysis & Research analytics Sports Agencies sports",
-   "score": 68,
-   "why": [
-    "analytics: analytics",
-    "internship / fellowship",
-    "city: denver, co"
-   ],
-   "first_seen": "2026-11-27"
   },
   {
    "id": "sportscareers:dayforce-cp87-6083",
@@ -1483,23 +1447,6 @@
    "first_seen": "2026-12-19"
   },
   {
-   "id": "sportscareers:wd-ambgroup-R0029454",
-   "company": "Atlanta Falcons / United",
-   "group": "NFL \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Data Activation & Insights Analyst",
-   "location": "Mercedes-Benz Stadium",
-   "url": "https://ambgroup.wd1.myworkdayjobs.com/en-US/AMBSE/job/Mercedes-Benz-Stadium/Data-Activation---Insights-Analyst_R0029454",
-   "posted": "2026-11-05",
-   "description": "Analytics & Data Entry Full-Time On-Site Analysis & Research analytics NFL sports",
-   "score": 66,
-   "why": [
-    "advisory/business: insights analyst",
-    "entry level"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
    "id": "workday:caa/job/Los-Angeles-CA/Brand-Consulting-Group-Assistant--Entertainment-Advisory_JR9642",
    "company": "CAA",
    "group": "agency",
@@ -1515,23 +1462,6 @@
     "city: los angeles, ca"
    ],
    "first_seen": "2026-12-19"
-  },
-  {
-   "id": "sportscareers:ukg-15e8ab08-1e62-462c-a556-b3877387784a",
-   "company": "Calgary Flames",
-   "group": "NHL \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Financial Analyst",
-   "location": "Calgary, Alberta",
-   "url": "https://recruiting.ultipro.ca/CAL5002/JobBoard/5f9649eb-fe0e-95eb-07f5-9ac9b3ae6647/OpportunityDetail?opportunityId=15e8ab08-1e62-462c-a556-b3877387784a",
-   "posted": "2026-11-05",
-   "description": "Finance & Accounting Entry Full-Time On-Site Analysis & Research analytics NHL sports",
-   "score": 66,
-   "why": [
-    "advisory/business: financial analyst",
-    "entry level"
-   ],
-   "first_seen": "2026-11-27"
   },
   {
    "id": "sportscareers:ukg-328c9f61-586b-494d-aa84-93ed1a6742aa",
@@ -2034,6 +1964,23 @@
    "first_seen": "2026-12-19"
   },
   {
+   "id": "workday:dickssportinggoods/job/Customer-Support-Center/Sustainability-Data-Analyst_202640425",
+   "company": "DICK'S Sporting Goods",
+   "group": "brand",
+   "source": "workday",
+   "title": "Sustainability Data Analyst",
+   "location": "Customer Support Center",
+   "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Customer-Support-Center/Sustainability-Data-Analyst_202640425",
+   "posted": "2026-12-18",
+   "description": "",
+   "score": 56,
+   "why": [
+    "analytics: data analyst",
+    "entry level"
+   ],
+   "first_seen": "2026-11-25"
+  },
+  {
    "id": "workday:nike/job/Beaverton-Oregon/Global-Process-Delivery-Analyst-II_R-98133-1",
    "company": "Nike",
    "group": "brand",
@@ -2106,6 +2053,22 @@
    "first_seen": "2026-12-03"
   },
   {
+   "id": "sportscareers:ukg-fe231f77-0778-4e08-a599-0a1eab597fff",
+   "company": "Calgary Flames",
+   "group": "NHL \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Fan Engagement Specialist",
+   "location": "Calgary, Alberta",
+   "url": "https://recruiting.ultipro.ca/CAL5002/JobBoard/5f9649eb-fe0e-95eb-07f5-9ac9b3ae6647/OpportunityDetail?opportunityId=fe231f77-0778-4e08-a599-0a1eab597fff",
+   "posted": "2026-12-21",
+   "description": "Marketing & Brand Mid Full-Time On-Site Sales & Commercial NHL sports",
+   "score": 54,
+   "why": [
+    "advisory/business: fan engagement"
+   ],
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "workday:dickssportinggoods/job/Store1417-Col-Mills-Golden-CO/Team-Captain-Endzone---Loyalty--Front-End-_202644145-1",
    "company": "DICK'S Sporting Goods",
    "group": "brand",
@@ -2136,25 +2099,6 @@
     "advisory/business: ticket operations"
    ],
    "first_seen": "2026-12-19"
-  },
-  {
-   "id": "greenhouse:4530867009",
-   "company": "Fanatics",
-   "group": "brand",
-   "source": "greenhouse",
-   "title": "Recruiting Coordinator",
-   "location": "New York, NY, United States",
-   "url": "https://job-boards.greenhouse.io/fanaticsinc/jobs/4530867009",
-   "posted": "2026-12-11",
-   "description": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses \u2014 Fanatics Commerce, Fanatics Collectibles, Fanatics Betting &amp; Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios \u2014 maximize the presence and reach for hundreds of partners globally and create a one-stop experience that allows fans to buy, bet, collect, and earn, while engaging with sports in deeper, more immersive ways. This includes licensed fan gear and lifestyle products, sportsbook and iGaming, physical and digital trading cards, live events, premium sports entertainment content, credit card offerings and more. Together, they form a powerful, integrated ecosystem \u2014 connected by the Fanatics ONE loyalty program and FanCash, the currency of sport \u2014 delivering personalized experiences to over 100 million fans worldwide. Fanatics holds partnerships with over 900 sports properties, from professional leagues and players\u2019 associations to teams, colleges and retail partners; over 7,000 athletes and celebrities; and over 2,000 retail locations, including all Lids stores. Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience. &nbsp; The Role &nbsp; As a Recruiting Coordinator, you'll be the engine behind our Recruiting team, making sure every candidate and hiring manager has a seamless experience from first hello through day one and beyond! You'll own interview logistics, job postings, sourcing support, and recruiting data, and you'll be a go-to partner for hiring managers, candidates, and leadership. You'll also help shape how we use AI to make recruiting faster, smarter, and more human. &nbsp; What You'll Do &nbsp; Build strong relationships with hiring managers and candidates as their primary point of contact throughout the hiring process &nbsp; Schedule interviews, share details, coordinate candidate travel, and give on-site candidates a warm welcome &nbsp; Support sourcing and initial outreach, and review and screen resumes &nbsp; Use AI tools to draft outreach, summarize interview feedback, and streamline scheduling and candidate communications, always with human judgment in the loop &nbsp; Keep Greenhouse accurate and current, including candidate data, job records, and databases &nbsp; Manage internal and external job postings, using AI to sharpen job descriptions and posting copy &nbsp; Produce recruiting metrics and reporting, using AI-assisted analysis to surface trends and insights &nbsp; Conduct reference checks and process offer letters and new hire paperwork &nbsp; Manage vendor accounts and relationships, including fee agreements and invoicing &nbsp; Maintain the recruiting calendar and organize recruiting events and logistics &nbsp; Help run the internship program &nbsp; Spot and implement process improvements, including AI-enabled automation, that boost efficiency, effectiveness, and service &nbsp; Provide general administrative support and jump into recruiting projects as needed &nbsp; Handle sensitive matters with the highest professionalism and strict confidentiality &nbsp; What We're Looking For &nbsp; 2+ years of hands-on Greenhouse experience (required) &nbsp; Experience with Airtable, Oracle HCM/ORC, and Dimensions (preferred) &nbsp; Bachelor's degree or equivalent experience (preferred) &nbsp; Working knowledge of AI tools (such as Claude or similar assistants) and curiosity about applying them to recruiting workflows, including strong prompting skills, good judgment on when to use AI, and awareness of data privacy and bias considerations &nbsp; A customer-service mindset, great interpersonal skills, and a positive attitude &nbsp; Clear, confident communication, written and verbal, with candidates, employees, and senior leaders &nbsp; Ability to juggle priorities and thrive in a fast-paced environment &nbsp; Sharp organizational skills and an eye for detail &nbsp; A se",
-   "score": 53,
-   "why": [
-    "analyst work in description",
-    "entry level",
-    "city: new york, ny, united states",
-    "Northeast"
-   ],
-   "first_seen": "2026-12-13"
   },
   {
    "id": "ashby:9f0a92fb-ebd2-4c8b-9735-b2f852924509",
