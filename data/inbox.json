@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21",
- "count": 123,
+ "updated": "2026-12-22",
+ "count": 125,
  "jobs": [
   {
    "id": "ashby:66384960-0795-4311-a805-c5cc17c1280c",
@@ -229,24 +229,6 @@
    "first_seen": "2026-12-13"
   },
   {
-   "id": "workday:caa/job/Denver-CO/CAA-ICON-Strategic-Advisory-Intern---Summer-2027--Denver--CO-_JR9390-1",
-   "company": "CAA",
-   "group": "agency",
-   "source": "workday",
-   "title": "CAA ICON Strategic Advisory Intern \u2013 Summer 2027 (Denver, CO)",
-   "location": "Denver, CO",
-   "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Strategic-Advisory-Intern---Summer-2027--Denver--CO-_JR9390-1",
-   "posted": "2026-11-21",
-   "description": "",
-   "score": 78,
-   "why": [
-    "advisory/business: advisory",
-    "internship / fellowship",
-    "city: denver, co"
-   ],
-   "first_seen": "2026-11-26"
-  },
-  {
    "id": "sportscareers:dayforce-cp87-6112",
    "company": "Carolina Panthers",
    "group": "NFL \u00b7 via SportsCareers",
@@ -391,24 +373,6 @@
    "first_seen": "2026-12-05"
   },
   {
-   "id": "sportscareers:two-2200828",
-   "company": "Phoenix Suns",
-   "group": "NBA \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Dayforce & People Operations Analyst",
-   "location": "Phoenix, AZ",
-   "url": "https://www.teamworkonline.com/basketball-jobs/phoenix-suns/phoenix-suns/dayforce-people-operations-analyst-2200828",
-   "posted": "2026-11-23",
-   "description": "Manager HR & People Mid Full-Time On-Site Business Administration analytics NBA sports",
-   "score": 78,
-   "why": [
-    "advisory/business: operations analyst",
-    "entry level",
-    "city: phoenix, az"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
    "id": "sportscareers:sr-Bet3651-744000166478426",
    "company": "bet365",
    "group": "Sports Betting & Prediction Markets \u00b7 via SportsCareers",
@@ -499,24 +463,6 @@
    "first_seen": "2026-12-13"
   },
   {
-   "id": "sportscareers:two-2198654",
-   "company": "Worcester Railers",
-   "group": "ECHL \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Ticket Operations and Analytics Intern Spring 2027",
-   "location": "Worcester, MA",
-   "url": "https://www.teamworkonline.com/hockey-jobs/echl/worcester-railers-hc-/ticket-operations-and-analytics-intern-spring-2027-2198654",
-   "posted": "2026-11-06",
-   "description": "Intern Sales & Membership Internship Internship On-Site Hands-on Operations ECHL sports",
-   "score": 77,
-   "why": [
-    "advisory/business: ticket operations",
-    "internship / fellowship",
-    "Northeast"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
    "id": "sportscareers:gh-fanduel-8473780",
    "company": "FanDuel",
    "group": "Sports Betting & Prediction Markets \u00b7 via SportsCareers",
@@ -593,6 +539,23 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "sportscareers:two-2204621",
+   "company": "Asheville Tourists",
+   "group": "MiLB \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Stadium Operations Associate",
+   "location": "Asheville, NC",
+   "url": "https://www.teamworkonline.com/baseball-jobs/southatlanticleague/asheville-tourists/stadium-operations-associate-2204621",
+   "posted": "2026-12-21",
+   "description": "Entry Level MiLB sports",
+   "score": 72,
+   "why": [
+    "advisory/business: stadium operations",
+    "entry level"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "sportscareers:two-2199863",
    "company": "Birmingham Barons",
    "group": "MiLB \u00b7 via SportsCareers",
@@ -659,6 +622,40 @@
     "entry level"
    ],
    "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:two-2204683",
+   "company": "Delmarva Shorebirds",
+   "group": "MiLB \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Stadium Operations Associate",
+   "location": "Salisbury, MD",
+   "url": "https://www.teamworkonline.com/baseball-jobs/carolinaleague/delmarva-shorebirds/stadium-operations-associate-2204683",
+   "posted": "2026-12-21",
+   "description": "Intern Facilities & Grounds Entry Seasonal / Temporary On-Site Hands-on Operations MiLB sports",
+   "score": 72,
+   "why": [
+    "advisory/business: stadium operations",
+    "entry level"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "sportscareers:gh-denverbroncosteamllc-5517736008",
+   "company": "Denver Broncos",
+   "group": "NFL \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "CRM & Business Intelligence Analyst",
+   "location": "Englewood, CO",
+   "url": "https://job-boards.greenhouse.io/denverbroncosteamllc/jobs/5517736008",
+   "posted": "2026-12-21",
+   "description": "Analytics & Data Mid Full-Time Hybrid Analysis & Research analytics NFL sports",
+   "score": 72,
+   "why": [
+    "advisory/business: business intelligence",
+    "entry level"
+   ],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "sportscareers:gh-fanaticscollectibles-4507664009",
@@ -1177,6 +1174,26 @@
    "first_seen": "2026-12-16"
   },
   {
+   "id": "greenhouse:8241614003",
+   "company": "Genius Sports",
+   "group": "sports data",
+   "source": "greenhouse",
+   "title": "Investor Relations Associate",
+   "location": "New York, New York, United States",
+   "url": "https://boards.greenhouse.io/geniussports/jobs/8241614003?gh_jid=8241614003",
+   "posted": "2026-12-22",
+   "description": "&nbsp; &nbsp; By bringing together next-gen technology and the finest live data available, Genius Sports is enabling a new era of sports for fans worldwide, delivering experiences that are more immersive, interactive and personalized than ever before. Learn more at geniussports.com. &nbsp; We\u2019re upfront about where we use AI in our hiring process. Our guidelines cover our approach to the use of AI, as well as what you can expect during the interview process. Read our full guidelines here . About the role We are seeking an Investor Relations Associate to play a key role in how Genius Sports engages with and communicates with the investment community. Reporting directly to the VP of Investor Relations, you will work closely with senior leadership, including regular exposure to our CEO, CFO and broader executive team. This is a hands-on role offering meaningful responsibility and visibility across the business. You will take ownership of core investor relations processes, develop insights into market sentiment and investor perceptions, and help shape and execute communications that effectively articulate the company's strategy, performance and long-term value proposition. The ideal candidate will have 3\u20135 years of experience in investor relations, equity research, investment banking, corporate finance or financial communications. This is an excellent opportunity for an ambitious, analytically minded professional looking to build on their financial markets experience and develop a broader investor relations career within a dynamic, publicly traded technology company. What you will do: Investor engagement and CRM Own our IR CRM: keep investor, analyst and contact records accurate, log interactions, and maintain targeting lists and meeting histories. Manage routine inbound questions from investors, analysts and prospective shareholders, escalating and tracking those that require management input. Capture investor feedback from meetings, calls and conferences, and summarize key themes and takeaways and action items. Coordinate the investor marketing calendar, including roadshows, non-deal roadshows, one-on-one and group meetings, hosted events and capital markets days. Maintain the IR section of our corporate website and ensure investor-facing information is current. Earnings and financial communications Support each quarterly earnings cycle, including press releases, prepared remarks, investor presentations and supplemental materials. Review financial figures and communications across SEC materials for accuracy and consistency. Help develop the earnings Q&amp;A document and prepare management for earnings calls, including anticipated questions informed by analyst and investor feedback. Help manage the earnings process timeline, drafts, approvals and distribution in coordination with Finance, Legal and Communications. Coordinate post-earnings follow-up with analysts and investors, including scheduling follow-up calls and meetings, tracking outstanding questions and capturing feedback and key takeaways from earnings calls and subsequent discussions. Conferences and investor meetings Prepare management for investor conference presentations, including talking points and Q&amp;A preparation. Manage conference logistics, including registrations, meeting schedules and investor requests. Attend investor conferences with management, take notes and capture investor feedback and follow-up items. Prepare briefing documents ahead of investor meetings, covering investor profiles, holdings, trading history, prior interactions and likely topics of discussion. Research, analysis and market intelligence Review sell-side analyst financial models and research on Genius Sports, flagging outliers, misunderstandings or changes in estimates, and maintain a consensus summary. Monitor Genius Sports' share price performance, trading volume and volatility relative to peers and relevant market benchmarks, identifying key drivers and developments for management.",
+   "score": 69,
+   "why": [
+    "analyst work in description",
+    "entry level",
+    "city: new york, new york, united sta",
+    "Northeast",
+    "pay up to $103,000"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "sportscareers:two-2204416",
    "company": "Atlanta Dream",
    "group": "WNBA \u00b7 via SportsCareers",
@@ -1193,24 +1210,6 @@
     "city: atlanta, ga"
    ],
    "first_seen": "2026-12-19"
-  },
-  {
-   "id": "workday:caa/job/Los-Angeles-CA/Treasury-Analyst_JR9608",
-   "company": "CAA",
-   "group": "agency",
-   "source": "workday",
-   "title": "Treasury Analyst",
-   "location": "Los Angeles CA",
-   "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Treasury-Analyst_JR9608",
-   "posted": "2026-12-11",
-   "description": "",
-   "score": 68,
-   "why": [
-    "analytics: analyst",
-    "entry level",
-    "city: los angeles ca"
-   ],
-   "first_seen": "2026-12-12"
   },
   {
    "id": "sportscareers:dayforce-cp87-6083",
@@ -1447,23 +1446,6 @@
    "first_seen": "2026-12-19"
   },
   {
-   "id": "workday:caa/job/Los-Angeles-CA/Brand-Consulting-Group-Assistant--Entertainment-Advisory_JR9642",
-   "company": "CAA",
-   "group": "agency",
-   "source": "workday",
-   "title": "Brand Consulting Group Assistant, Entertainment Advisory",
-   "location": "Los Angeles, CA",
-   "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Brand-Consulting-Group-Assistant--Entertainment-Advisory_JR9642",
-   "posted": "2026-12-16",
-   "description": "",
-   "score": 66,
-   "why": [
-    "advisory/business: advisory",
-    "city: los angeles, ca"
-   ],
-   "first_seen": "2026-12-19"
-  },
-  {
    "id": "sportscareers:ukg-328c9f61-586b-494d-aa84-93ed1a6742aa",
    "company": "IndyCar",
    "group": "Motorsports \u00b7 via SportsCareers",
@@ -1479,6 +1461,23 @@
     "entry level"
    ],
    "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sportscareers:gh-losangelesfootballclub-6303877004",
+   "company": "LAFC",
+   "group": "MLS \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Membership Service Consultant",
+   "location": "Los Angeles, CA",
+   "url": "https://www.lafc.com/careers?gh_jid=6303877004",
+   "posted": "2026-12-21",
+   "description": "Sales & Membership Entry Full-Time Hybrid Sales & Commercial MLS sports",
+   "score": 66,
+   "why": [
+    "advisory/business: consultant",
+    "city: los angeles, ca"
+   ],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "sportscareers:ukg-6dd5ed2f-1cf5-458f-8cb8-5f49ef070558",
@@ -1791,6 +1790,23 @@
    "first_seen": "2026-12-16"
   },
   {
+   "id": "sportscareers:two-2204693",
+   "company": "St. Louis City SC",
+   "group": "MLS \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Video Analyst, CITY2",
+   "location": "St. Louis, MO",
+   "url": "https://www.teamworkonline.com/soccer-jobs/st-louis-city-sc/mls-st-louis/video-analyst-city2-2204693",
+   "posted": "2026-12-21",
+   "description": "Manager Soccer Operations Mid Full-Time On-Site Scouting & Talent Evaluation MLS sports",
+   "score": 62,
+   "why": [
+    "analytics: analyst",
+    "entry level"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "sportscareers:two-2202946",
    "company": "Tampa Bay Rays",
    "group": "MLB \u00b7 via SportsCareers",
@@ -1843,6 +1859,22 @@
    "first_seen": "2026-12-12"
   },
   {
+   "id": "sportscareers:two-2204701",
+   "company": "Lake County Captains",
+   "group": "MiLB \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Fan Engagement Specialist",
+   "location": "Eastlake, OH",
+   "url": "https://www.teamworkonline.com/baseball-jobs/midwestleague/lake-county-captains-28709/fan-engagement-specialist-2204701",
+   "posted": "2026-12-21",
+   "description": "Entry Level Sales & Membership Entry Full-Time On-Site Sales & Commercial MiLB sports",
+   "score": 60,
+   "why": [
+    "advisory/business: fan engagement"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "sportscareers:two-2201515",
    "company": "New Hampshire Fisher Cats",
    "group": "MiLB \u00b7 via SportsCareers",
@@ -1873,6 +1905,22 @@
     "advisory/business: stadium operations"
    ],
    "first_seen": "2026-12-13"
+  },
+  {
+   "id": "sportscareers:two-2202493",
+   "company": "San Diego Wave FC",
+   "group": "NWSL \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Ticketing Operations Specialist",
+   "location": "Del Mar, CA",
+   "url": "https://www.teamworkonline.com/soccer-jobs/nwslsoccer/nwsl-sandiego/ticketing-operations-specialist-2202493",
+   "posted": "2026-12-07",
+   "description": "Manager Sales & Membership Entry Full-Time On-Site Business Administration NWSL sports",
+   "score": 60,
+   "why": [
+    "advisory/business: ticketing operations"
+   ],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "sportscareers:oracle-usf-44981",
@@ -2117,22 +2165,6 @@
     "asks for heavy experience"
    ],
    "first_seen": "2026-11-25"
-  },
-  {
-   "id": "sportscareers:two-2202528",
-   "company": "Minnesota Twins",
-   "group": "MLB \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Assistant, International Scouting",
-   "location": "Fort Myers, FL",
-   "url": "https://www.teamworkonline.com/baseball-jobs/minnesota-twins/minnesota-twins-jobs/assistant-international-scouting-2202528",
-   "posted": "2026-12-07",
-   "description": "Entry Level Baseball Operations Entry Full-Time On-Site Hands-on Operations MLB sports",
-   "score": 50,
-   "why": [
-    "analytics: scouting"
-   ],
-   "first_seen": "2026-12-10"
   },
   {
    "id": "sportscareers:sr-RedBull-744000167090889",
