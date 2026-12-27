@@ -115,6 +115,14 @@ def entry(doc, title, org, location, dates):
     run(p, "\t" + dates)
 
 
+def entry_ats(doc, org, location, title, dates):
+    """Counselor / ATS layout: ORG (bold caps) ... location, then title ... dates."""
+    p = doc.add_paragraph(); right_tab(p); spacing(p, 3, 0)
+    run(p, org.upper(), bold=True); run(p, "\t" + (location or ""))
+    p = doc.add_paragraph(); right_tab(p); spacing(p, 0, 1)
+    run(p, title, italic=True); run(p, "\t" + dates)
+
+
 def pick(item: dict, tailored: dict) -> list[str]:
     """style: advisory → consultant-voice bullets (question → data → logic → recommendation → result)."""
     if tailored.get("style") == "advisory" and item.get("advisory_bullets"):
@@ -144,6 +152,9 @@ def build(tailored: dict, out: Path) -> Path:
     for l in c["links"]:
         run(p, "  |  ", size=BODY - 0.5); hyperlink(p, l["url"], l["label"], BODY - 0.5)
 
+    if tailored.get("format") == "ats":
+        return build_ats(doc, m, tailored, out)
+
     header(doc, "Summary of Qualifications")
     for s in tailored["summary"]:
         bullet(doc, s)
@@ -172,6 +183,51 @@ def build(tailored: dict, out: Path) -> Path:
         if pj.get("tag"):
             run(p, f"  ·  {pj['tag']}", italic=True, size=BODY - 0.5)
         for b in x.get("bullets") or pick(pj, tailored):
+            bullet(doc, b)
+
+    out.parent.mkdir(parents=True, exist_ok=True)
+    doc.save(out)
+    return out
+
+
+def build_ats(doc, m, tailored, out):
+    """No summary; standard headings in the order ATS parsers expect (career-office layout)."""
+    header(doc, "Education")
+    for e in m["education"]:
+        if "degree" not in e:
+            continue
+        entry_ats(doc, e["school"], e["location"], e["degree"], e["dates"])
+        if "Business Analytics" in e["degree"] and m.get("related_courses") and tailored.get("show_courses", True):
+            p = doc.add_paragraph(); spacing(p, 0, 1)
+            run(p, "Related courses: ", bold=True); run(p, m["related_courses"])
+
+    header(doc, "Technical Skills")
+    for line in tailored.get("skills") or m["technical_skills"]:
+        k, _, v = line.partition(": ")
+        p = doc.add_paragraph(style="List Bullet"); pf = p.paragraph_format
+        pf.left_indent, pf.first_line_indent = Inches(0.22), Inches(-0.16); spacing(p, 0, 0.5)
+        if v:
+            run(p, k + ": ", bold=True); run(p, v)
+        else:
+            run(p, line)
+
+    exp = {e["id"]: e for e in m["experience"]}
+    header(doc, "Professional Experience")
+    for x in tailored["experience"]:
+        e = exp[x["id"]]
+        entry_ats(doc, e.get("org_short", e["org"]), e.get("location_short", e["location"]), e["title"], e["dates"])
+        for b in (x.get("bullets") or pick(e, tailored))[: x.get("take", 99)]:
+            bullet(doc, b)
+
+    prj = {p_["id"]: p_ for p_ in m["projects"]}
+    header(doc, "Projects")
+    for x in tailored["projects"]:
+        pj = prj[x["id"]]
+        p = doc.add_paragraph(); spacing(p, 3, 0)
+        run(p, pj["name"], bold=True)
+        if pj.get("tag"):
+            run(p, f"  |  {pj['tag']}", italic=True, size=BODY - 0.5)
+        for b in (x.get("bullets") or pick(pj, tailored))[: x.get("take", 99)]:
             bullet(doc, b)
 
     out.parent.mkdir(parents=True, exist_ok=True)

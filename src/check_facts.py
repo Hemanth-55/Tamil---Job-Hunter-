@@ -24,7 +24,7 @@ def flatten(x) -> list[str]:
     if isinstance(x, str):
         return [x]
     if isinstance(x, dict):
-        return [s for v in x.values() for s in flatten(v)]
+        return [s for k, v in x.items() if k not in ("take", "format", "show_courses") for s in flatten(v)]
     if isinstance(x, list):
         return [s for v in x for s in flatten(v)]
     return [str(x)] if x is not None else []

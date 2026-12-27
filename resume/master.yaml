@@ -18,6 +18,13 @@ skills:
   also_shown: [JavaScript, HTML/CSS, OpenCV, Ultralytics YOLO11, OCR, Claude, Playwright, causal inference,
                text analytics (TF-IDF), SAP S/4HANA, Power BI, Google Analytics]
 
+technical_skills:
+  - "Programming & data: Python (pandas, NumPy, scikit-learn, matplotlib, Seaborn), SQL, Excel"
+  - "Analytics & ML: predictive modeling, machine learning, Monte Carlo simulation, Elo ratings, forecasting, A/B testing and causal inference, text analytics (TF-IDF), computer vision (OpenCV, YOLO11, OCR)"
+  - "BI & tools: Tableau, Power BI, Google Cloud Platform, GitHub Actions, Qualtrics, SAP S/4HANA, Claude and agentic AI workflows"
+  - "Certifications & languages: Google Analytics, Market Research, Power BI Workshop; English, Tamil"
+related_courses: "Machine Learning, Marketing Research, Marketing Foundations and Strategy"
+
 summary_bank:
   - id: advisor
     text: "Business analyst who starts from the decision, uses data to test the options, and makes a clear recommendation people can follow; MS Business Analytics candidate graduating 05/2027."
@@ -60,17 +67,19 @@ education:
 experience:
   - id: cricsecrets
     title: Founder
-    org: "Cric Secrets (cricket decision intelligence)"
+    org: "Cric Secrets (sports decision intelligence)"
     location: Boston, MA
     dates: 11/2026 – Present
     bullets:
-      - "Founding a cricket decision-intelligence venture that answers one question first: which batter, bowler or call gives the team the best chance to win right now."
-      - "Run it as an AI-native company: 42 AI agent roles under a Claude-based CEO agent research, build and test sports machine learning models on free, open data, with a human approving every output."
-      - "Started a social channel (Instagram tamil.datasport) that explains sports data and AI in short Reels, as the first test of market interest."
+      - "Founded an AI-native sports analytics venture that answers decisions teams still make on instinct, starting with cricket: which batter, bowler or call gives the best chance to win right now."
+      - "Designed and run a company of 79 AI agent employees across 10 departments under a Claude-based CEO agent, building and testing sports ML models on free, open data with a human approving every output."
+      - "Built the company's core model, a Nate Silver-style T20 win-probability and next-batter system on 9,544 matches, automated on GitHub Actions and checked read-only against prediction-market prices."
+      - "Planned a Sports Agent Store of 250 sports AI agents across 25 sport groups (2 verified, 3 in beta), and a stadium revenue and fan-experience unit researching no-show prediction, season-member retention and 3D seat selection."
     advisory_bullets:
-      - "Founding a cricket decision-intelligence venture around one decision teams still make on instinct: which batter, bowler or tactical call gives the best chance to win right now."
-      - "Run it as an AI-native company: 42 AI agent roles under a Claude-based CEO agent research, build and test sports machine learning models on free, open data, with a human approving every output."
-      - "Testing market interest before building more: a social channel (Instagram tamil.datasport) explains sports data and AI in short Reels."
+      - "Founded an AI-native sports analytics venture around decisions teams still make on instinct, starting with cricket: which batter, bowler or call gives the best chance to win right now."
+      - "Designed and run a company of 79 AI agent employees across 10 departments under a Claude-based CEO agent, with a human approving every output, so a one-person team ships like an analytics department."
+      - "Built the core product first: a Nate Silver-style T20 win-probability and next-batter system on 9,544 matches, automated on GitHub Actions and checked read-only against prediction-market prices."
+      - "Mapped where the money is before building more: a Sports Agent Store plan of 250 sports AI agents across 25 sport groups, and stadium research on no-show prediction, season-member retention and 3D seat selection."
   - id: ta
     title: Graduate Fellow – Teaching Assistant
     org: Suffolk University
@@ -86,22 +95,34 @@ experience:
   - id: mit
     title: Mentee, Sports Analytics Mentorship Program
     org: MIT Sloan Sports Analytics Conference
-    location: ""
-    dates: 01/2026 – Present
+    location: Remote
+    dates: 01/2026 – 09/2026
     bullets:
       - "Selected for a six-month program pairing participants with experienced sports analytics professionals."
   - id: cricket
     title: Professional Cricketer (Opening Batter)
     org: "TNCA & TNPL (Dindigul Dragons), India · Massachusetts State & Charlotte Premier Leagues, USA"
     location: ""
+    org_short: "TNCA & TNPL (Dindigul Dragons) · US cricket leagues"
+    location_short: "India & USA"
     dates: 06/2017 – Present
     bullets:
       - "Used video telemetry and spatial data (wagon wheels, heat maps) to cut missed-delivery rate from 20% to 7%."
       - "Worked with team analysts on opponent performance KPIs and turned them into tactical insights for captains."
       - "Led a diverse squad of 15+ players in high-intensity matches."
+      - "Played top-division TNCA league cricket for corporate sides including C.H. Robinson, Sanmar and Take Solutions, planning match strategy with coaches and captains from session data, footage and opposition patterns."
     advisory_bullets:
       - "Used video telemetry and spatial data (wagon wheels, heat maps) to pinpoint where deliveries were being missed, and cut the missed-delivery rate from 20% to 7%."
       - "Worked with team analysts on opponent performance KPIs and turned them into tactical insights captains could act on in matches."
+      - "Played top-division TNCA league cricket for corporate sides including C.H. Robinson, Sanmar and Take Solutions, planning match strategy with coaches and captains from session data, footage and opposition patterns."
+  - id: unified
+    title: Business Analyst Intern
+    org: Unified Mentor
+    location: Chennai, India (remote)
+    dates: 02/2025 – 03/2025
+    bullets:
+      - "Analyzed Instagram influencer engagement in Python and SQL and built machine learning models that predict influence scores from engineered features (like-to-follower ratio, growth rate)."
+      - "Forecast population growth from 1970–2022 data with linear regression and built interactive Tableau and Power BI dashboards to present the findings."
   - id: cheers
     title: Marketing Analyst Intern
     org: Cheers Chocolates
@@ -175,12 +196,14 @@ projects:
       - "Designed an AI assistant on Claude that triages email, drafts replies and sets reminders across Gmail and Google Calendar, with 3 custom skills and 2 scheduled daily briefs."
       - "Kept a human in control: every email waits for approval before it is sent, the same review step used for any AI output."
   - id: rivalry
-    name: Rivalry Messaging Experiment
-    tag: Causal inference
+    name: Rivalry Messaging Experiment (Red Sox vs Yankees)
+    tag: Randomized experiment, causal inference
     bullets:
-      - "Showed rivalry framing raised average donations by $7.26, a significant effect (p = 0.025) among geographically connected fans."
+      - "Ran a randomized survey experiment with 65 participants testing rivalry versus team-pride messaging; the rivalry group gave $7.26 more on average, and the effect was significant among Boston-area fans (p = 0.025)."
+      - "Used t-tests, OLS with step-by-step covariates and heterogeneous treatment-effect analysis; found rivalry messaging polarizes fans into big givers and non-donors."
     advisory_bullets:
-      - "Tested whether rivalry framing makes fans give more: average donations rose $7.26, a significant effect (p = 0.025) among geographically connected fans, so the recommendation is to aim rivalry messages at local fans, not everyone."
+      - "Tested whether rivalry framing makes fans give more than team pride in a randomized experiment with 65 participants: the rivalry group gave $7.26 more on average, significant only among Boston-area fans (p = 0.025)."
+      - "Recommended aiming rivalry messages at local fans, not everyone, because the effect polarized responses into big givers and non-donors."
   - id: benjerry
     name: Ben & Jerry's Brand-Language Analytics
     tag: TF-IDF, Logistic Regression
