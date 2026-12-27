@@ -62,3 +62,9 @@
 - Cricket-Next-Batter-Model reports/results_v2.md (commit daaca84): 9,544 matches, 2.11M balls, test on 3,026 games; live win prob Brier 0.164 vs 0.174; next batter 70% top-pick agreement on 400 decisions, +1.7 win-% points; next bowler 21%. Updated master + the 6 Dec-10 packages, rebuilt, zip now holds only those 6.
 - Not changed: the 12 Dec Mets and Utah Jazz packages (made by another session) still carry the 10 Dec figures.
 - Postings: NBA WNBA and Nashville SC read open today; Dodgers open in an 11 Dec copy; Fanatics, SIG, WHOOP not readable fresh from here (the 12 Dec Job Report lists them live).
+
+## 2026-12-27 · big hunt (74 open roles)
+- Sources: scout inbox (129 fits), Hemanth's LinkedIn saved jobs and two LinkedIn searches (each lead checked on the employer's own board).
+- 74 open roles in sports, data and AI; 68 new packages built from four role-family résumés (data science & AI, team & player analytics, business analytics & BI, strategy & fan business); all fact-checked, one page.
+- Closed since 12 Dec: Fanatics Collectibles AI Enablement Associate, NBA WNBA Team Business Strategy Analyst. Detroit Pistons Basketball Systems Developer closed.
+- 10 narrative cover letters for the top new roles (NBA x2, Alo, New Balance, Celtics, NHL, FanDuel x2, Oregon, Broncos).
