@@ -1,27 +1,7 @@
 {
- "updated": "2026-12-27",
- "count": 129,
+ "updated": "2026-12-28",
+ "count": 127,
  "jobs": [
-  {
-   "id": "ashby:66384960-0795-4311-a805-c5cc17c1280c",
-   "company": "WHOOP",
-   "group": "wearables",
-   "source": "ashby",
-   "title": "Business Analyst II, Commercial Analytics (Wholesale)",
-   "location": "Boston, MA",
-   "url": "https://jobs.ashbyhq.com/whoop/66384960-0795-4311-a805-c5cc17c1280c",
-   "posted": "2026-11-30",
-   "description": "At WHOOP, we're on a mission to unlock and inspire performance for life. WHOOP empowers members to perform at a higher level through a deeper understanding of their bodies and daily lives.\n\nWHOOP is hiring an Analyst II to join the Commercial Analytics team, with a primary focus on supporting our growing omni-channel business. In this role, you will own reporting and analysis that help explain performance across retail partners, products, and markets, partnering directly with commercial stakeholders to identify opportunities for growth and inform decision-making. You will also contribute to cross-functional analyses spanning Wholesale, Digital Commerce, and Marketing, connecting channel-level insights to the broader commercial picture.\n\nThis role is based in the WHOOP office located in Boston, MA. The successful candidate must be prepared to relocate if necessary to work out of the Boston, MA office.\n\n\n\n\nRESPONSIBILITIES:\n\n - Own recurring reporting and analysis of wholesale performance across partners, products, and regions, including the metric definitions that support consistent and trusted decision-making.\n\n - Analyze retailer and partner performance, including sell-through trends, inventory position, pricing, and promotions, proactively surfacing trends, risks, and growth opportunities to commercial stakeholders.\n\n - Develop and maintain the datasets and data models that power wholesale reporting, validating data against source systems and resolving discrepancies to ensure accuracy and reliability.\n\n - Lead analyses end to end, from framing business questions with stakeholders and identifying the right analytical approach to translating findings into clear recommendations.\n\n - Contribute to cross-functional analyses spanning Wholesale, Digital Commerce, and Marketing, bringing the wholesale perspective and connecting channel performance to broader commercial trends.\n\n - Build and improve dashboards and automated reporting that reduce manual analysis, increase visibility into business performance, and enable stakeholders to access recurring insights independently.\n\n\nQUALIFICATIONS:\n\n - Bachelor's degree in Statistics, Economics, Business, Data Science, Mathematics, or a related quantitative field, or equivalent relevant experience.\n\n - 2+ years of experience in business analytics or a similar analytical role; experience with retail, wholesale, e-commerce, consumer products, or related commercial data is a plus.\n\n - Strong SQL skills, including experience working with large transactional datasets and translating business questions into rigorous analyses and actionable insights.\n\n - Experience building and maintaining dashboards and reporting using business intelligence tools such as Sigma or similar platforms.\n\n - Demonstrated ability to distill complex data into clear, actionable insights and communicate findings effectively to both technical and non-technical stakeholders.\n\n - Self-starting and collaborative approach, with the ability to independently drive analytical work in a fast-moving environment.\n\n - High attention to detail and a commitment to producing accurate, reliable, and trusted analysis.\n\n - Strong commitment to embracing and leveraging AI tools in day-to-day tasks, ensuring AI-assisted work aligns with the same high-quality standards as personal contributions.\n   \n   This role is based in the WHOOP office located in Boston, MA. The successful candidate must be prepared to relocate if necessary to work out of the Boston, MA office.\n   \n   \u00a0\n   \n   Interested in the role, but don\u2019t meet every qualification? We encourage you to still apply! At WHOOP, we believe there is much more to a candidate than what is written on paper, and we value character as much as experience. As we continue to build a diverse and inclusive environment, we encourage anyone who is interested in this role to apply.\n   \n   WHOOP is an Equal Opportunity Employer and participates in E-verify  https://www.e-verify.gov/to determine employme",
-   "score": 100,
-   "why": [
-    "advisory/business: business analyst",
-    "entry level",
-    "city: boston, ma",
-    "Northeast",
-    "pay up to $125,000"
-   ],
-   "first_seen": "2026-12-01"
-  },
   {
    "id": "greenhouse:6144732004",
    "company": "Alo",
@@ -236,7 +216,7 @@
    "title": "CAA ICON Strategic Advisory Intern \u2013 Summer 2027 (Denver, CO)",
    "location": "Denver, CO",
    "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Strategic-Advisory-Intern---Summer-2027--Denver--CO-_JR9390-1",
-   "posted": "2026-11-27",
+   "posted": "2026-11-28",
    "description": "",
    "score": 78,
    "why": [
@@ -245,24 +225,6 @@
     "city: denver, co"
    ],
    "first_seen": "2026-11-26"
-  },
-  {
-   "id": "sportscareers:dayforce-cp87-6112",
-   "company": "Carolina Panthers",
-   "group": "NFL \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Coordinator - Guest Experience",
-   "location": "800 S Mint St, Charlotte, NC 28202, USA",
-   "url": "https://jobs.dayforcehcm.com/en-US/cp87/CANDIDATEPORTAL/jobs/6112",
-   "posted": "2026-12-18",
-   "description": "Position: Guest Experience Coordinator Department: Venue Operations Reporting Relationship: Reports to the Guest Experience Manager Status: Full-Time (Non-Exempt) Position Summary The Guest Experience Coordinator supports the delivery of exceptional service and smooth event operations across all TSE Guest Experience & Security Entry Full-Time On-Site Hands-on Operations NFL sports",
-   "score": 78,
-   "why": [
-    "advisory/business: guest experience",
-    "entry level",
-    "city: 800 s mint st, charlotte, nc 2"
-   ],
-   "first_seen": "2026-12-19"
   },
   {
    "id": "sportscareers:pa-charlotte-72653",
@@ -509,25 +471,6 @@
    "url": "https://jobs.ashbyhq.com/kalshi/48ec9ba9-63cb-49c3-8471-ab9a638d9702",
    "posted": "2026-11-25",
    "description": "WHAT IS KALSHI? Kalshi has defined a new category: prediction markets. Kalshi allows people to trade on the outcome of any events and turn any question about the future into a financial asset. Kalshi fought for years and legalized prediction markets in the US for the first time in history, is curre Full-time Legal & Compliance Entry Full-Time On-Site Business Administration analytics Sports Betting & Prediction Markets sports",
-   "score": 73,
-   "why": [
-    "analytics: analyst",
-    "entry level",
-    "city: new york office",
-    "Northeast"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "sportscareers:ashby-95c9e8d7-493b-4dcf-91b5-02e47732a626",
-   "company": "Kalshi",
-   "group": "Sports Betting & Prediction Markets \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Trading Systems Analyst",
-   "location": "New York Office",
-   "url": "https://jobs.ashbyhq.com/kalshi/95c9e8d7-493b-4dcf-91b5-02e47732a626",
-   "posted": "2026-11-12",
-   "description": "WHAT IS KALSHI? Kalshi has defined a new category: prediction markets. Kalshi allows people to trade on the outcome of any events and turn any question about the future into a financial asset. Kalshi fought for years and legalized prediction markets in the US for the first time in history, is curre Full-time Software & Product Mid Full-Time On-Site Engineering & Technical Sports Betting & Prediction Markets sports",
    "score": 73,
    "why": [
     "analytics: analyst",
@@ -810,23 +753,6 @@
     "entry level"
    ],
    "first_seen": "2026-11-27"
-  },
-  {
-   "id": "sportscareers:two-2199446",
-   "company": "Norfolk Admirals",
-   "group": "ECHL \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Game Day Operations Internship",
-   "location": "Norfolk, VA",
-   "url": "https://www.teamworkonline.com/hockey-jobs/echl/norfolk-admirals-29261/game-day-operations-internship-2199446",
-   "posted": "2026-11-12",
-   "description": "Intern Events & Game Presentation Internship Internship On-Site Hands-on Operations ECHL sports",
-   "score": 72,
-   "why": [
-    "advisory/business: game day operations",
-    "internship / fellowship"
-   ],
-   "first_seen": "2026-12-13"
   },
   {
    "id": "sportscareers:two-2204222",
@@ -1673,6 +1599,23 @@
    "first_seen": "2026-12-12"
   },
   {
+   "id": "sportscareers:gh-fccincinnati-8243928003",
+   "company": "FC Cincinnati",
+   "group": "MLS \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Performance Analyst Intern",
+   "location": "Cincinnati, OH",
+   "url": "https://job-boards.greenhouse.io/fccincinnati/jobs/8243928003",
+   "posted": "2026-12-28",
+   "description": "Intern Soccer Operations Internship Internship On-Site Scouting & Talent Evaluation MLS sports",
+   "score": 62,
+   "why": [
+    "analytics: analyst",
+    "internship / fellowship"
+   ],
+   "first_seen": "2026-12-28"
+  },
+  {
    "id": "sportscareers:gh-fanaticscollectibles-4507789009",
    "company": "Fanatics",
    "group": "Sports Betting & Prediction Markets \u00b7 via SportsCareers",
@@ -1756,23 +1699,6 @@
     "entry level"
    ],
    "first_seen": "2026-12-24"
-  },
-  {
-   "id": "sportscareers:cs-unm-38404",
-   "company": "New Mexico Lobos",
-   "group": "NCAA \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Technical Analyst 2",
-   "location": "Albuquerque, NM",
-   "url": "https://unm.csod.com/ux/ats/careersite/18/home/requisition/38404?c=unm",
-   "posted": "2026-11-12",
-   "description": "The University of New Mexico Information Technologies seeks a Technical Analyst 2 dedicated to UNM Athletics operations support as part the Campus Outreach & Engagement IT Team. The ideal candidate will have experience managing Microsoft and Apple endpoints in a complex enterprise that supports a ra Software & Product Mid Full-Time On-Site Engineering & Technical NCAA sports",
-   "score": 62,
-   "why": [
-    "analytics: analyst",
-    "entry level"
-   ],
-   "first_seen": "2026-11-27"
   },
   {
    "id": "sportscareers:two-2200756",
@@ -1893,6 +1819,22 @@
     "Northeast"
    ],
    "first_seen": "2026-12-12"
+  },
+  {
+   "id": "sportscareers:oracle-CX_6001-93416",
+   "company": "Caesars Sportsbook",
+   "group": "Sports Betting & Prediction Markets \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "iGaming Lifecycle Strategy Specialist (Las Vegas)",
+   "location": "Las Vegas, NV, United States",
+   "url": "https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/93416",
+   "posted": "2026-12-28",
+   "description": "Hybrid Sales & Membership Entry Full-Time Hybrid Sales & Commercial Sports Betting & Prediction Markets sports",
+   "score": 60,
+   "why": [
+    "advisory/business: strategy"
+   ],
+   "first_seen": "2026-12-28"
   },
   {
    "id": "sportscareers:two-2204701",
@@ -2027,6 +1969,23 @@
     "city: chicago, illinois"
    ],
    "first_seen": "2026-12-19"
+  },
+  {
+   "id": "workday:nike/job/Beaverton-Oregon/Product-Information-Analyst-I_R-99178",
+   "company": "Nike",
+   "group": "brand",
+   "source": "workday",
+   "title": "Product Information Analyst I",
+   "location": "Beaverton, Oregon",
+   "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Product-Information-Analyst-I_R-99178",
+   "posted": "2026-12-23",
+   "description": "",
+   "score": 56,
+   "why": [
+    "analytics: analyst",
+    "entry level"
+   ],
+   "first_seen": "2026-12-25"
   },
   {
    "id": "workday:nike/job/Beaverton-Oregon/Global-Process-Delivery-Analyst-II_R-98133-1",
