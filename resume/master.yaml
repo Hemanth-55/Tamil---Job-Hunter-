@@ -75,12 +75,12 @@ experience:
       - "Founded an AI-native sports analytics venture that answers decisions teams still make on instinct, starting with cricket: which batter, bowler or call gives the best chance to win right now."
       - "Designed and run a company of 79 AI agent employees across 10 departments under a Claude-based CEO agent, building and testing sports ML models on free, open data with a human approving every output."
       - "Built the company's core model, a Nate Silver-style T20 win-probability and next-batter system on 9,544 matches, automated on GitHub Actions and checked read-only against prediction-market prices."
-      - "Planned a Sports Agent Store of 250 sports AI agents across 25 sport groups (2 verified, 3 in beta), and a stadium revenue and fan-experience unit researching no-show prediction, season-member retention and 3D seat selection."
+      - "Building a Sports Data App, a marketplace where anyone can buy and sell sports machine learning models across 25 sports, starting with the company's own cricket models; also researching stadium no-show prediction and season-member retention."
     advisory_bullets:
       - "Founded an AI-native sports analytics venture around decisions teams still make on instinct, starting with cricket: which batter, bowler or call gives the best chance to win right now."
       - "Designed and run a company of 79 AI agent employees across 10 departments under a Claude-based CEO agent, with a human approving every output, so a one-person team ships like an analytics department."
       - "Built the core product first: a Nate Silver-style T20 win-probability and next-batter system on 9,544 matches, automated on GitHub Actions and checked read-only against prediction-market prices."
-      - "Mapped where the money is before building more: a Sports Agent Store plan of 250 sports AI agents across 25 sport groups, and stadium research on no-show prediction, season-member retention and 3D seat selection."
+      - "Turning the models into a business: a Sports Data App where anyone can buy and sell sports machine learning models across 25 sports, starting with the company's own cricket models, plus stadium research on no-show prediction and season-member retention."
   - id: ta
     title: Graduate Fellow – Teaching Assistant
     org: Suffolk University
