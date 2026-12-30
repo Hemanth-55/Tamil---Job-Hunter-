@@ -196,7 +196,7 @@ def build_ats(doc, m, tailored, out):
     for e in m["education"]:
         if "degree" not in e:
             continue
-        entry_ats(doc, e["school"], e["location"], e["degree"], e["dates"])
+        entry_ats(doc, e["school"], e["location"], e["degree"] + (f" | GPA: {e['gpa']}" if e.get("gpa") else ""), e["dates"])
         if "Business Analytics" in e["degree"] and m.get("related_courses") and tailored.get("show_courses", True):
             p = doc.add_paragraph(); spacing(p, 0, 1)
             run(p, "Related courses: ", bold=True); run(p, m["related_courses"])

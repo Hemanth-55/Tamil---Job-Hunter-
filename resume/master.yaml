@@ -23,7 +23,7 @@ technical_skills:
   - "Analytics & ML: predictive modeling, machine learning, Monte Carlo simulation, Elo ratings, forecasting, A/B testing and causal inference, text analytics (TF-IDF), computer vision (OpenCV, YOLO11, OCR)"
   - "BI & tools: Tableau, Power BI, Google Cloud Platform, GitHub Actions, Qualtrics, SAP S/4HANA, Claude and agentic AI workflows"
   - "Certifications & languages: Google Analytics, Market Research, Power BI Workshop; English, Tamil"
-related_courses: "Machine Learning, Marketing Research, Marketing Foundations and Strategy"
+related_courses: "Predictive Analytics and Machine Learning, Data Analytics with Python, Data Management and Modeling, Marketing Research for Managers, Marketing Foundations and Strategy"
 
 summary_bank:
   - id: advisor
@@ -57,6 +57,7 @@ education:
     school: Suffolk University, Sawyer Business School
     location: Boston, MA
     dates: Expected 05/2027
+    gpa: "3.76"
   - degree: Bachelor of Engineering, Computer Science and Engineering
     school: Loyola-ICAM College of Engineering and Technology (Anna University)
     location: Chennai, India
