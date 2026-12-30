@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28",
- "count": 127,
+ "updated": "2026-12-30",
+ "count": 121,
  "jobs": [
   {
    "id": "greenhouse:6144732004",
@@ -135,25 +135,6 @@
    "first_seen": "2026-12-19"
   },
   {
-   "id": "sportscareers:two-2205025",
-   "company": "NHL League Office",
-   "group": "NHL \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Business Analyst",
-   "location": "New York, NY, Hybrid",
-   "url": "https://www.teamworkonline.com/hockey-jobs/hockeyjobs/nhl-league-office/business-analyst-2205025",
-   "posted": "2026-12-24",
-   "description": "Entry Level Administration & Executive Entry Full-Time Hybrid Business Administration NHL sports",
-   "score": 83,
-   "why": [
-    "advisory/business: business analyst",
-    "entry level",
-    "city: new york, ny, hybrid",
-    "Northeast"
-   ],
-   "first_seen": "2026-12-25"
-  },
-  {
    "id": "greenhouse:5312195007",
    "company": "Sphere Entertainment",
    "group": "sports & entertainment",
@@ -191,24 +172,6 @@
    "first_seen": "2026-11-25"
   },
   {
-   "id": "sportscareers:two-2203360",
-   "company": "Atlanta Hawks",
-   "group": "NBA \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Coordinator, Event Operations",
-   "location": "Atlanta, GA",
-   "url": "https://www.teamworkonline.com/basketball-jobs/atlanta-hawks-jobs/atlanta-hawks-jobs/coordinator-event-operations-2203360",
-   "posted": "2026-12-11",
-   "description": "Entry Level Events & Game Presentation Entry Full-Time On-Site Hands-on Operations NBA sports",
-   "score": 78,
-   "why": [
-    "advisory/business: event operations",
-    "entry level",
-    "city: atlanta, ga"
-   ],
-   "first_seen": "2026-12-13"
-  },
-  {
    "id": "workday:caa/job/Denver-CO/CAA-ICON-Strategic-Advisory-Intern---Summer-2027--Denver--CO-_JR9390-1",
    "company": "CAA",
    "group": "agency",
@@ -216,7 +179,7 @@
    "title": "CAA ICON Strategic Advisory Intern \u2013 Summer 2027 (Denver, CO)",
    "location": "Denver, CO",
    "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Strategic-Advisory-Intern---Summer-2027--Denver--CO-_JR9390-1",
-   "posted": "2026-11-28",
+   "posted": "2026-11-30",
    "description": "",
    "score": 78,
    "why": [
@@ -353,6 +316,24 @@
    "first_seen": "2026-12-05"
   },
   {
+   "id": "sportscareers:two-2205197",
+   "company": "Washington Nationals",
+   "group": "MLB \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Junior Analyst, Game Strategy",
+   "location": "Washington, DC",
+   "url": "https://www.teamworkonline.com/baseball-jobs/washington-nationals/washington-nationals/junior-analyst-game-strategy-2205197",
+   "posted": "2026-12-29",
+   "description": "Entry Level Baseball Operations Entry Full-Time On-Site Analysis & Research analytics MLB sports",
+   "score": 78,
+   "why": [
+    "advisory/business: strategy",
+    "entry level",
+    "city: washington, dc"
+   ],
+   "first_seen": "2026-12-30"
+  },
+  {
    "id": "sportscareers:sr-Bet3651-744000166478426",
    "company": "bet365",
    "group": "Sports Betting & Prediction Markets \u00b7 via SportsCareers",
@@ -419,24 +400,6 @@
    "score": 77,
    "why": [
     "advisory/business: fan experience",
-    "internship / fellowship",
-    "Northeast"
-   ],
-   "first_seen": "2026-12-13"
-  },
-  {
-   "id": "sportscareers:two-2201289",
-   "company": "Worcester Railers",
-   "group": "ECHL \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Community & Fan Engagement Intern Spring 2027",
-   "location": "Worcester, MA",
-   "url": "https://www.teamworkonline.com/hockey-jobs/echl/worcester-railers-hc-/community-fan-engagement-intern-spring-2027-2201289",
-   "posted": "2026-11-30",
-   "description": "Intern Community & Foundation Internship Internship On-Site Hands-on Operations ECHL sports",
-   "score": 77,
-   "why": [
-    "advisory/business: fan engagement",
     "internship / fellowship",
     "Northeast"
    ],
@@ -687,21 +650,21 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "sportscareers:gh-laclippers-4732385006",
+   "id": "sportscareers:gh-laclippers-4732392006",
    "company": "Los Angeles Clippers",
    "group": "NBA \u00b7 via SportsCareers",
    "source": "sportscareers",
-   "title": "2027 Business Operations Intern",
+   "title": "2027 Business Operations Intern - Sustainability",
    "location": "Inglewood, CA",
-   "url": "https://www.nba.com/clippers/company/careers/openpositionlaclippers?gh_jid=4732385006",
+   "url": "https://www.nba.com/clippers/company/careers/openpositionlaclippers?gh_jid=4732392006",
    "posted": "2026-11-27",
-   "description": "LA Clippers Partnerships & Sponsorship Internship Internship Hybrid Creative & Content NBA sports",
+   "description": "LA Clippers Administration & Executive Internship Internship Hybrid Business Administration NBA sports",
    "score": 72,
    "why": [
     "advisory/business: business operations",
     "internship / fellowship"
    ],
-   "first_seen": "2026-12-13"
+   "first_seen": "2026-12-30"
   },
   {
    "id": "sportscareers:two-2202974",
@@ -736,23 +699,6 @@
     "entry level"
    ],
    "first_seen": "2026-12-02"
-  },
-  {
-   "id": "sportscareers:dayforce-bensonenterprises-2869",
-   "company": "New Orleans Saints/Pelicans",
-   "group": "NBA \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Coordinator, Partnership Strategy & Innovation",
-   "location": "Ochsner Sports Performance Center, 5800 Airline Drive, Metairie, Louisiana, United States of America",
-   "url": "https://jobs.dayforcehcm.com/en-US/bensonenterprises/SAINTSPELSCAREERS/jobs/2869",
-   "posted": "2026-11-13",
-   "description": "Reports to: Manager of Partnership Strategy and Innovation Direct Reports: None FLSA Status: Full-Time Salaried Non-Exempt Application Deadline: Rolling Application Work Location: Metairie, LA Our Mission and Your Impact The New Orleans Saints and Pelicans proudly represent both the NFL and NBA, usi Partnerships & Sponsorship Entry Full-Time On-Site Business Administration NBA sports",
-   "score": 72,
-   "why": [
-    "advisory/business: strategy",
-    "entry level"
-   ],
-   "first_seen": "2026-11-27"
   },
   {
    "id": "sportscareers:two-2204222",
@@ -874,23 +820,6 @@
    "first_seen": "2026-12-16"
   },
   {
-   "id": "sportscareers:sf-SF49SP-6932",
-   "company": "San Francisco 49ers",
-   "group": "NFL \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Intern, Fan Engagement",
-   "location": "Santa Clara, CA",
-   "url": "https://career4.successfactors.com/sfcareer/jobreqcareerpvt?jobId=6932&company=SF49SP&st=4E4403DCF5492F33D36581417CC317E76E47491A",
-   "posted": "2026-12-18",
-   "description": "Marketing & Brand Internship Internship On-Site Sales & Commercial NFL sports",
-   "score": 72,
-   "why": [
-    "advisory/business: fan engagement",
-    "internship / fellowship"
-   ],
-   "first_seen": "2026-12-19"
-  },
-  {
    "id": "sportscareers:two-2203786",
    "company": "St. Louis City SC",
    "group": "MLS \u00b7 via SportsCareers",
@@ -957,23 +886,6 @@
     "entry level"
    ],
    "first_seen": "2026-12-19"
-  },
-  {
-   "id": "sportscareers:paylocity-9a780808-4666784",
-   "company": "Vegas Golden Knights",
-   "group": "NHL \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Associate - Business Strategy & Analytics",
-   "location": "Las Vegas, NV",
-   "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/4666784",
-   "posted": "2026-11-13",
-   "description": "Analytics & Data Entry Part-Time On-Site Analysis & Research analytics NHL sports",
-   "score": 72,
-   "why": [
-    "advisory/business: strategy & analytics",
-    "entry level"
-   ],
-   "first_seen": "2026-11-27"
   },
   {
    "id": "sportscareers:two-2202621",
@@ -1061,6 +973,24 @@
     "Northeast"
    ],
    "first_seen": "2026-12-19"
+  },
+  {
+   "id": "sportscareers:ashby-edf5cae2-e293-4656-8a71-848df64d60ef",
+   "company": "Kalshi",
+   "group": "Sports Betting & Prediction Markets \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Event Operations",
+   "location": "New York Office",
+   "url": "https://jobs.ashbyhq.com/kalshi/edf5cae2-e293-4656-8a71-848df64d60ef",
+   "posted": "2026-12-29",
+   "description": "WHAT IS KALSHI? Kalshi has defined a new category: prediction markets. Kalshi allows people to trade on the outcome of any events and turn any question about the future into a financial asset. Kalshi fought for years and legalized prediction markets in the US for the first time in history, is curre Full-time Events & Game Presentation Mid Full-Time On-Site Hands-on Operations Sports Betting & Prediction Markets sports",
+   "score": 71,
+   "why": [
+    "advisory/business: event operations",
+    "city: new york office",
+    "Northeast"
+   ],
+   "first_seen": "2026-12-30"
   },
   {
    "id": "sportscareers:ashby-1d51ef87-51fe-4a32-964d-8c9767e27dc4",
@@ -1191,6 +1121,42 @@
    "first_seen": "2026-12-19"
   },
   {
+   "id": "workday:caa/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391",
+   "company": "CAA",
+   "group": "agency",
+   "source": "workday",
+   "title": "CAA ICON Sports Data Analytics Intern \u2013 Summer 2027 (Denver, CO)",
+   "location": "Denver, CO",
+   "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391",
+   "posted": "2026-11-30",
+   "description": "",
+   "score": 68,
+   "why": [
+    "analytics: analytics",
+    "internship / fellowship",
+    "city: denver, co"
+   ],
+   "first_seen": "2026-11-26"
+  },
+  {
+   "id": "workday:caa/job/Los-Angeles-CA/Treasury-Analyst_JR9608",
+   "company": "CAA",
+   "group": "agency",
+   "source": "workday",
+   "title": "Treasury Analyst",
+   "location": "Los Angeles CA",
+   "url": "https://caa.wd1.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Treasury-Analyst_JR9608",
+   "posted": "2026-12-11",
+   "description": "",
+   "score": 68,
+   "why": [
+    "analytics: analyst",
+    "entry level",
+    "city: los angeles ca"
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
    "id": "sportscareers:dayforce-cp87-6083",
    "company": "Carolina Panthers",
    "group": "NFL \u00b7 via SportsCareers",
@@ -1270,7 +1236,7 @@
    "title": "Analyst, Baseball Operations",
    "location": "Detroit, MI",
    "url": "https://www.teamworkonline.com/multiple-properties/ilitch-sports/detroit-tigers/analyst-baseball-operations-2200425",
-   "posted": "2026-11-20",
+   "posted": "2026-11-19",
    "description": "Entry Level Baseball Operations Entry Full-Time On-Site Analysis & Research analytics MLB sports",
    "score": 68,
    "why": [
@@ -1315,24 +1281,6 @@
     "city: houston, texas"
    ],
    "first_seen": "2026-12-16"
-  },
-  {
-   "id": "sportscareers:two-2199538",
-   "company": "Houston Rockets",
-   "group": "NBA \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Analyst",
-   "location": "Houston, TX",
-   "url": "https://www.teamworkonline.com/basketball-jobs/houston-rockets-jobs/houston-rockets/analyst-2199538",
-   "posted": "2026-11-13",
-   "description": "Entry Level Analytics & Data Entry Full-Time On-Site Analysis & Research analytics NBA sports",
-   "score": 68,
-   "why": [
-    "analytics: analyst",
-    "entry level",
-    "city: houston, tx"
-   ],
-   "first_seen": "2026-11-27"
   },
   {
    "id": "sportscareers:two-2203370",
@@ -1491,23 +1439,6 @@
     "city: miami, florida"
    ],
    "first_seen": "2026-12-13"
-  },
-  {
-   "id": "sportscareers:two-2202175",
-   "company": "Washington Commanders",
-   "group": "NFL \u00b7 via SportsCareers",
-   "source": "sportscareers",
-   "title": "Financial Analyst, FP&A",
-   "location": "College Park , MD, Hybrid",
-   "url": "https://www.teamworkonline.com/football-jobs/washington-commanders-jobs/washington-commanders-jobs/financial-analyst-fp-a-2202175",
-   "posted": "2026-12-04",
-   "description": "Manager Finance & Accounting Mid Full-Time Hybrid Business Administration NFL sports",
-   "score": 66,
-   "why": [
-    "advisory/business: financial analyst",
-    "entry level"
-   ],
-   "first_seen": "2026-12-05"
   },
   {
    "id": "greenhouse:8189302",
@@ -1733,6 +1664,23 @@
     "sports/media practice"
    ],
    "first_seen": "2026-12-19"
+  },
+  {
+   "id": "sportscareers:sf-SF49SP-6941",
+   "company": "San Francisco 49ers",
+   "group": "NFL \u00b7 via SportsCareers",
+   "source": "sportscareers",
+   "title": "Intern, Revenue Insights",
+   "location": "Santa Clara, CA",
+   "url": "https://career4.successfactors.com/sfcareer/jobreqcareerpvt?jobId=6941&company=SF49SP&st=83593CF3FFC8FF163169537F56E44F91F4EB9F96",
+   "posted": "2026-12-18",
+   "description": "Sales & Membership Internship Internship On-Site Analysis & Research analytics NFL sports",
+   "score": 62,
+   "why": [
+    "analytics: insights",
+    "internship / fellowship"
+   ],
+   "first_seen": "2026-12-30"
   },
   {
    "id": "sportscareers:lever-sfgiants-63aa5938-8b11-4dd5-83cb-8163c278a854",
@@ -1971,40 +1919,6 @@
    "first_seen": "2026-12-19"
   },
   {
-   "id": "workday:nike/job/Beaverton-Oregon/Product-Information-Analyst-I_R-99178",
-   "company": "Nike",
-   "group": "brand",
-   "source": "workday",
-   "title": "Product Information Analyst I",
-   "location": "Beaverton, Oregon",
-   "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Product-Information-Analyst-I_R-99178",
-   "posted": "2026-12-23",
-   "description": "",
-   "score": 56,
-   "why": [
-    "analytics: analyst",
-    "entry level"
-   ],
-   "first_seen": "2026-12-25"
-  },
-  {
-   "id": "workday:nike/job/Beaverton-Oregon/Global-Process-Delivery-Analyst-II_R-98133-1",
-   "company": "Nike",
-   "group": "brand",
-   "source": "workday",
-   "title": "Global Process Delivery Analyst II - Benefits",
-   "location": "Beaverton, Oregon",
-   "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Global-Process-Delivery-Analyst-II_R-98133-1",
-   "posted": "2026-12-18",
-   "description": "",
-   "score": 56,
-   "why": [
-    "analytics: analyst",
-    "entry level"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
    "id": "sportscareers:gh-prizepicks-8226840003",
    "company": "PrizePicks",
    "group": "Sports Betting & Prediction Markets \u00b7 via SportsCareers",
@@ -2076,68 +1990,52 @@
    "first_seen": "2026-12-21"
   },
   {
-   "id": "workday:dickssportinggoods/job/Store1413-Chula-Vista-CA/Team-Captain-Endzone---Loyalty--Front-End-_202640679",
+   "id": "workday:dickssportinggoods/job/Store0114-Glen-Allen-VA/Team-Captain-Endzone---Loyalty--Front-End-_202644889",
    "company": "DICK'S Sporting Goods",
    "group": "brand",
    "source": "workday",
    "title": "Team Captain Endzone & Loyalty (Front End)",
-   "location": "Store1413 Chula Vista CA",
-   "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Store1413-Chula-Vista-CA/Team-Captain-Endzone---Loyalty--Front-End-_202640679",
-   "posted": "2026-12-22",
+   "location": "Store0114 Glen Allen VA",
+   "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Store0114-Glen-Allen-VA/Team-Captain-Endzone---Loyalty--Front-End-_202644889",
+   "posted": "2026-12-29",
    "description": "",
    "score": 54,
    "why": [
     "advisory/business: loyalty"
    ],
-   "first_seen": "2026-12-25"
+   "first_seen": "2026-12-30"
   },
   {
-   "id": "workday:dickssportinggoods/job/Store1026-San-Diego-CA/Team-Captain-Endzone---Loyalty_202627650",
-   "company": "DICK'S Sporting Goods",
-   "group": "brand",
-   "source": "workday",
-   "title": "Team Captain Endzone & Loyalty",
-   "location": "Store1026 San Diego CA",
-   "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Store1026-San-Diego-CA/Team-Captain-Endzone---Loyalty_202627650",
-   "posted": "2026-12-22",
-   "description": "",
-   "score": 54,
-   "why": [
-    "advisory/business: loyalty"
-   ],
-   "first_seen": "2026-12-25"
-  },
-  {
-   "id": "workday:dickssportinggoods/job/Store0615-El-Cajon-CA/Team-Captain-Endzone---Loyalty--Front-End-_202642669",
+   "id": "workday:dickssportinggoods/job/Store0442-Geneva-IL/Team-Captain-Endzone---Loyalty--Front-End-_202644826",
    "company": "DICK'S Sporting Goods",
    "group": "brand",
    "source": "workday",
    "title": "Team Captain Endzone & Loyalty (Front End)",
-   "location": "Store0615 El Cajon CA",
-   "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Store0615-El-Cajon-CA/Team-Captain-Endzone---Loyalty--Front-End-_202642669",
-   "posted": "2026-12-22",
+   "location": "Store0442 Geneva IL",
+   "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Store0442-Geneva-IL/Team-Captain-Endzone---Loyalty--Front-End-_202644826",
+   "posted": "2026-12-29",
    "description": "",
    "score": 54,
    "why": [
     "advisory/business: loyalty"
    ],
-   "first_seen": "2026-12-25"
+   "first_seen": "2026-12-30"
   },
   {
-   "id": "workday:dickssportinggoods/job/Store0609-Escondido-CA/Team-Captain-Endzone---Loyalty--Front-End-_202642109-1",
+   "id": "workday:dickssportinggoods/job/Store1262-Morgan-Hill-CA/Team-Captain-Endzone---Loyalty--Front-End-_202644771",
    "company": "DICK'S Sporting Goods",
    "group": "brand",
    "source": "workday",
    "title": "Team Captain Endzone & Loyalty (Front End)",
-   "location": "Store0609 Escondido CA",
-   "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Store0609-Escondido-CA/Team-Captain-Endzone---Loyalty--Front-End-_202642109-1",
-   "posted": "2026-12-22",
+   "location": "Store1262 Morgan Hill CA",
+   "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Store1262-Morgan-Hill-CA/Team-Captain-Endzone---Loyalty--Front-End-_202644771",
+   "posted": "2026-12-29",
    "description": "",
    "score": 54,
    "why": [
     "advisory/business: loyalty"
    ],
-   "first_seen": "2026-12-25"
+   "first_seen": "2026-12-30"
   },
   {
    "id": "sportscareers:ukg-eda82dd9-da2b-442d-8a4a-5d22c38c0e2a",
