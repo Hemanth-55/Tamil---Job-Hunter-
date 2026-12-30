@@ -69,6 +69,7 @@ experience:
   - id: cricsecrets
     title: Founder
     org: "Cric Secrets (sports decision intelligence)"
+    org_short: "Cric Secrets"
     location: Boston, MA
     dates: 11/2026 – Present
     bullets:
@@ -76,6 +77,7 @@ experience:
       - "Designed and run a company of 79 AI agent employees across 10 departments under a Claude-based CEO agent, building and testing sports ML models on free, open data with a human approving every output."
       - "Built the company's core model, a Nate Silver-style T20 win-probability and next-batter system on 9,544 matches, automated on GitHub Actions and checked read-only against prediction-market prices."
       - "Building a Sports Data App, a marketplace where anyone can buy and sell sports machine learning models across 25 sports, starting with the company's own cricket models; also researching stadium no-show prediction and season-member retention."
+      - "Designed and run an AI-native company of 79 AI agent employees across 10 departments under a Claude-based CEO agent, with a human approving every output."
     advisory_bullets:
       - "Founded an AI-native sports analytics venture around decisions teams still make on instinct, starting with cricket: which batter, bowler or call gives the best chance to win right now."
       - "Designed and run a company of 79 AI agent employees across 10 departments under a Claude-based CEO agent, with a human approving every output, so a one-person team ships like an analytics department."
